@@ -22,7 +22,7 @@
 <link rel="canonical" href="https://seekerdefrance.com/securite.html">
 <meta name="theme-color" content="#f6f5f1">
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=075222b7">
+<link rel="stylesheet" href="style.css?v=170c5827">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="img/logo-180.png">
 </head>
@@ -83,10 +83,10 @@
 </header>
 
 <main id="contenu">
-  <section id="regles" class="block page-top amb amb-green">
+  <section id="regles" class="block page-top">
     <div class="page-top-media">
     <div>
-    <h1>Les trois règles d'or</h1>
+    <h1>Les trois règles d’or</h1>
     <p class="intro">À lire avant tout le reste. Ce sont nos conseils pour éviter presque toutes les pertes.</p>
     <aside class="bref" aria-label="En bref"><p class="bref-title">En bref</p><ul><li>Votre phrase de récupération, c’est la clé de votre argent&nbsp;: ne la donnez jamais.</li><li>Une signature peut déplacer vos tokens&nbsp;: lisez toujours avant de valider.</li><li>Un cadeau ou un «&nbsp;support&nbsp;» qui vous écrit en privé est presque toujours une arnaque.</li></ul><p class="bref-step"><span class="bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Parcours débutant&nbsp;: étape 3 sur 5</p></aside>
     </div>
@@ -96,30 +96,91 @@
       <li>
         <svg class="ico"><use href="#i-lock"/></svg>
         <h2 class="sub">Ne donnez jamais votre phrase de récupération</h2>
-        <p>Ni à un «&nbsp;support&nbsp;», ni à un site, ni à un ami. Personne de sérieux ne vous la demandera, jamais. Celui qui l'a peut vider votre portefeuille.</p>
+        <p>Ni à un «&nbsp;support&nbsp;», ni à un site, ni à un ami. Personne de sérieux ne vous la demandera, jamais. Celui qui l’a peut vider votre portefeuille.</p>
       </li>
       <li>
         <svg class="ico"><use href="#i-pen"/></svg>
         <h2 class="sub">Ne signez pas ce que vous ne comprenez pas</h2>
-        <p>Une signature n'est pas un simple «&nbsp;OK&nbsp;». Elle peut autoriser une app à déplacer vos tokens. Dans le doute, refusez et posez la question.</p>
+        <p>Une signature n’est pas un simple «&nbsp;OK&nbsp;». Elle peut autoriser une app à déplacer vos tokens. Dans le doute, refusez et posez la question.</p>
       </li>
       <li>
         <svg class="ico"><use href="#i-gift"/></svg>
         <h2 class="sub">Méfiez-vous des cadeaux</h2>
-        <p>Airdrop surprise, message privé, lien «&nbsp;urgent&nbsp;»&nbsp;: c'est presque toujours une arnaque. Un vrai projet ne vous presse pas.</p>
+        <p>Airdrop surprise, message privé, lien «&nbsp;urgent&nbsp;»&nbsp;: c’est presque toujours une arnaque. Un vrai projet ne vous presse pas.</p>
       </li>
     </ol>
   </section>
 
-  <section class="block">
+  <section id="arnaques" class="block">
     <h2>Les arnaques les plus courantes <span class="tag tag-advice">Notre conseil</span></h2>
     <ul class="scams">
       <li><h3>Le faux support</h3><p>Quelqu’un vous écrit en privé pour «&nbsp;régler un problème&nbsp;» et vous demande vos 24 mots ou de signer quelque chose. Solana Mobile ne vous demandera jamais votre phrase de récupération.</p></li>
       <li><h3>Le faux airdrop</h3><p>Des tokens apparaissent dans votre portefeuille avec un lien pour les «&nbsp;réclamer&nbsp;». Ne cliquez pas&nbsp;: le lien sert à vous faire signer une transaction qui vide votre portefeuille.</p></li>
       <li><h3>Le faux site</h3><p>Une adresse presque identique à celle d’une vraie app. Passez par le dApp Store ou par le site officiel, jamais par un lien reçu en message.</p></li>
       <li><h3>Le faux revendeur</h3><p>Un Seeker «&nbsp;moins cher&nbsp;» vendu sur les réseaux. Commandez uniquement sur <a class="link" href="https://store.solanamobile.com">la boutique officielle</a>.</p></li>
+      <li><h3>La fausse mise à jour (APK)</h3><p>Un message vous envoie un fichier ou un lien pour «&nbsp;mettre à jour le Seed Vault&nbsp;». Les mises à jour du Seeker arrivent uniquement dans les <strong>Paramètres</strong> du téléphone, jamais par lien.</p></li>
+      <li><h3>Le faux «&nbsp;service de récupération&nbsp;»</h3><p>Après un vol, un «&nbsp;hacker éthique&nbsp;» ou un «&nbsp;agent Solana&nbsp;» promet de récupérer vos cryptos contre des frais. C’est toujours une deuxième arnaque&nbsp;: une transaction Solana ne peut pas être annulée.</p></li>
     </ul>
-    <p class="note">Un message vous semble suspect&nbsp;? <a class="link" href="detecteur.html">Essayez le détecteur d’arnaque</a>.</p>
+
+    <div class="panel sec-cta">
+      <div>
+        <span class="badge-priv">100 % dans votre navigateur</span>
+        <h3>Un message ou un lien vous semble suspect&nbsp;?</h3>
+        <p>Collez-le dans notre détecteur hors-ligne pour repérer les signaux classiques d’arnaque (rien n’est envoyé sur internet), ou demandez l’avis du groupe avant d’agir.</p>
+      </div>
+      <div class="actions">
+        <a class="pill pill-main" href="detecteur.html">Ouvrir le détecteur</a>
+        <a class="pill pill-quiet" href="https://t.me/seekerdefrance">Demander sur Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="signer" class="block">
+    <h2>Avant de valider avec le Seed Vault <span class="tag tag-advice">Notre conseil</span></h2>
+    <p class="intro">Toutes les demandes de validation ne se valent pas. Prenez cinq secondes pour vérifier ce que votre téléphone vous affiche avant le double appui.</p>
+    <div class="terms">
+      <div>
+        <h3>Signer un simple message</h3>
+        <ul class="checks">
+          <li>Sert uniquement à prouver que le portefeuille vous appartient (connexion à un site, badge «&nbsp;Seeker vérifié&nbsp;»).</li>
+          <li><strong>Rien ne quitte votre portefeuille</strong> et cela ne coûte aucun frais.</li>
+          <li>Vérifiez quand même le nom du site affiché en haut du message avant de signer.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Approuver une transaction</h3>
+        <ul class="checks">
+          <li>Déplace réellement des SOL ou des tokens, ou donne une autorisation à une application.</li>
+          <li>Lisez le résumé affiché par le portefeuille&nbsp;: <strong>ce qui sort</strong> et <strong>ce qui entre</strong>.</li>
+          <li>Si l’aperçu est flou, inattendu ou vous presse d’agir&nbsp;: <strong>refusez</strong>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="adresses" class="block">
+    <h2>Les vraies adresses officielles à garder</h2>
+    <p class="intro">Les faux sites changent souvent une seule lettre (ex. <em>solanamoblle.com</em> ou <em>seeker-claim.xyz</em>). Comparez toujours avec cette liste avant de connecter votre portefeuille.</p>
+    <table class="specs">
+      <tbody>
+        <tr><th scope="row">Site &amp; actus Solana Mobile</th><td><a class="link" href="https://solanamobile.com"><code>solanamobile.com</code></a></td></tr>
+        <tr><th scope="row">Boutique officielle Seeker</th><td><a class="link" href="https://store.solanamobile.com"><code>store.solanamobile.com</code></a></td></tr>
+        <tr><th scope="row">Support &amp; centre d’aide</th><td><a class="link" href="https://support.solanamobile.com/en/"><code>support.solanamobile.com</code></a></td></tr>
+        <tr><th scope="row">Staking officiel du SKR</th><td><a class="link" href="https://stake.solanamobile.com"><code>stake.solanamobile.com</code></a></td></tr>
+        <tr><th scope="row">Seeker de France (communauté)</th><td><a class="link" href="https://seekerdefrance.com"><code>seekerdefrance.com</code></a></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Astuce&nbsp;: tapez l’adresse à la main ou gardez-la en favori plutôt que de cliquer sur un lien reçu en message privé.</p>
+  </section>
+
+  <section id="urgence" class="block">
+    <h2>J’ai cliqué ou signé quelque chose de suspect <span class="tag tag-advice">Notre conseil</span></h2>
+    <p class="intro">Si vous avez entré vos 24 mots sur un faux site ou approuvé une transaction douteuse, agissez tout de suite dans cet ordre.</p>
+    <ol class="steps">
+      <li><h3>Fermez le site et coupez tout contact</h3><p>Ne «&nbsp;réessayez&nbsp;» jamais une deuxième signature pour «&nbsp;débloquer&nbsp;» ou «&nbsp;annuler&nbsp;»&nbsp;: c’est souvent ce qui vide le reste du portefeuille. Bloquez l’interlocuteur.</p></li>
+      <li><h3>Déplacez ce qui reste vers un portefeuille neuf</h3><p>Si vos 24 mots ont été saisis sur un site ou montrés à quelqu’un, l’ancien portefeuille est <strong>définitivement compromis</strong>. Créez un nouveau portefeuille avec une nouvelle phrase de récupération et transférez-y immédiatement les fonds restants.</p></li>
+      <li><h3>Ne payez aucun «&nbsp;service de récupération&nbsp;»</h3><p>Personne ne peut annuler une transaction déjà passée sur Solana. Si quelqu’un vous contacte en privé pour «&nbsp;récupérer vos fonds&nbsp;», c’est une arnaque supplémentaire.</p></li>
+    </ol>
   </section>
 
   <section id="perdu" class="block">
