@@ -29,7 +29,7 @@ const TLD_RISQUE = ["xyz", "top", "click", "site", "online", "icu", "shop", "liv
 // Pour reconnaître une adresse écrite sans « https:// »
 const TLD_CONNUS = ["com", "net", "org", "io", "fr", "eu", "be", "ch", "ca", "co", "me", "gg", "so", "to", "ai", "us", "uk", "de", "ly", "gl", "ee", "id", "in", "gd", "at", ...TLD_RISQUE];
 // Noms qu'imitent les faux sites
-const MARQUES = ["solana", "solanamobile", "seeker", "seedvault", "phantom", "solflare", "jupiter", "jup", "backpack", "magiceden", "tensor", "raydium", "orca", "skr", "saga"];
+const MARQUES = ["solana", "solanamobile", "seeker", "phantom", "solflare", "jupiter", "jup", "backpack", "magiceden", "tensor", "raydium", "orca", "skr", "saga"];
 
 // Une QUESTION : la personne demande comment faire, elle ne subit pas une demande.
 const QUESTION = /(\b(comment|how (do|can|should|to|does)|ou (est|puis|trouve|ranger|stocker|garder)|que faire|que dois|what (is|are|does|do)|c'est quoi|qu'est[- ]ce|est[- ]ce (que|qu')|pourquoi|why|quelqu'un (sait|peut|a deja|a un|a des|aurait)|does anyone|anyone know|peut[- ]on|puis[- ]je|can i|should i|faut[- ]il|dois[- ]je|savez[- ]vous|sais[- ]tu|ca marche comment|c'est normal|je cherche|je voudrais savoir|je veux savoir|je souhaite savoir|a quoi (sert|ca sert|servent)|avez[- ]vous|as[- ]tu|connaissez[- ]vous|connais[- ]tu|expliqu|looking for|i'm looking|do you have|where (can|do))\b|\?\s*$)/;
@@ -41,13 +41,13 @@ const PERSONNEL = /\b(j'ai|je l'ai|i have|i've|ma|mon|mes|my)\b.{0,20}\b(phrase|
 const AVERTISSEMENT = /(\bjamais\b|\bnever\b|ne [a-z']{1,14}( [a-z']{1,14})? pas\b|do not\b|don't\b|\battention\b|\bmefiez|\bmefie[- ]toi|\bbeware\b|\bwarning\b|\barnaques?\b|\bscams?\b|\bprudence\b|\bgare a\b)/;
 
 // Une DEMANDE adressée à vous : quelqu'un exige quelque chose de vous.
-const DEMANDE = /(donn(ez|er|e)[- ]moi|envoy(ez|er|e)[- ]moi|ecri(vez|re|s)[- ]moi|dites[- ]moi|dis[- ]moi|montrez[- ]moi|transmet(tez|s)[- ]moi|partag(ez|er) (avec moi|votre|vos|ton|ta|tes)|communiqu(ez|er)[- ]moi|fourniss(ez|er)|saisi(ssez|r) (votre|vos|ton|tes)|entrez (votre|vos)|tapez (votre|vos)|collez (votre|vos)|copiez (votre|vos)|send me|share your|give me|tell me|provide your|enter your|type your|paste your|j'ai besoin (de|d')|i need (your|the|to)|(indiquez|renseignez|precisez|fournissez|saisissez)\b.{0,15}\b(votre|vos|ton|tes|ta)\b|(quelle est|what is|what's) (votre|ta|ton|your) (phrase|seed|cle|mot)|il (me )?faut (que vous|vos|votre)|vous devez|you (must|need to|have to)|pouvez[- ]vous (me |nous )?(donner|envoyer|partager|communiquer|dire|ecrire)|peux[- ]tu (m'|me |nous )?(donner|envoyer|partager|communiquer|dire|ecrire)|tu peux (m'|me )?(donner|envoyer|partager|communiquer|dire|ecrire)|pourri(ez|ons|ais)[- ](vous|tu) (m'|me |nous )?(donner|envoyer|partager|communiquer|dire|ecrire)|\b(m'|me )(donner|envoyer|ecrire|dire|montrer|transmettre|communiquer|partager|copier)\b|can you (send|share|give|tell)|send (it |them )?to me)/;
+const DEMANDE = /(donn(ez|er|e)[- ]moi|envoy(ez|er|e)[- ]moi|ecri(vez|re|s)[- ]moi|dites[- ]moi|dis[- ]moi|montrez[- ]moi|transmet(tez|s)[- ]moi|partag(ez|er) (avec moi|votre|vos|ton|ta|tes)|communiqu(ez|er)[- ]moi|fourniss(ez|er)|saisi(ssez|r) (votre|vos|ton|tes)|entrez (votre|vos)|tapez (votre|vos)|collez (votre|vos)|copiez (votre|vos)|send me|share your|give me|tell me|provide your|enter your|type your|paste your|j'ai besoin (de|d')|i need (your|the|to)|(indiquez|renseignez|precisez|fournissez|saisissez)\b.{0,15}\b(votre|vos|ton|tes|ta)\b|(quelle est|what is|what's) (votre|ta|ton|your) (phrase|seed|cle|mot)|il (me )?faut (que vous|vos|votre)|vous devez|you (must|need to|have to)|pouvez[- ]vous (me |nous )?(donner|envoyer|partager|communiquer|dire|ecrire)|peux[- ]tu (m'|me |nous )?(donner|envoyer|partager|communiquer|dire|ecrire)|tu peux (m'|me )?(donner|envoyer|partager|communiquer|dire|ecrire)|pourri(ez|ons|ais)[- ](vous|tu) (m'|me |nous )?(donner|envoyer|partager|communiquer|dire|ecrire)|\b(m'|me )(donner|envoyer|ecrire|dire|montrer|transmettre|communiquer|partager|copier)\b|can you (send|share|give|tell)|send (it |them )?to me|connect(ez|e)[- ]?(vous|votre|ton)|connect your|synchronis(ez|er)|sync your|reclam(ez|e) (votre|vos|ton|maintenant|ici)|claim (your|now)|valid(ez|er) (votre|ton|your)|verifi(ez|er) (votre|ton|your)|verify your|restaur(ez|er) (votre|ton|your)|restore your|import(ez|er) (votre|ton|your)|cliquez|click (here|the|this))/;
 
 // poids : 3 = très grave, 2 = grave, 1 = à surveiller
 // info : la règle ne se déclenche pas si le texte est une simple question (voir QUESTION et DEMANDE)
 const REGLES = [
   { w: 3, info: true,
-    re: /(phrase (de |de la )?(recuperation|secrete|recup|de passe|de sauvegarde)|seed ?phrase|seed words|(votre|ta|your|my|ma|ton|tes|vos) seed\b|recovery (phrase|words|key)|backup (phrase|words)|secret (phrase|recovery|words)|passphrase|cle(s)? privee|private key|(12|24|douze|vingt[- ]quatre|twelve|twenty[- ]four)[- ]?(mots?|words?)|mnemonic|mots? secrets?|(votre|your|ton|ta|wallet|portefeuille) (wallet )?backup|(code|codes) (de )?recuperation|recovery codes?|code secret|secret code|(les |des )?mots (de |du |d')?(votre |ton |ta |vos )?(sauvegarde|backup|recuperation|coffre|seed vault|portefeuille|wallet)|wallet (backup )?words|(capture d'ecran|screenshot|photo|image) (de |d'|of )?(votre |ton |ta |your )?(seed|wallet|portefeuille|sauvegarde|cle|phrase|recovery|backup|coffre))/,
+    re: /(phrase (de |de la )?(recuperation|secrete|recup|de passe|de sauvegarde)|seed ?phrase|seed words|(votre|ta|your|my|ma|ton|tes|vos) seed\b|recovery (phrase|words|key)|backup (phrase|words)|secret (phrase|recovery|words)|passphrase|cle(s)? privee|private key|(12|24|douze|vingt[- ]quatre|twelve|twenty[- ]four)[- ]?(mots?|words?)|mnemonic|mots? secrets?|(votre|your|ton|ta|wallet|portefeuille) (wallet )?backup|(code|codes) (de )?recuperation|recovery codes?|code secret|secret code|(les |des )?mots (de |du |d')?(votre |ton |ta |vos )?(sauvegarde|backup|recuperation|coffre|seed|portefeuille|wallet)|wallet (backup )?words|(capture d'ecran|screenshot|photo|image) (de |d'|of )?(votre |ton |ta |your )?(seed|wallet|portefeuille|sauvegarde|cle|phrase|recovery|backup|coffre))/,
     titre: "On vous parle de vos 24 mots ou de votre clé privée",
     aide: "Personne de sérieux ne les demande, jamais : ni Solana Mobile, ni un support, ni une app, ni un site. Quiconque les a peut vider votre portefeuille." },
   { w: 3,
@@ -61,7 +61,7 @@ const REGLES = [
   { w: 3,
     re: /((transferez|transfer|deplacez|move|envoyez|send)\w*.{0,35}(vers|to) (ce|un|cette|this|a|another|notre|our|le) ?(nouveau |new )?(portefeuille|wallet|adresse|address|compte|account)|portefeuille (temporaire|securise|de securite|de secours)|(safe|secure|temporary|backup) wallet|nous vous les rendrons|we will (return|give back)|(mettre|mettez|put|place)\w* .{0,15}(fonds|funds|cryptos?) .{0,15}(en|in) (securite|safety|lieu sur))/,
     titre: "On vous demande de déplacer vos fonds vers un autre portefeuille",
-    aide: "Aucun service sérieux ne vous demande de transférer vos fonds vers un portefeuille « sécurisé » ou « temporaire ». Tout ce que vous y envoyez est perdu. Vos fonds sont déjà en sécurité dans votre Seed Vault." },
+    aide: "Aucun service sérieux ne vous demande de transférer vos fonds vers un portefeuille « sécurisé » ou « temporaire ». Tout ce que vous y envoyez est perdu. Vos fonds sont déjà en sécurité dans le coffre-fort de votre Seeker." },
   { w: 3,
     re: /((recuper|recover|retrouv).{0,25}(fonds|cryptos?|funds|bitcoins?|argent|sol|wallet|portefeuille).{0,25}(vole|perdu|stolen|lost|hack|pirat|arnaqu|scamm)|fund recovery|hacker ethique|ethical hacker|recovery (agent|expert|service)|(specialiste|expert|service|agence|cabinet|specialist)s? (en |de |of |in )?(recuperation|recovery).{0,40}(crypto|bitcoin|fonds|funds|btc|eth|sol)|recuperation (de |des |d')?(bitcoins?|cryptos?|fonds|crypto|cryptomonnaies?)|(retrouv|recuper)(er|ons|e)? (vos|vos cryptos|your) (fonds|cryptos?|bitcoins?|funds))/,
     titre: "On vous propose de récupérer des cryptos volées ou perdues",
@@ -87,11 +87,11 @@ const REGLES = [
     titre: "Quelqu'un se présente comme du support ou de l'équipe",
     aide: "Un vrai support ne vous écrit jamais en premier, en privé. Pour le support de Solana Mobile, passez par son site officiel, tapé à la main." },
   { w: 1,
-    re: /(je peux (t'|vous |te |m')?(aider|help)|je vais (t'|vous |te )?aider|laisse[- ]moi (t'|vous )?aider|laissez[- ]moi (vous )?aider|i can help|let me help|i('ll| will) help you|happy to help you|(un |une |a |some )?(souci|probleme|bug|erreur|issue|problem|error|trouble).{0,25}(avec|with) (ton|votre|your|ta|tes|vos) (wallet|portefeuille|seeker|compte|seed vault|account|appareil|telephone|device))/,
+    re: /(je peux (t'|vous |te |m')?(aider|help)|je vais (t'|vous |te )?aider|laisse[- ]moi (t'|vous )?aider|laissez[- ]moi (vous )?aider|i can help|let me help|i('ll| will) help you|happy to help you|(un |une |a |some )?(souci|probleme|bug|erreur|issue|problem|error|trouble).{0,25}(avec|with) (ton|votre|your|ta|tes|vos) (wallet|portefeuille|seeker|compte|seed|account|appareil|telephone|device))/,
     titre: "Quelqu'un vous propose de l'aide que vous n'avez pas demandée",
     aide: "Dans les groupes et en messages privés, les arnaqueurs proposent « de l'aide » à ceux qui ont un souci, puis demandent vos mots. Les vraies réponses se donnent dans le groupe, jamais en privé." },
   { w: 2,
-    re: /((votre|ton|ta|vos|your)\s+(seeker|appareil|telephone|portefeuille|wallet|compte|device|seed vault|coffre).{0,45}(probleme|problem|piratage|pirate|hack|compromis|suspect|anomalie|danger|faille|virus|infecte|menace|vulnerab|a risque|en danger|security (issue|alert|breach))|(activite|activity|connexion|login|acces|tentative) (suspecte|suspicious|inhabituelle|unusual|inconnue|anormale)|(probleme|problem|faille|alerte|alert|incident) (de |d')?(securite|security)|(detecte|detected|noticed|remarque).{0,25}(activite|activity|intrusion|piratage|tentative)|(wallet|portefeuille|compte|account).{0,30}(connecte a|connected to).{0,25}(site|app|application).{0,20}(non securis|unsafe|dangereux|dangerous|malveill|malicious|suspect|unsecure)|(eviter|avoid|prevent) (le |un )?(piratage|hack|vol|theft)|(signale|flagged|reported)\b.{0,25}(votre|ton|your)\s+(portefeuille|wallet|compte|account))/,
+    re: /((votre|ton|ta|vos|your)\s+(seeker|appareil|telephone|portefeuille|wallet|compte|device|seed|coffre).{0,45}(probleme|problem|piratage|pirate|hack|compromis|suspect|anomalie|danger|faille|virus|infecte|menace|vulnerab|a risque|en danger|security (issue|alert|breach))|(activite|activity|connexion|login|acces|tentative) (suspecte|suspicious|inhabituelle|unusual|inconnue|anormale)|(probleme|problem|faille|alerte|alert|incident) (de |d')?(securite|security)|(detecte|detected|noticed|remarque).{0,25}(activite|activity|intrusion|piratage|tentative)|(wallet|portefeuille|compte|account).{0,30}(connecte a|connected to).{0,25}(site|app|application).{0,20}(non securis|unsafe|dangereux|dangerous|malveill|malicious|suspect|unsecure)|(eviter|avoid|prevent) (le |un )?(piratage|hack|vol|theft)|(signale|flagged|reported)\b.{0,25}(votre|ton|your)\s+(portefeuille|wallet|compte|account))/,
     titre: "On vous annonce un problème de sécurité pour vous faire réagir",
     aide: "Solana Mobile ne vous écrit jamais pour vous dire qu'un problème touche votre Seeker ou votre portefeuille. C'est un prétexte pour vous faire donner vos mots ou cliquer sur un lien." },
   { w: 2,
@@ -131,7 +131,7 @@ const REGLES = [
     titre: "Promesse de gains garantis ou d'argent multiplié",
     aide: "Aucun placement n'est garanti. Un gain promis « sans risque » ou « garanti » est le signe d'une arnaque." },
   { w: 2,
-    re: /(mise a jour (obligatoire|urgente|de securite|necessaire)|(update|upgrade) (required|now|your (wallet|app|seed vault))|nouvelle version (du|de la|de votre) (wallet|portefeuille|seed vault|app)|\.apk\b|installer (cette|l') ?(app|application) (depuis|hors|via)|telecharg(er|ez) (cette|l'|notre|la|le) ?(app|application|fichier|mise a jour)|\b(installez|telechargez|install|download)\b.{0,30}\b(cette|this|notre|la|the|my|mon|l'|le|un|une)\b ?(app|application|appli|logiciel|software|fichier|file|programme|outil|tool|extension)|fichier joint|attached file|pour (securiser|reparer|proteger|sauvegarder|debloquer).{0,25}(wallet|portefeuille|seeker|compte|appareil|telephone)|\b(installe|telecharge|lance|lancez|install|download)\b.{0,30}\b(sur|via|depuis|from|using|with)\b.{0,10}\b(mon|ce|this|my|ma|le|notre)\b.{0,6}(lien|link|site|page)|(outil|tool|patch|correctif|extension|utilitaire|logiciel).{0,25}(recuperation|recovery|reparation|repair|securite|security|verification|verifier|restaurer|restore)|(installe|installez|installer|install) (l'|the |cette |cet |this )?(extension|plugin|module)|(telecharge|installe)(z)? (cet|ce) (outil|logiciel|fichier|programme|utilitaire))/,
+    re: /(mise a jour (obligatoire|urgente|de securite|necessaire)|(update|upgrade) (required|now|your (wallet|app|seed))|nouvelle version (du|de la|de votre) (wallet|portefeuille|seed|app)|\.apk\b|installer (cette|l') ?(app|application) (depuis|hors|via)|telecharg(er|ez) (cette|l'|notre|la|le) ?(app|application|fichier|mise a jour)|\b(installez|telechargez|install|download)\b.{0,30}\b(cette|this|notre|la|the|my|mon|l'|le|un|une)\b ?(app|application|appli|logiciel|software|fichier|file|programme|outil|tool|extension)|fichier joint|attached file|pour (securiser|reparer|proteger|sauvegarder|debloquer).{0,25}(wallet|portefeuille|seeker|compte|appareil|telephone)|\b(installe|telecharge|lance|lancez|install|download)\b.{0,30}\b(sur|via|depuis|from|using|with)\b.{0,10}\b(mon|ce|this|my|ma|le|notre)\b.{0,6}(lien|link|site|page)|(outil|tool|patch|correctif|extension|utilitaire|logiciel).{0,25}(recuperation|recovery|reparation|repair|securite|security|verification|verifier|restaurer|restore)|(installe|installez|installer|install) (l'|the |cette |cet |this )?(extension|plugin|module)|(telecharge|installe)(z)? (cet|ce) (outil|logiciel|fichier|programme|utilitaire))/,
     titre: "On vous fait installer une app, un fichier ou une « mise à jour » depuis un message",
     aide: "Installez vos applis et mises à jour uniquement depuis le dApp Store, le Google Play Store ou les réglages du téléphone. Jamais depuis un lien ou un fichier reçu." },
   { w: 2,
@@ -182,7 +182,7 @@ function imiteMarque(host) {
   if (/(^|\.)xn--/.test(host)) return true; // lettres étrangères déguisées
   const etiquettes = host.split(".").slice(0, -1).join("-").replace(/[0-9]/g, (c) => ({ 0: "o", 1: "l", 3: "e", 5: "s" }[c] || c));
   const morceaux = [etiquettes.replace(/-/g, ""), ...etiquettes.split("-")];
-  return MARQUES.some((m) => morceaux.some((x) => x.includes(m) || (m.length >= 6 && x.length >= 5 && distance(x, m) <= 2)));
+  return MARQUES.some((m) => morceaux.some((x) => x.includes(m) || (m.length >= 6 && x.length >= 5 && Math.abs(x.length - m.length) <= 2 && distance(x, m) <= 2)));
 }
 
 function analyserLiens(texte) {
@@ -221,13 +221,17 @@ function ressembleAPhrase(texte) {
   return mots.every((m) => /^[a-z]{3,8}$/.test(m));
 }
 
-function analyser(texte) {
+const LONGUEUR_MAX_ANALYSEE = 20000;
+
+function analyser(texteBrut) {
+  const texte = String(texteBrut || "").slice(0, LONGUEUR_MAX_ANALYSEE);
   if (ressembleAPhrase(texte)) return { niveau: "seed", signaux: [] };
   const t = plain(texte);
   const signaux = [];
+  const liens = analyserLiens(texte);
   // Une simple question (« comment sauvegarder ma phrase ? ») ou un avertissement
-  // (« ne donnez jamais vos 24 mots »), sans demande adressée à vous
-  const simpleQuestion = (QUESTION.test(t) || AVERTISSEMENT.test(t) || PERSONNEL.test(t)) && !DEMANDE.test(t);
+  // (« ne donnez jamais vos 24 mots »), sans demande adressée à vous ni lien externe
+  const simpleQuestion = liens.length === 0 && (QUESTION.test(t) || AVERTISSEMENT.test(t) || PERSONNEL.test(t)) && !DEMANDE.test(t);
   for (const r of REGLES) {
     if (r.info && simpleQuestion) continue;
     if (r.re.test(t)) signaux.push({ w: r.w, titre: r.titre, aide: r.aide });
@@ -236,7 +240,7 @@ function analyser(texte) {
     signaux.push({ w: 2, titre: "On vous demande d'envoyer des fonds à une adresse", aide: "Une transaction sur Solana ne s'annule pas. N'envoyez jamais de crypto à une adresse reçue d'un inconnu." });
   if (MELANGE.test(texte.normalize("NFKD").replace(INVISIBLES, "")))
     signaux.push({ w: 2, titre: "Des lettres d'un autre alphabet sont déguisées dans un mot", aide: "Certaines lettres de ce message viennent de l'alphabet russe ou grec, mais ressemblent à des lettres normales. C'est une ruse pour tromper les filtres ou imiter un vrai nom, un vrai site." });
-  signaux.push(...analyserLiens(texte));
+  signaux.push(...liens);
   const score = signaux.reduce((s, x) => s + x.w, 0);
   let niveau = "ok";
   if (signaux.some((x) => x.w === 3) || score >= 5) niveau = "high";

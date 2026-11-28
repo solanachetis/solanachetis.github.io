@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src https://solana-rpc.publicnode.com https://seekers-de-france-bot.meme-war-server.workers.dev http://localhost http://localhost:* ws://localhost:*; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Seeker de France — tout pour votre Seeker, en français</title>
@@ -19,17 +19,18 @@
 <meta property="og:url" content="https://seekerdefrance.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://seekerdefrance.com/">
-<meta name="theme-color" content="#0e0b1a">
+<meta name="theme-color" content="#f6f5f1">
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=a2a6b8da">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="img/logo-180.png">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
+<div class="tri-bar" aria-hidden="true"><span></span><span></span><span></span></div>
 
 <!-- Icônes dessinées : trait de 2px, bouts arrondis -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<svg class="visually-hidden" aria-hidden="true">
   <defs>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></symbol>
     <symbol id="i-pen" viewBox="0 0 24 24"><path d="M15 4l5 5L9 20H4v-5z"/><path d="M12.5 6.5l5 5M4 22h16"/></symbol>
@@ -60,21 +61,21 @@
 
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="index.html"><img class="brand-logo" src="img/logo.png" width="46" height="46" alt="">Seeker de France<span class="brand-tag">communauté non officielle</span></a>
-    <nav class="nav" aria-label="Onglets">
-      <a href="index.html" aria-current="page">Accueil</a>
-      <a href="actualites.html">Actualités</a>
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="img/logo.png" width="40" height="40" alt="">
+      <span class="brand-text">Seeker de France<span class="brand-tag">Communauté non officielle</span></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
       <a href="seeker.html">Le Seeker</a>
       <a href="demarrer.html">Démarrer</a>
       <a href="securite.html">Sécurité</a>
       <a href="dapp-store.html">Apps</a>
-      <a href="recompenses.html">Récompenses</a>
+      <a href="actualites.html">Actualités</a>
       <a href="glossaire.html">Lexique</a>
-      <a href="pros.html">Développeurs</a>
     </nav>
     <div class="top-actions">
-      <a class="pill pill-alert" href="detecteur.html" aria-label="Détecteur d’arnaque" title="Détecteur d’arnaque"><svg class="ico-alert" aria-hidden="true"><use href="#i-alert"/></svg><span class="hide-sm">Détecteur d’arnaque</span></a>
-      <a class="pill pill-quiet" href="aide.html"><span class="hide-sm">Demander de l’aide</span><span class="show-sm">Aide</span></a>
+      <a class="pill pill-alert" href="detecteur.html" aria-label="Détecteur d’arnaque" title="Détecteur d’arnaque"><svg class="ico-alert" aria-hidden="true"><use href="#i-alert"/></svg><span>Détecteur</span></a>
+      <a class="pill pill-main" href="https://t.me/seekerdefrance">Telegram</a>
     </div>
   </div>
 </header>
@@ -82,71 +83,203 @@
 <main id="contenu">
   <section class="hero hero-home">
     <div class="hero-text">
-      <h1>Tout pour votre <span class="sol">Seeker</span>, en&nbsp;français</h1>
-      <p class="lead">Seeker de France est le point de rendez-vous des Français qui ont un Solana Seeker, ou qui y pensent. Une question&nbsp;? Vous êtes au bon endroit.</p>
-      <div class="actions">
-        <a class="pill pill-main" href="seeker.html">Découvrir le Seeker</a>
-        <a class="pill pill-quiet" href="aide.html">Demander de l’aide</a>
+      <span class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Sources officielles uniquement · En français</span>
+      <h1>Comprendre et sécuriser votre <span class="sol">Solana Seeker</span>.</h1>
+      <p class="lead">Le guide clair, sans jargon et sans publicité pour démarrer, choisir vos apps et éviter les arnaques autour du Seeker.</p>
+
+      <div class="intent" data-intent-box>
+        <p class="intent-label">Votre situation aujourd’hui</p>
+        <div class="intent-tabs" role="tablist" aria-label="Choisir votre point de départ">
+          <button type="button" class="intent-tab is-on" role="tab" aria-selected="true" data-intent="0">Je viens de le recevoir</button>
+          <button type="button" class="intent-tab" role="tab" aria-selected="false" data-intent="1">Je pense l’acheter</button>
+          <button type="button" class="intent-tab" role="tab" aria-selected="false" data-intent="2">J’ai un doute sécurité</button>
+        </div>
+        <div class="intent-body">
+          <p><strong data-intent-title>Étape 1 : configurer le Seed Vault et vos 24 mots</strong><span data-intent-text>Le parcours débutant en 5 étapes, basé sur le centre d’aide officiel de Solana Mobile.</span></p>
+          <a class="pill pill-main" href="demarrer.html" data-intent-cta>Démarrer le guide →</a>
+        </div>
       </div>
     </div>
-    <figure class="hero-media">
+
+    <figure class="pedestal">
       <img src="img/seeker/seeker-avant-arriere.webp" width="960" height="960" alt="Le Solana Seeker vu de face et de dos" fetchpriority="high">
+      <figcaption class="pedestal-meta">
+        <span><b>85 apps</b> expliquées en FR</span>
+        <span><b>33 mots</b> traduits</span>
+        <span><b>0 pub</b> · 0 tracker</span>
+      </figcaption>
     </figure>
   </section>
 
-  <section class="block block-tight">
-    <ul class="questions questions-row">
-      <li><a class="q q-first" href="demarrer.html"><span><strong>Je viens de recevoir mon Seeker</strong>La configuration pas à pas, d’après l’aide officielle.</span><svg class="ico-q"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="q" href="seeker.html#acheter"><span><strong>Je pense en acheter un</strong>Ce qu’il a de spécial, sa fiche technique, où le commander.</span><svg class="ico-q"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="q" href="securite.html#perdu"><span><strong>J’ai perdu mon Seeker</strong>Ce qu’il faut faire tout de suite.</span><svg class="ico-q"><use href="#i-arrow"/></svg></a></li>
-    </ul>
+  <section class="block block-tight" id="detecteur-accueil">
+    <div class="scanner" data-detect>
+      <div>
+        <span class="badge-priv">100 % dans votre navigateur</span>
+        <h2>Un message ou un lien suspect&nbsp;? Vérifiez-le ici.</h2>
+        <p class="scanner-intro">Collez un message reçu sur Telegram, X ou par mail. L’outil cherche les signaux typiques d’arnaque sans rien envoyer sur internet.</p>
+        <p class="detect-ex">
+          <button type="button" class="chip" data-ex="0">Tester : Faux support</button>
+          <button type="button" class="chip" data-ex="1">Tester : Faux airdrop</button>
+          <button type="button" class="chip" data-ex="2">Tester : Faux revendeur</button>
+        </p>
+        <p class="note">Ne collez jamais vos 24 mots. <a class="link" href="detecteur.html">Ouvrir la page dédiée →</a></p>
+      </div>
+      <div class="detect">
+        <label class="visually-hidden" for="detect-home">Le message ou le lien suspect</label>
+        <textarea id="detect-home" rows="4" maxlength="20000" placeholder="Collez ici le message, le lien ou le texte suspect (jamais votre phrase de 24 mots)…" spellcheck="false" data-detect-input></textarea>
+        <div class="detect-actions">
+          <button type="button" class="pill pill-main" data-detect-go>Analyser maintenant</button>
+          <button type="button" class="pill pill-quiet" data-detect-clear>Effacer</button>
+        </div>
+        <div class="verdict" data-detect-out hidden aria-live="polite"></div>
+      </div>
+    </div>
   </section>
 
   <section class="block">
-    <h2>Le Seeker en 3 détails</h2>
+    <div class="sec-head">
+      <div>
+        <h2>Le Seeker en 3 points concrets</h2>
+        <p class="intro">À quoi sert réellement ce téléphone par rapport à un Android classique.</p>
+      </div>
+      <a class="link" href="seeker.html">Voir la fiche complète →</a>
+    </div>
     <ul class="gallery">
-      <li><figure><img src="img/seeker/officiel-seed-vault.webp" width="800" height="800" alt="La tranche du Seeker gravée « Seed Vault »" loading="lazy"><figcaption><strong>Le Seed Vault</strong>Vos clés restent dans le téléphone, protégées par le matériel.</figcaption></figure></li>
-      <li><figure><img src="img/seeker/officiel-genesis-token.webp" width="800" height="800" alt="Le visuel officiel du Seeker Genesis Token" loading="lazy"><figcaption><strong>Le Genesis Token</strong>La preuve que c’est un vrai Seeker, créée une seule fois.</figcaption></figure></li>
-      <li><figure><img src="img/seeker/officiel-dapp-store.webp" width="800" height="800" alt="L’écran d’accueil du Solana dApp Store sur le Seeker" loading="lazy"><figcaption><strong>Le dApp Store</strong>Les apps Solana, installées d’origine.</figcaption></figure></li>
+      <li><figure><img src="img/seeker/officiel-seed-vault.webp" width="800" height="800" alt="La tranche du Seeker gravée « Seed Vault »" loading="lazy"><figcaption><span class="hw-tag">Sécurité matérielle</span><strong>Le Seed Vault</strong>Vos clés restent dans le téléphone, isolées et protégées par le matériel.</figcaption></figure></li>
+      <li><figure><img src="img/seeker/officiel-genesis-token.webp" width="800" height="800" alt="Le visuel officiel du Seeker Genesis Token" loading="lazy"><figcaption><span class="hw-tag">Preuve d’authenticité</span><strong>Le Genesis Token</strong>La preuve que c’est un vrai Seeker, créée une seule fois.</figcaption></figure></li>
+      <li><figure><img src="img/seeker/officiel-dapp-store.webp" width="800" height="800" alt="L’écran d’accueil du Solana dApp Store sur le Seeker" loading="lazy"><figcaption><span class="hw-tag">Boutique native</span><strong>Le dApp Store</strong>Les apps Solana installées d’origine, traduites ici en français.</figcaption></figure></li>
     </ul>
-    <p class="note"><a class="link" href="seeker.html">Voir la fiche complète du Seeker →</a> · Images&nbsp;: <a class="link" href="https://solanamobile.com/seeker">site officiel de Solana Mobile</a>.</p>
+    <p class="note">Images&nbsp;: <a class="link" href="https://solanamobile.com/seeker">site officiel de Solana Mobile</a>.</p>
   </section>
 
-  <section class="block amb amb-green">
+  <section class="block">
+    <div class="sec-head">
+      <div>
+        <h2>Actualités officielles expliquées</h2>
+        <p class="intro">Uniquement les annonces vérifiées de Solana Mobile : ce qui change pour vous, et la source en un clic.</p>
+      </div>
+      <a class="link" href="actualites.html">Toutes les actualités →</a>
+    </div>
+    <div class="home-news">
+      <a class="hn-main" href="actualites.html">
+        <img src="img/actus/trois-nouveautes.webp" width="800" height="640" alt="Visuel officiel de la lettre de novembre de Solana Mobile" loading="lazy">
+        <div class="hn-pad">
+          <p class="news-meta"><span class="tag">Récompenses</span><span>23 novembre 2026</span></p>
+          <h3>Seeker Season&nbsp;: quatre apps offrent des avantages aux possesseurs</h3>
+          <p>Byefun, BlockRips, Panda Merge et Twist proposent des bonus réservés aux Seeker. Ce qu’il faut tester gratuitement et nos conseils de prudence.</p>
+        </div>
+      </a>
+      <div class="hn-side">
+        <a class="hn-item" href="actualites.html">
+          <img src="img/actus/sprouts.webp" width="800" height="640" alt="Sprouts sur le dApp Store" loading="lazy">
+          <div class="hn-pad">
+            <p class="news-meta"><span class="tag">Nouveauté</span><span>23 nov.</span></p>
+            <h3>Sprouts arrive sur le dApp Store</h3>
+            <p>La gagnante de CLOCK IN arrondit vos échanges pour mettre la petite monnaie de côté.</p>
+          </div>
+        </a>
+        <a class="hn-item" href="actualites.html">
+          <img src="img/actus/guardians.webp" width="800" height="640" alt="Premiers Guardians de Solana Mobile" loading="lazy">
+          <div class="hn-pad">
+            <p class="news-meta"><span class="tag">Sécurité</span><span>11 nov.</span></p>
+            <h3>Les premiers Guardians vérifient les apps</h3>
+            <p>Helius et Jito contrôlent désormais chaque mise à jour du dApp Store avec votes publics.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
     <h2>Je veux…</h2>
-    <p class="intro">Choisissez ce que vous voulez faire avec votre Seeker.</p>
+    <p class="intro">Accès direct à tous nos guides et outils, sans jargon.</p>
     <ul class="tiles">
-      <li><a class="tile" href="seeker.html"><svg class="ico"><use href="#i-phone"/></svg><span><strong>Comprendre le Seeker</strong>Seed Vault, Genesis Token, .skr, dApp Store&nbsp;: à quoi tout ça sert.</span></a></li>
-      <li><a class="tile" href="demarrer.html#sauvegarde"><svg class="ico"><use href="#i-key"/></svg><span><strong>Sauvegarder mes 24 mots</strong>L’étape à ne jamais sauter.</span></a></li>
-      <li><a class="tile" href="securite.html"><svg class="ico"><use href="#i-lock"/></svg><span><strong>Protéger mes cryptos</strong>Les règles d’or et les arnaques les plus courantes.</span></a></li>
+      <li><a class="tile" href="demarrer.html#sauvegarde"><svg class="ico"><use href="#i-key"/></svg><span><strong>Sauvegarder mes 24 mots</strong>L’étape à ne jamais sauter, sur papier.</span></a></li>
+      <li><a class="tile" href="securite.html"><svg class="ico"><use href="#i-lock"/></svg><span><strong>Protéger mes cryptos</strong>Les règles d’or et les réflexes en cas de perte.</span></a></li>
       <li><a class="tile" href="dapp-store.html"><svg class="ico"><use href="#i-bag"/></svg><span><strong>Trouver de bonnes apps</strong>85 apps du dApp Store expliquées en français.</span></a></li>
       <li><a class="tile" href="recompenses.html"><svg class="ico"><use href="#i-star"/></svg><span><strong>Comprendre les récompenses</strong>Le SKR, les saisons et le staking.</span></a></li>
       <li><a class="tile" href="glossaire.html"><svg class="ico"><use href="#i-book"/></svg><span><strong>Comprendre un mot</strong>Les mots anglais du Seeker et de Solana, traduits.</span></a></li>
-      <li><a class="tile" href="pros.html"><svg class="ico"><use href="#i-code"/></svg><span><strong>Toucher les Français</strong>Vous créez une app&nbsp;? Seeker de France la présente et la traduit.</span></a></li>
+      <li><a class="tile" href="pros.html"><svg class="ico"><use href="#i-code"/></svg><span><strong>Toucher les Français</strong>Vous créez une app&nbsp;? Seeker de France la présente.</span></a></li>
     </ul>
   </section>
 
   <section class="block">
-    <div class="join"><div class="join-in">
-      <h2>Vous ne trouvez pas votre réponse&nbsp;?</h2>
-      <p>Posez votre question dans le groupe Telegram. Si elle revient souvent, la réponse sera ajoutée au site pour tout le monde.</p>
-      <div class="actions actions-center">
-        <a class="pill pill-main" href="https://t.me/seekerdefrance">Rejoindre le Telegram</a>
-        <a class="pill pill-quiet" href="aide.html">Questions fréquentes</a>
+    <div class="duo">
+      <div class="panel panel-app">
+        <div>
+          <span class="badge-priv">Application Android</span>
+          <h2>Emportez le guide sur votre Seeker</h2>
+          <p>30 étapes à cocher, détecteur d’arnaque hors-ligne, lexique de 134 mots et actus officielles. Gratuite, sans compte, sans accès portefeuille.</p>
+          <div class="actions"><a class="pill pill-quiet" href="app.html">Découvrir l’application</a></div>
+        </div>
+        <img src="img/app/app-guide.webp" width="540" height="960" alt="Aperçu de l’application Android Seeker de France" loading="lazy">
       </div>
-    </div></div>
+
+      <div class="panel panel-dark">
+        <div>
+          <span class="panel-eyebrow">Communauté Telegram</span>
+          <h2>Obtenez le badge «&nbsp;Seeker vérifié&nbsp;»</h2>
+          <p>Posez vos questions dans le groupe et prouvez en 1 minute que vous possédez un vrai Seeker grâce au Genesis Token — sans transaction.</p>
+          <div class="tg-mock" aria-hidden="true">
+            <span class="tg-name">Camille</span>
+            <span class="tg-badge">Seeker vérifié</span>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="pill pill-mint" href="https://t.me/seekerdefrance">Rejoindre le Telegram</a>
+          <a class="pill pill-dark-outline" href="verifier.html">Comment ça marche</a>
+        </div>
+      </div>
+    </div>
   </section>
 </main>
 
 <footer class="foot">
-  <p><strong>Seeker de France</strong>. <a class="link" href="https://x.com/seekerdefrance">Suivez-nous sur X</a>. <a class="link" href="https://t.me/seekerdefrance">Rejoindre le groupe Telegram</a></p>
-  <p>Communauté non officielle, sans lien avec la Solana Foundation ni Solana Mobile. Rien ici n'est un conseil financier.</p>
-  <p>Les informations viennent de Solana Mobile et de solana.com (sources sur chaque page)&nbsp;; les étiquettes «&nbsp;Notre conseil&nbsp;» signalent nos recommandations.</p>
-  <p>Solana est une marque de la Solana Foundation&nbsp;; Seeker et Solana Mobile sont des marques de Solana Mobile.</p>
-  <p><a class="link" href="app.html">L’application</a> · <a class="link" href="mentions-legales.html">Mentions légales</a> · <a class="link" href="confidentialite.html">Confidentialité</a> · <a class="link" href="conditions.html">Conditions d’utilisation</a></p>
+  <div class="foot-in">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <strong>Seeker de France</strong>
+        <p>Le guide francophone indépendant autour du Solana Seeker. Sources officielles uniquement, sans publicité ni suivi.</p>
+      </div>
+      <div class="foot-col">
+        <strong>Guides</strong>
+        <ul>
+          <li><a href="seeker.html">Le Seeker</a></li>
+          <li><a href="demarrer.html">Démarrer &amp; 24 mots</a></li>
+          <li><a href="securite.html">Sécurité &amp; urgence</a></li>
+          <li><a href="recompenses.html">Récompenses SKR</a></li>
+          <li><a href="glossaire.html">Lexique</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <strong>Outils &amp; Communauté</strong>
+        <ul>
+          <li><a href="detecteur.html">Détecteur d’arnaque</a></li>
+          <li><a href="dapp-store.html">85 apps du dApp Store</a></li>
+          <li><a href="actualites.html">Actualités expliquées</a></li>
+          <li><a href="verifier.html">Badge « Seeker vérifié »</a></li>
+          <li><a href="app.html">L’application Android</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <strong>Liens &amp; Infos</strong>
+        <ul>
+          <li><a href="https://t.me/seekerdefrance">Groupe Telegram</a></li>
+          <li><a href="https://x.com/seekerdefrance">Compte X</a></li>
+          <li><a href="aide.html">Demander de l’aide</a></li>
+          <li><a href="pros.html">Développeurs</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="conditions.html">Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p>Communauté non officielle, sans lien avec la Solana Foundation ni Solana Mobile. Rien ici n’est un conseil financier.</p>
+      <p>Les informations viennent de Solana Mobile et de solana.com (sources sur chaque page)&nbsp;; les étiquettes «&nbsp;Notre conseil&nbsp;» signalent nos recommandations. Solana est une marque de la Solana Foundation&nbsp;; Seeker et Solana Mobile sont des marques de Solana Mobile.</p>
+    </div>
+  </div>
 </footer>
 
 <script src="nav.js" defer></script>
-
+<script src="detecteur.js?v=0d6da6c6" defer></script><script src="accueil.js?v=34ce48cb" defer></script>
 </body>
 </html>
