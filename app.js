@@ -1,19 +1,56 @@
-// Recherche dans le glossaire (ignore accents et majuscules)
+// Recherche et filtres par thème dans le lexique (ignore accents et majuscules)
 const search = document.querySelector("[data-search]");
+const gchips = [...document.querySelectorAll("[data-gfilter]")];
 const entries = [...document.querySelectorAll("[data-gloss] > div")];
 const empty = document.querySelector("[data-empty]");
+const gcount = document.querySelector("[data-gloss-count]");
+const greset = document.querySelector("[data-gloss-reset]");
 const plain = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+let gfiltre = "";
+let gfiltreNom = "";
 
-search?.addEventListener("input", () => {
-  const q = plain(search.value.trim());
+function applyGloss() {
+  const q = plain(search ? search.value.trim() : "");
   let shown = 0;
   for (const e of entries) {
-    const hit = !q || plain(e.textContent).includes(q);
+    const hit = (!gfiltre || e.dataset.theme === gfiltre) && (!q || plain(e.textContent).includes(q));
     e.hidden = !hit;
     if (hit) shown++;
   }
-  empty.hidden = shown > 0;
+  if (empty) empty.hidden = shown > 0;
+  if (gcount) {
+    const plur = shown > 1 ? "mots affichés" : "mot affiché";
+    if (gfiltre && q) gcount.textContent = `${shown} ${plur} dans « ${gfiltreNom} » pour « ${search.value.trim()} »`;
+    else if (gfiltre) gcount.textContent = `${shown} ${plur} dans « ${gfiltreNom} »`;
+    else if (q) gcount.textContent = `${shown} ${plur} pour « ${search.value.trim()} »`;
+    else gcount.textContent = `${shown} ${plur}`;
+  }
+  if (greset) greset.hidden = !gfiltre && !q;
+}
+
+for (const chip of gchips) {
+  chip.addEventListener("click", () => {
+    gfiltre = chip.dataset.gfilter;
+    gfiltreNom = chip.textContent.trim();
+    for (const c of gchips) {
+      c.classList.toggle("is-on", c === chip);
+      c.setAttribute("aria-pressed", String(c === chip));
+    }
+    applyGloss();
+  });
+}
+greset?.addEventListener("click", () => {
+  gfiltre = "";
+  gfiltreNom = "";
+  if (search) search.value = "";
+  for (const c of gchips) {
+    const all = c.dataset.gfilter === "";
+    c.classList.toggle("is-on", all);
+    c.setAttribute("aria-pressed", String(all));
+  }
+  applyGloss();
 });
+search?.addEventListener("input", applyGloss);
 
 // Solana en direct : chiffres publics du réseau via PublicNode
 const RPC = "https://solana-rpc.publicnode.com";

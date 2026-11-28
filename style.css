@@ -440,8 +440,12 @@ p { margin: 0; }
 .search input::placeholder { color: #7b8294; }
 .search input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
 
-.gloss { margin: 24px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.gloss { margin: 20px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .gloss div { padding: 18px 20px; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--line); }
+.gloss-cat { display: inline-block; margin-bottom: 8px; font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--soft); }
+.gloss-ask { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.gloss-ask h2 { font-size: clamp(22px, 2.8vw, 28px); }
+.gloss-ask .actions { margin-top: 0; }
 .gloss dt { font-weight: 800; font-size: 18px; color: var(--ink); }
 .gloss dt span { margin-left: 6px; font-weight: 700; font-size: 15px; color: var(--emerald); }
 .gloss dt span::before {

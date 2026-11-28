@@ -22,7 +22,7 @@
 <link rel="canonical" href="https://seekerdefrance.com/glossaire.html">
 <meta name="theme-color" content="#f6f5f1">
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=489759f9">
+<link rel="stylesheet" href="style.css?v=075222b7">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="img/logo-180.png">
 </head>
@@ -83,51 +83,99 @@
 </header>
 
 <main id="contenu">
-  <section id="glossaire" class="block page-top amb amb-violet">
+  <section id="glossaire" class="block page-top">
     <h1>Lexique</h1>
-    <p class="intro">Les mots anglais de Solana, expliqués simplement.</p>
+    <p class="intro">Les 50 mots anglais du Seeker et de Solana, traduits et expliqués simplement, sans jargon.</p>
     <aside class="bref" aria-label="En bref"><p class="bref-title">En bref</p><ul><li>Les mots anglais du Seeker et de Solana, traduits et expliqués.</li><li>Tapez un mot dans la barre de recherche pour le trouver tout de suite.</li><li>Un mot manque&nbsp;? Demandez-le-nous.</li></ul></aside>
-    <label class="search">
-      <span class="visually-hidden">Chercher un mot</span>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      <input type="search" placeholder="Chercher un mot (wallet, frais…)" data-search autocomplete="off">
-    </label>
+    <div class="tools">
+      <div class="chips" role="group" aria-label="Thèmes">
+        <button type="button" class="chip is-on" data-gfilter="" aria-pressed="true">Tous (50)</button>
+        <button type="button" class="chip" data-gfilter="debuter">Débuter</button>
+        <button type="button" class="chip" data-gfilter="seeker">Seeker</button>
+        <button type="button" class="chip" data-gfilter="reseau">Solana &amp; réseau</button>
+        <button type="button" class="chip" data-gfilter="defi">DeFi &amp; apps</button>
+        <button type="button" class="chip" data-gfilter="securite">Sécurité</button>
+      </div>
+      <label class="search">
+        <span class="visually-hidden">Chercher un mot</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" placeholder="Chercher un mot (wallet, frais, SKR…)" data-search autocomplete="off">
+      </label>
+    </div>
+    <div class="cat-status">
+      <p data-gloss-count>50 mots affichés</p>
+      <button type="button" class="link-btn" data-gloss-reset hidden>Tout réafficher</button>
+    </div>
     <dl class="gloss" data-gloss>
-      <div><dt>Wallet <span>portefeuille</span></dt><dd>L'app qui garde vos clés et vous permet d'envoyer et de recevoir des cryptos. Sur le Seeker, vos clés sont protégées dans le Seed Vault, une zone sécurisée du téléphone.</dd></div>
-      <div><dt>Seed phrase <span>phrase de récupération</span></dt><dd>Une liste de 12 ou 24 mots qui permet de retrouver votre portefeuille. Qui la connaît possède votre argent&nbsp;: notez-la sur papier, jamais en photo.</dd></div>
-      <div><dt>Address <span>adresse</span></dt><dd>L'identifiant public de votre portefeuille. Vous pouvez la partager pour recevoir des cryptos, sans risque.</dd></div>
-      <div><dt>Sign <span>signer</span></dt><dd>Approuver une action avec votre portefeuille. C'est l'équivalent d'une signature au bas d'un contrat&nbsp;: lisez avant.</dd></div>
-      <div><dt>SOL <span>la monnaie de Solana</span></dt><dd>La monnaie du réseau Solana. Elle sert à payer les frais de chaque transaction.</dd></div>
-      <div><dt>Fees <span>frais</span></dt><dd>Ce que vous payez au réseau pour chaque transaction. Sur Solana, les frais de base sont de 5&nbsp;000 lamports par signature, soit 0,000005&nbsp;SOL.</dd></div>
-      <div><dt>Token <span>token, jeton</span></dt><dd>Un actif numérique qui circule sur Solana, comme l'USDC, un dollar numérique.</dd></div>
-      <div><dt>Swap <span>échange</span></dt><dd>Convertir un token en un autre, par exemple des SOL en USDC.</dd></div>
-      <div><dt>Airdrop <span>même mot en français</span></dt><dd>Une distribution gratuite de tokens. Les vrais existent, les faux sont très nombreux&nbsp;: ne cliquez jamais sur un lien reçu en privé.</dd></div>
-      <div><dt>Staking <span>même mot en français</span></dt><dd>Immobiliser des SOL auprès d'un validateur pour aider à sécuriser le réseau, en échange d'une récompense.</dd></div>
-      <div><dt>dApp Store <span>même mot en français</span></dt><dd>La boutique d'apps Solana, installée d'origine sur le Seeker.</dd></div>
-      <div><dt>Seeker Genesis Token <span>jeton du Seeker</span></dt><dd>Un jeton unique lié à chaque Seeker. Il prouve que vous possédez vraiment l'appareil.</dd></div>
-      <div><dt>Devnet <span>réseau de test</span></dt><dd>Une copie de Solana pour les essais. Les SOL y sont gratuits et n'ont aucune valeur.</dd></div>
-      <div><dt>Seed Vault <span>coffre à clés</span></dt><dd>La zone sécurisée du Seeker où sont gardées vos clés privées. Vous validez avec l’empreinte digitale et un double appui.</dd></div>
-      <div><dt>Seeker ID <span>nom .skr</span></dt><dd>Votre nom lisible sur le Seeker, du type votrenom.skr, relié à votre portefeuille.</dd></div>
-      <div><dt>SKR <span>token du Seeker</span></dt><dd>Le token de l’écosystème Solana Mobile, distribué pendant les saisons.</dd></div>
-      <div><dt>Guardians <span>gardiens</span></dt><dd>Le réseau qui vérifie les appareils et examine les apps du dApp Store. On peut y staker ses SKR.</dd></div>
-      <div><dt>Season <span>saison</span></dt><dd>Une période pendant laquelle utiliser son Seeker et ses apps fait gagner des récompenses.</dd></div>
-      <div><dt>Private key <span>clé privée</span></dt><dd>Le code secret qui contrôle votre portefeuille. Il est tiré de votre phrase de récupération&nbsp;: qui a l’un ou l’autre peut vider le portefeuille. Sur le Seeker, elle reste dans le Seed Vault.</dd></div>
-      <div><dt>Seed Vault Wallet <span>le portefeuille du Seeker</span></dt><dd>L’app <strong>Wallet</strong> installée sur le Seeker. Elle utilise les clés gardées dans le Seed Vault&nbsp;: le Seed Vault est le coffre, le Seed Vault Wallet est l’app qui s’en sert.</dd></div>
-      <div><dt>Hardware wallet <span>portefeuille matériel</span></dt><dd>Un petit appareil, comme ceux de Ledger, qui garde vos clés hors d’un ordinateur ou d’un téléphone ordinaire. Le Seed Vault du Seeker suit la même idée, intégrée au téléphone.</dd></div>
-      <div><dt>USDC <span>dollar numérique</span></dt><dd>Un token dont la valeur suit celle du dollar américain&nbsp;: 1 USDC vaut environ 1&nbsp;$. On appelle ce genre de token un «&nbsp;stablecoin&nbsp;».</dd></div>
-      <div><dt>Burn <span>brûler, détruire</span></dt><dd>Détruire définitivement des tokens sur la blockchain&nbsp;: ils n’existent plus. Un «&nbsp;Buy &amp; Burn&nbsp;» consiste à racheter des tokens puis à les détruire, comme Solana Mobile le fait avec le SKR.</dd></div>
-      <div><dt>Validator <span>validateur</span></dt><dd>Un ordinateur qui fait fonctionner le réseau Solana&nbsp;: il vérifie les transactions et ajoute les nouveaux blocs. C’est auprès des validateurs qu’on stake ses SOL.</dd></div>
-      <div><dt>Lamport <span>la plus petite unité de SOL</span></dt><dd>Comme le centime pour l’euro, mais beaucoup plus petit&nbsp;: 1&nbsp;SOL = 1 milliard de lamports. Les frais sont souvent indiqués en lamports.</dd></div>
-      <div><dt>Slot <span>créneau, bloc</span></dt><dd>Un très court créneau de temps pendant lequel le réseau Solana produit un bloc de transactions. Depuis le 9 octobre 2026, il dure environ 200 millisecondes (400 auparavant).</dd></div>
-      <div><dt>Explorer <span>explorateur de blockchain</span></dt><dd>Un site qui montre publiquement tout ce qui se passe sur la blockchain&nbsp;: transactions, adresses, tokens. Pratique pour vérifier qu’un envoi est bien arrivé.</dd></div>
-      <div><dt>Mobile Wallet Adapter <span>connexion du portefeuille mobile</span></dt><dd>La technique qui permet à une app ou un site Solana de se connecter au portefeuille de votre téléphone, pour que vous approuviez une transaction.</dd></div>
-      <div><dt>Seeker Connect <span>connexion Seeker</span></dt><dd>Un bouton «&nbsp;Connect with Seeker&nbsp;» qui relie votre portefeuille à une app en un seul appui. Il remplace l’option technique Mobile Wallet Adapter, dans les apps qui l’adoptent.</dd></div>
-      <div><dt>NFT <span>jeton unique</span></dt><dd>Un token unique, qui ne s’échange pas contre un autre identique&nbsp;: une œuvre, un objet de jeu, un billet… Le Genesis Token du Seeker est un jeton de ce type, lié à l’appareil.</dd></div>
-      <div><dt>DeFi <span>finance décentralisée</span></dt><dd>Les apps qui permettent d’échanger, de prêter ou d’épargner des cryptos sans banque. Les gains possibles vont avec de vrais risques de perte.</dd></div>
-      <div><dt>Phishing <span>hameçonnage</span></dt><dd>Une arnaque qui imite un vrai site, une vraie app ou un vrai «&nbsp;support&nbsp;» pour vous faire donner votre phrase de récupération ou signer une transaction. Vérifiez toujours l’adresse du site.</dd></div>
-      <div><dt>Drainer <span>vide-portefeuille</span></dt><dd>Un faux site qui vous demande de «&nbsp;signer&nbsp;» une transaction&nbsp;: une fois signée, elle vide votre portefeuille. Souvent caché derrière un faux airdrop.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>Wallet <span>portefeuille</span></dt><dd>L’app qui garde vos clés et vous permet d’envoyer et de recevoir des cryptos. Sur le Seeker, vos clés sont protégées dans le Seed Vault, une zone sécurisée du téléphone.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>Seed phrase <span>phrase de récupération</span></dt><dd>Une liste de 12 ou 24 mots qui permet de retrouver votre portefeuille. Qui la connaît possède votre argent&nbsp;: notez-la sur papier, jamais en photo.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>Private key <span>clé privée</span></dt><dd>Le code secret qui contrôle votre portefeuille. Il est tiré de votre phrase de récupération&nbsp;: qui a l’un ou l’autre peut vider le portefeuille. Sur le Seeker, elle reste dans le Seed Vault.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>Address <span>adresse</span></dt><dd>L’identifiant public de votre portefeuille. Vous pouvez la partager pour recevoir des cryptos, sans risque.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>Sign <span>signer</span></dt><dd>Approuver une action avec votre portefeuille. C’est l’équivalent d’une signature au bas d’un contrat&nbsp;: lisez avant.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>SOL <span>la monnaie de Solana</span></dt><dd>La monnaie du réseau Solana. Elle sert à payer les frais de chaque transaction.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>Fees <span>frais</span></dt><dd>Ce que vous payez au réseau pour chaque transaction. Sur Solana, les frais de base sont de 5&nbsp;000 lamports par signature, soit 0,000005&nbsp;SOL.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>Token <span>token, jeton</span></dt><dd>Un actif numérique qui circule sur Solana, comme l’USDC, un dollar numérique.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>USDC <span>dollar numérique</span></dt><dd>Un token dont la valeur suit celle du dollar américain&nbsp;: 1 USDC vaut environ 1&nbsp;$. On appelle ce genre de token un «&nbsp;stablecoin&nbsp;».</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>Swap <span>échange</span></dt><dd>Convertir un token en un autre, par exemple des SOL en USDC.</dd></div>
+      <div data-theme="debuter"><span class="gloss-cat">Débuter</span><dt>dApp <span>application décentralisée</span></dt><dd>Une application qui fonctionne avec un portefeuille crypto et la blockchain (jeu, échange, paiement…) sans compte classique e-mail/mot de passe.</dd></div>
+
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>Seed Vault <span>coffre à clés</span></dt><dd>La zone sécurisée du Seeker où sont gardées vos clés privées. Vous validez avec l’empreinte digitale et un double appui.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>Seed Vault Wallet <span>le portefeuille du Seeker</span></dt><dd>L’app <strong>Wallet</strong> installée sur le Seeker. Elle utilise les clés gardées dans le Seed Vault&nbsp;: le Seed Vault est le coffre, le Seed Vault Wallet est l’app qui s’en sert.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>Seeker Genesis Token <span>jeton du Seeker</span></dt><dd>Un jeton unique lié à chaque Seeker. Il prouve que vous possédez vraiment l’appareil et donne accès aux récompenses et au badge «&nbsp;Seeker vérifié&nbsp;».</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>Seeker ID <span>nom .skr</span></dt><dd>Votre nom lisible sur le Seeker, du type votrenom.skr, relié à votre portefeuille. Plus simple à partager qu’une longue adresse.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>dApp Store <span>boutique d’apps Solana</span></dt><dd>La boutique d’apps Solana installée d’origine sur le Seeker. Elle compte plus de 1&nbsp;500 apps, sans commission de plateforme.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>SKR <span>token du Seeker</span></dt><dd>Le token de l’écosystème Solana Mobile, distribué pendant les saisons et utilisé pour le staking auprès des Guardians.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>Season <span>saison</span></dt><dd>Une période pendant laquelle utiliser son Seeker et les apps mises en avant peut rapporter des récompenses et des bonus.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>Guardians <span>gardiens</span></dt><dd>Des opérateurs indépendants (comme Helius et Jito depuis novembre 2026) qui vérifient les appareils et votent publiquement sur chaque nouvelle app du dApp Store. On peut y staker ses SKR.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>Seeker Connect <span>connexion Seeker</span></dt><dd>Un bouton «&nbsp;Connect with Seeker&nbsp;» qui relie votre portefeuille à une app en un seul appui. Il remplace l’option technique Mobile Wallet Adapter, dans les apps qui l’adoptent.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>Mobile Wallet Adapter <span>connexion du portefeuille mobile</span></dt><dd>La technique qui permet à une app ou un site Solana de se connecter au portefeuille de votre téléphone, pour que vous approuviez une transaction.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>TEEPIN <span>architecture de confiance du Seeker</span></dt><dd>Le système matériel et logiciel de Solana Mobile qui vérifie que le téléphone et ses apps sont authentiques, sans passer par un géant centralisé.</dd></div>
+      <div data-theme="seeker"><span class="gloss-cat">Seeker</span><dt>SIWS <span>connexion par signature</span></dt><dd>«&nbsp;Sign-In With Solana&nbsp;»&nbsp;: prouver qu’un portefeuille vous appartient en signant un simple message, sans transaction et sans frais. C’est la méthode utilisée pour notre badge Telegram.</dd></div>
+
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>Mainnet <span>réseau principal</span></dt><dd>Le vrai réseau Solana, où circulent de vraies cryptos qui ont une valeur réelle. Par opposition au Devnet, réservé aux tests.</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>Devnet <span>réseau de test</span></dt><dd>Une copie de Solana pour les essais. Les SOL y sont gratuits et n’ont aucune valeur.</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>Validator <span>validateur</span></dt><dd>Un ordinateur qui fait fonctionner le réseau Solana&nbsp;: il vérifie les transactions et ajoute les nouveaux blocs. C’est auprès des validateurs qu’on stake ses SOL.</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>Lamport <span>la plus petite unité de SOL</span></dt><dd>Comme le centime pour l’euro, mais beaucoup plus petit&nbsp;: 1&nbsp;SOL = 1 milliard de lamports. Les frais sont souvent indiqués en lamports.</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>Slot <span>créneau, bloc</span></dt><dd>Un très court créneau de temps pendant lequel le réseau Solana produit un bloc de transactions. Depuis le 9 octobre 2026, il dure environ 200 millisecondes (400 auparavant).</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>Explorer <span>explorateur de blockchain</span></dt><dd>Un site qui montre publiquement tout ce qui se passe sur la blockchain&nbsp;: transactions, adresses, tokens. Pratique pour vérifier qu’un envoi est bien arrivé.</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>RPC <span>relais vers la blockchain</span></dt><dd>Le serveur intermédiaire que votre portefeuille ou une app appelle pour lire vos soldes et envoyer vos transactions sur Solana.</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>Priority fee <span>frais de priorité</span></dt><dd>Un petit supplément facultatif en SOL pour faire passer votre transaction plus vite quand le réseau Solana est très chargé.</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>Rent <span>caution de compte</span></dt><dd>Une minuscule somme en SOL (environ 0,002&nbsp;SOL) bloquée quand vous recevez un nouveau token pour la première fois. Vous pouvez la récupérer en fermant le compte vide.</dd></div>
+      <div data-theme="reseau"><span class="gloss-cat">Solana &amp; réseau</span><dt>SPL / Token-2022 <span>standard des tokens Solana</span></dt><dd>Le format technique commun à presque tous les tokens sur Solana. Token-2022 est la version récente, utilisée par exemple pour le Seeker Genesis Token.</dd></div>
+
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>DeFi <span>finance décentralisée</span></dt><dd>Les apps qui permettent d’échanger, de prêter ou d’épargner des cryptos sans banque. Les gains possibles vont avec de vrais risques de perte.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>Staking <span>même mot en français</span></dt><dd>Immobiliser des SOL auprès d’un validateur pour aider à sécuriser le réseau, en échange d’une récompense.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>LST <span>staking liquide</span></dt><dd>Un token (comme le jitoSOL ou l’INF) qui représente des SOL en staking&nbsp;: il rapporte les récompenses tout en restant échangeable à tout moment, sans attendre le déblocage.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>DEX <span>bourse décentralisée</span></dt><dd>Une plateforme (comme Jupiter) où vous échangez des tokens directement depuis votre portefeuille, sans déposer votre argent chez un intermédiaire.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>Stablecoin <span>monnaie stable</span></dt><dd>Un token conçu pour suivre une monnaie classique (souvent le dollar, comme l’USDC, ou l’euro). Utile pour éviter les variations de prix du SOL.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>Slippage <span>écart de prix</span></dt><dd>La différence entre le prix affiché avant un échange et le prix réel au moment où il passe. Gardez-le bas pour éviter de payer trop cher.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>Airdrop <span>même mot en français</span></dt><dd>Une distribution gratuite de tokens. Les vrais existent, les faux sont très nombreux&nbsp;: ne cliquez jamais sur un lien reçu en privé.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>Burn <span>brûler, détruire</span></dt><dd>Détruire définitivement des tokens sur la blockchain&nbsp;: ils n’existent plus. Un «&nbsp;Buy &amp; Burn&nbsp;» consiste à racheter des tokens puis à les détruire, comme Solana Mobile le fait avec le SKR.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>NFT <span>jeton unique</span></dt><dd>Un token unique, qui ne s’échange pas contre un autre identique&nbsp;: une œuvre, un objet de jeu, un billet… Le Genesis Token du Seeker est un jeton de ce type, lié à l’appareil.</dd></div>
+      <div data-theme="defi"><span class="gloss-cat">DeFi &amp; apps</span><dt>DePIN <span>réseaux physiques décentralisés</span></dt><dd>Des apps (comme Grass, UpRock ou Acurast) qui utilisent votre connexion, votre capteur ou votre téléphone pour alimenter un réseau partagé en échange de récompenses.</dd></div>
+
+      <div data-theme="securite"><span class="gloss-cat">Sécurité</span><dt>Hardware wallet <span>portefeuille matériel</span></dt><dd>Un petit appareil, comme ceux de Ledger, qui garde vos clés hors d’un ordinateur ou d’un téléphone ordinaire. Le Seed Vault du Seeker suit la même idée, intégrée au téléphone.</dd></div>
+      <div data-theme="securite"><span class="gloss-cat">Sécurité</span><dt>Phishing <span>hameçonnage</span></dt><dd>Une arnaque qui imite un vrai site, une vraie app ou un vrai «&nbsp;support&nbsp;» pour vous faire donner votre phrase de récupération ou signer une transaction. Vérifiez toujours l’adresse du site.</dd></div>
+      <div data-theme="securite"><span class="gloss-cat">Sécurité</span><dt>Drainer <span>vide-portefeuille</span></dt><dd>Un faux site qui vous demande de «&nbsp;signer&nbsp;» une transaction&nbsp;: une fois signée, elle vide votre portefeuille. Souvent caché derrière un faux airdrop.</dd></div>
+      <div data-theme="securite"><span class="gloss-cat">Sécurité</span><dt>Rug pull <span>arnaque au tapis tiré</span></dt><dd>Un projet ou un token dont les créateurs disparaissent brutalement avec l’argent des acheteurs, faisant tomber la valeur à zéro.</dd></div>
+      <div data-theme="securite"><span class="gloss-cat">Sécurité</span><dt>Honeypot <span>piège à miel</span></dt><dd>Un faux token truqué qu’on peut acheter facilement, mais qu’il est techniquement impossible de revendre ensuite.</dd></div>
+      <div data-theme="securite"><span class="gloss-cat">Sécurité</span><dt>Revoke <span>révoquer une autorisation</span></dt><dd>Retirer à une app ou un site le droit qu’on lui avait donné d’accéder à un token de son portefeuille. Un bon réflexe si une app vous semble douteuse.</dd></div>
+      <div data-theme="securite"><span class="gloss-cat">Sécurité</span><dt>Memecoin <span>jeton communautaire très spéculatif</span></dt><dd>Un token créé autour d’une blague ou d’une tendance internet, sans utilité technique. Son prix peut grimper très vite… et tout perdre en quelques minutes.</dd></div>
     </dl>
-    <p class="empty" data-empty hidden>Aucun mot trouvé. Demandez-le-nous, il sera ajouté.</p>
+    <p class="empty" data-empty hidden>Aucun mot trouvé pour cette recherche. Essayez un autre mot ou réinitialisez les filtres.</p>
+  </section>
+
+  <section class="block">
+    <div class="panel gloss-ask">
+      <div>
+        <h2>Un mot manque au lexique&nbsp;?</h2>
+        <p class="intro">Si vous croisez un terme anglais sur votre Seeker ou dans une app du dApp Store, demandez-le-nous&nbsp;: on vous l’explique et on l’ajoute ici.</p>
+      </div>
+      <div class="actions">
+        <a class="pill pill-main" href="https://t.me/seekerdefrance">Demander sur Telegram</a>
+        <a class="pill pill-quiet" href="https://x.com/SeekerDeFrance">Écrire à @SeekerDeFrance</a>
+      </div>
+    </div>
   </section>
 </main>
 
@@ -177,6 +225,6 @@
 </footer>
 
 <script src="nav.js" defer></script>
-<script src="app.js?v=7900627a" defer></script>
+<script src="app.js?v=395976e4" defer></script>
 </body>
 </html>
