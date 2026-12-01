@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "misAJour": "2026-11-23",
+  "misAJour": "2026-11-30",
   "actus": [
+    {
+      "id": "showdown",
+      "date": "2026-11-30",
+      "dateTexte": "30 novembre 2026",
+      "etiquette": "Nouveauté",
+      "alaune": false,
+      "titre": "Showdown, un jeu de cartes, rejoint la Seeker Season avec un code pour les possesseurs de Seeker",
+      "resume": "Le jeu de cartes Showdown est disponible sur le dApp Store et fait partie de la Seeker Season : avec le code SKR, les possesseurs de Seeker reçoivent 3 000 Showpoints.",
+      "explication": [
+        "La Seeker Season, c’est la saison d’apps mises en avant pour les possesseurs de Seeker, souvent avec un avantage réservé. Après Sprouts le 23 novembre (voir notre article plus bas), Solana Mobile annonce sur X, le 30 novembre, l’arrivée de Showdown. C’est un jeu de cartes à collectionner : vous construisez votre paquet de cartes, vous affrontez d’autres joueurs et vous montez dans le classement.",
+        "Cette fois, l’annonce s’accompagne d’un avantage concret : 3 000 Showpoints avec le code SKR, puis un avatar Seeker exclusif après 10 victoires. Le post ne précise pas à quoi servent les Showpoints dans le jeu.",
+        "Pourquoi c’est important : la Seeker Season continue de s’agrandir, et elle ne se limite pas aux apps de jetons : un jeu y trouve aussi sa place."
+      ],
+      "effets": [
+        "Vous pouvez installer Showdown dès maintenant depuis le dApp Store de votre Seeker.",
+        "Entrez le code SKR dans le jeu pour recevoir vos 3 000 Showpoints.",
+        "Gagnez 10 parties pour débloquer l’avatar Seeker exclusif."
+      ],
+      "conseilTitre": "Jouez sereinement",
+      "conseils": [
+        "Installez le jeu seulement depuis le dApp Store de votre Seeker, jamais depuis un lien reçu en message.",
+        "Personne n’a besoin de vos 12 mots pour vous donner un code ou un bonus : si on vous les demande, c’est une arnaque."
+      ],
+      "sources": [
+        {
+          "nom": "Le post de Solana Mobile sur X (en anglais)",
+          "url": "https://x.com/solanamobile/status/2127455974092878111"
+        }
+      ]
+    },
     {
       "id": "trois-nouveautes",
       "date": "2026-11-23",
