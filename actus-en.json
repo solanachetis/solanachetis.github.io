@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "misAJour": "2026-11-30",
+  "actus": [
+    {
+      "id": "showdown",
+      "date": "2026-11-30",
+      "dateTexte": "November 30, 2026",
+      "etiquette": "Feature",
+      "alaune": false,
+      "titre": "Showdown card game joins Seeker Season with a bonus code for Seeker owners",
+      "resume": "The trading card game Showdown is live on the dApp Store as part of Seeker Season: enter code SKR to claim 3,000 Showpoints.",
+      "explication": [
+        "Seeker Season spotlights new apps for Seeker owners with exclusive perks. On November 30, Solana Mobile announced Showdown on X: a collectible card game where you build your deck and climb the leaderboard.",
+        "Seeker owners can enter the code SKR in-game to receive 3,000 Showpoints, plus unlock an exclusive Seeker avatar after 10 wins."
+      ],
+      "effets": [
+        "You can install Showdown right now from the Solana dApp Store on your Seeker.",
+        "Enter code SKR in the game to claim your 3,000 Showpoints.",
+        "Win 10 matches to unlock the exclusive Seeker avatar."
+      ],
+      "conseilTitre": "Play safely",
+      "conseils": [
+        "Only install apps from the Solana dApp Store, never from links sent in DMs.",
+        "No bonus code ever requires your recovery phrase."
+      ],
+      "sources": [
+        {
+          "nom": "Solana Mobile on X",
+          "url": "https://x.com/solanamobile/status/2127455974092878111"
+        }
+      ]
+    },
+    {
+      "id": "skr",
+      "date": "2026-11-03",
+      "dateTexte": "November 3, 2026",
+      "etiquette": "Rewards",
+      "alaune": false,
+      "titre": "SKR: Solana Mobile buys back and burns tokens every day",
+      "resume": "A daily buy-and-burn program for SKR is now live and has already burned over 1.1 million SKR on-chain.",
+      "explication": [
+        "Solana Mobile uses part of its validator commissions and Wallet app revenue to buy SKR on the market every day and permanently burn it on-chain."
+      ],
+      "effets": [
+        "No action required: the program runs automatically.",
+        "Every buyback and burn is publicly verifiable on-chain.",
+        "Amounts depend on ecosystem revenue and may vary over time."
+      ],
+      "conseilTitre": "Stay cautious",
+      "conseils": [
+        "Burning tokens does not guarantee that the price of SKR will rise. Not financial advice."
+      ],
+      "sources": [
+        {
+          "nom": "Solana Mobile Blog",
+          "url": "https://solanamobile.com/blog/skr-buy-and-burns-are-live"
+        }
+      ]
+    },
+    {
+      "id": "connect",
+      "date": "2026-10-21",
+      "dateTexte": "October 21, 2026",
+      "etiquette": "Feature",
+      "alaune": false,
+      "titre": "Seeker Connect: one-tap wallet connection for apps",
+      "resume": "A single \"Connect with Seeker\" button links your wallet to supported apps and websites in one tap.",
+      "explication": [
+        "Seeker Connect gives developers a clean, branded one-tap wallet connection flow across Android apps and mobile browsers."
+      ],
+      "effets": [
+        "No more picking a technical protocol then a wallet: just one tap.",
+        "Smoother connection in Chrome, Brave and Edge.",
+        "Other wallets keep working alongside Seeker Connect."
+      ],
+      "conseilTitre": null,
+      "conseils": [],
+      "sources": [
+        {
+          "nom": "Solana Mobile Blog",
+          "url": "https://solanamobile.com/blog/seeker-connect-one-tap-solana-wallet-connection"
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "date": "2026-10-14",
+      "dateTexte": "October 14, 2026",
+      "etiquette": "Partnership",
+      "alaune": false,
+      "titre": "Ledger becomes Solana Mobile's first hardware expansion partner",
+      "resume": "The Seeker app (dApp Store and wallet) will ship pre-installed on the Ledger Atom. Nothing changes for Seeker owners.",
+      "explication": [
+        "Announced in Paris at Ledger Op3n 2026, Ledger Atom is a new security device bringing the Solana dApp Store ecosystem to Ledger hardware."
+      ],
+      "effets": [
+        "If you own a Seeker, nothing changes: it remains fully supported.",
+        "Over 1,500 dApp Store apps will reach an even larger user base."
+      ],
+      "conseilTitre": null,
+      "conseils": [],
+      "sources": [
+        {
+          "nom": "Solana Mobile Blog",
+          "url": "https://solanamobile.com/blog/solana-mobile-announces-ledger-as-its-first-hardware-expansion-partner"
+        },
+        {
+          "nom": "Ledger reservation page",
+          "url": "https://ledger.com/seeker"
+        }
+      ]
+    }
+  ]
+}
