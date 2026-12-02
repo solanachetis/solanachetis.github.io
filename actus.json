@@ -1,7 +1,41 @@
 {
   "version": 1,
-  "misAJour": "2026-11-30",
+  "misAJour": "2026-12-01",
   "actus": [
+    {
+      "id": "apps-for-you",
+      "date": "2026-12-01",
+      "dateTexte": "1er décembre 2026",
+      "etiquette": "Nouveauté",
+      "alaune": false,
+      "titre": "L'app Wallet vous propose maintenant des apps choisies pour vous",
+      "resume": "Nouveauté dans l'app Wallet : « Apps for You », une sélection d’apps du dApp Store affichée directement sur l’écran de votre portefeuille.",
+      "explication": [
+        "L'app Wallet, c’est l’app Wallet installée d’origine sur le Seeker. Jusqu’ici, pour découvrir de nouvelles apps, il fallait ouvrir le dApp Store et chercher soi-même. Solana Mobile annonce sur X, le 1er décembre, une nouvelle partie appelée « Apps for You » (des apps pour vous).",
+        "Elle se trouve sur l’écran principal du portefeuille, celui qui montre vos avoirs. On y voit une sélection des meilleures apps du dApp Store, qui change régulièrement. Si une app est déjà installée sur votre Seeker, un seul appui suffit pour l’ouvrir.",
+        "Pourquoi c’est important : le dApp Store compte plus de 850 apps, et il n’est pas facile de s’y retrouver. Cette vitrine dans le portefeuille aide à repérer les apps du moment sans avoir à chercher."
+      ],
+      "effets": [
+        "Ouvrez l’app Wallet : la sélection « Apps for You » apparaît sur l’écran de votre portefeuille.",
+        "La liste change de temps en temps : revenez-y pour découvrir d’autres apps.",
+        "Une app déjà installée s’ouvre d’un appui, sans passer par le dApp Store."
+      ],
+      "conseilTitre": "Découvrez sans vous presser",
+      "conseils": [
+        "Une app mise en avant n’est pas une recommandation d’investir : lisez sa fiche dans le dApp Store avant de l’installer ou d’y connecter votre portefeuille.",
+        "Installez les apps seulement depuis le dApp Store de votre Seeker, jamais depuis un lien reçu en message."
+      ],
+      "sources": [
+        {
+          "nom": "Le post de Solana Mobile sur X",
+          "url": "https://x.com/solanamobile/status/2127807299158933760"
+        },
+        {
+          "nom": "La boutique Solana Mobile",
+          "url": "https://store.solanamobile.com"
+        }
+      ]
+    },
     {
       "id": "showdown",
       "date": "2026-11-30",
