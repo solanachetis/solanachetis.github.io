@@ -1,7 +1,38 @@
 {
   "version": 1,
-  "misAJour": "2026-12-01",
+  "misAJour": "2026-12-10",
   "actus": [
+    {
+      "id": "premier-jour",
+      "date": "2026-12-10",
+      "dateTexte": "10 décembre 2026",
+      "etiquette": "Nouveauté",
+      "alaune": false,
+      "titre": "Solana Mobile publie un guide pour votre premier jour avec le Seeker",
+      "resume": "Un mode d’emploi officiel pour allumer votre Seeker, créer votre portefeuille, choisir votre nom en .skr, ouvrir une première app et faire une première transaction.",
+      "explication": [
+        "Le 10 décembre, Solana Mobile a publié sur son blog un guide pour les nouveaux propriétaires. Il suit le même ordre que ce que vous ferez en vrai : démarrer le téléphone, créer (ou importer) votre portefeuille app Wallet, choisir votre nom .skr, ouvrir une première app du dApp Store, puis recevoir un peu de SOL et envoyer un premier paiement.",
+        "Points à retenir du guide : le portefeuille affiche 24 mots de récupération, à noter sur la carte papier fournie dans la boîte. Le nom .skr est public et ne peut pas être changé plus tard. Pour envoyer un paiement, il faut laisser au moins 0,005 SOL pour les frais, et une transaction confirmée ne peut pas être annulée. Le guide indique aussi que le dApp Store compte plus de 1 800 apps, et que l’onglet « Seeker Activity » du portefeuille permet de suivre votre usage si vous activez le suivi d’activité dans les réglages.",
+        "Pourquoi c’est important : c’est la première fois que Solana Mobile regroupe tout le départ en un seul texte. Pour un débutant, c’est la source la plus sûre, car elle vient de l’éditeur du téléphone."
+      ],
+      "effets": [
+        "Si vous venez de recevoir votre Seeker, vous avez un pas-à-pas officiel à suivre dans l’ordre.",
+        "Le guide rappelle que le nom .skr (votre identité) et le jeton SKR (le jeton de l’écosystème) sont deux choses différentes.",
+        "Il décrit comment lier votre Seeker Genesis Token à votre compte, ce qui permet aux apps participantes de vous reconnaître comme propriétaire d’un Seeker."
+      ],
+      "conseilTitre": "Protégez vos 24 mots",
+      "conseils": [
+        "Gardez la carte loin du téléphone, ne photographiez pas les mots et ne les mettez dans aucune note en ligne. Personne du support ne vous les demandera jamais.",
+        "Si un message vous promet une récompense, ouvrez le dApp Store vous-même et cherchez l’offre là-bas : un lien reçu peut mener à une fausse page.",
+        "Pour votre premier envoi, commencez par un petit montant test et vérifiez le nom ou l’adresse avant de valider."
+      ],
+      "sources": [
+        {
+          "nom": "Le blog de Solana Mobile (en anglais)",
+          "url": "https://solanamobile.com/blog/your-first-day-with-seeker"
+        }
+      ]
+    },
     {
       "id": "apps-for-you",
       "date": "2026-12-01",
