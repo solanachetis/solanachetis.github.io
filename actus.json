@@ -1,7 +1,38 @@
 {
   "version": 1,
-  "misAJour": "2026-12-10",
+  "misAJour": "2026-12-14",
   "actus": [
+    {
+      "id": "anodos",
+      "date": "2026-12-14",
+      "dateTexte": "14 décembre 2026",
+      "etiquette": "Récompenses",
+      "alaune": false,
+      "titre": "Anodos, une app bancaire, rejoint la Seeker Season avec un bonus pour les premiers inscrits",
+      "resume": "L’app Anodos est disponible sur le dApp Store et fait partie de la Seeker Season : les premiers possesseurs de Seeker qui s’inscrivent, déposent au moins 100 $ et font une transaction reçoivent un bonus en PAXG.",
+      "explication": [
+        "La Seeker Season, c’est la saison d’apps mises en avant pour les possesseurs de Seeker, souvent avec un avantage réservé. Après Sprouts et Showdown (voir nos articles plus bas), Solana Mobile annonce sur X, le 14 décembre, l’arrivée d’Anodos. Solana Mobile la présente comme une app bancaire pensée pour la vie privée et pour garder la maîtrise de son argent.",
+        "Le bonus est limité aux premiers arrivés : 10 $ en PAXG pour les 100 premiers, puis 5 $ en PAXG pour les 900 suivants. Pour l’obtenir, il faut s’inscrire, déposer au moins 100 $ et faire une transaction. En plus, tous les possesseurs de Seeker touchent 10 % des revenus de parrainage pendant 3 mois. Le post ne précise pas les pays acceptés ni les conditions d’inscription.",
+        "Pourquoi c’est important : après les jeux, la Seeker Season accueille une app d’argent du quotidien. Ici, il faut déposer de l’argent pour profiter du bonus, ce qui demande plus de prudence qu’un simple jeu."
+      ],
+      "effets": [
+        "Vous pouvez installer Anodos dès maintenant depuis le dApp Store de votre Seeker.",
+        "Le bonus va seulement aux 1 000 premiers qui remplissent les trois conditions (inscription, dépôt de 100 $ minimum, une transaction) : il peut déjà être épuisé.",
+        "Si vous invitez d’autres personnes, vous recevez 10 % des revenus de parrainage pendant 3 mois."
+      ],
+      "conseilTitre": "Avant de déposer",
+      "conseils": [
+        "Ne déposez jamais d’argent juste pour un bonus : lisez d’abord les conditions de l’app, notamment les pays acceptés et ce qu’il faut fournir pour retirer votre argent.",
+        "Le bonus est versé en PAXG, un jeton dont la valeur peut baisser comme monter.",
+        "Installez l’app seulement depuis le dApp Store de votre Seeker, et ne donnez jamais vos 12 mots : personne n’en a besoin pour vous verser un bonus."
+      ],
+      "sources": [
+        {
+          "nom": "Le post de Solana Mobile sur X (en anglais)",
+          "url": "https://x.com/solanamobile/status/2132532372545388731"
+        }
+      ]
+    },
     {
       "id": "premier-jour",
       "date": "2026-12-10",
