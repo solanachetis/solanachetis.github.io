@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "misAJour": "2026-12-14",
+  "misAJour": "2026-12-17",
   "actus": [
+    {
+      "id": "soldes-noel",
+      "date": "2026-12-17",
+      "dateTexte": "17 décembre 2026",
+      "etiquette": "Bon plan",
+      "alaune": false,
+      "titre": "Soldes de fin d’année : le Seeker est à 250 $ jusqu’au 1er janvier",
+      "resume": "Solana Mobile baisse le Seeker de moitié pour les fêtes : 250 $ au lieu de 500 $, livraison gratuite, du 17 décembre au 1er janvier.",
+      "explication": [
+        "Le 17 décembre, Solana Mobile a annoncé sur X une remise de 50 % sur le Seeker pour offrir le téléphone pendant les fêtes. La boutique officielle affiche bien 500 $, une remise de 250 $ et un total de 250 $, avec la livraison gratuite (vérifié le 18 décembre 2026). Le visuel officiel indique qu’on peut payer en SKR, en USDC ou par carte bancaire.",
+        "C’est la deuxième fois que le Seeker passe à moitié prix : la remise de Breakpoint s’était arrêtée le 17 novembre (voir notre article plus bas). Pourquoi c’est important : c’est le prix le plus bas affiché par la boutique, et l’offre a une date de fin claire."
+      ],
+      "effets": [
+        "La remise apparaît toute seule dans le panier de la boutique, sans code promo.",
+        "L’offre court du 17 décembre au 1er janvier.",
+        "Le prix de 250 $ est hors taxes et autres frais variables : le total final peut être plus élevé."
+      ],
+      "conseilTitre": "Avant d’acheter",
+      "conseils": [
+        "Commandez uniquement sur store.solanamobile.com : une « promo Seeker » reçue en message privé ou sur un autre site est presque toujours une arnaque.",
+        "Pour la France, vérifiez le total final (TVA et éventuels frais d’importation) avant de payer."
+      ],
+      "sources": [
+        {
+          "nom": "Le post de Solana Mobile sur X (en anglais)",
+          "url": "https://x.com/solanamobile/status/2133637624112017644"
+        },
+        {
+          "nom": "La boutique officielle",
+          "url": "https://store.solanamobile.com"
+        }
+      ]
+    },
+    {
+      "id": "decembre",
+      "date": "2026-12-16",
+      "dateTexte": "16 décembre 2026",
+      "etiquette": "Nouveauté",
+      "alaune": false,
+      "titre": "Lettre de décembre : 1 850 apps, 3,6 millions de SKR brûlés et un nouveau jeu dans la Seeker Season",
+      "resume": "Solana Mobile publie son point du mois : le dApp Store dépasse les 1 850 apps, le programme de rachat du SKR a déjà détruit environ 3,6 millions de jetons, et le jeu Blight Rangers rejoint la Seeker Season.",
+      "explication": [
+        "Chaque mois, Solana Mobile résume sur son blog ce qui s’est passé sur le Seeker. La lettre du 16 décembre rappelle des annonces déjà expliquées ici (le groupe de travail post-quantique, la section « Apps for You » du portefeuille, le code SKR de Showdown) et ajoute plusieurs nouvelles.",
+        "Les chiffres : le dApp Store compte plus de 1 850 apps (il en comptait plus de 1 500 en octobre). Une partie des revenus de app Wallet finance le rachat et la destruction (« burn ») de SKR : environ 3,6 millions de SKR ont été détruits jusqu’ici. Côté Seeker Season, le jeu Blight Rangers arrive : on défend une ville contre des zombies, avec quatre héros gratuits à garder, et jusqu’à 60 % de réduction sur les achats dans le jeu pour les possesseurs de Seeker.",
+        "La lettre cite aussi de nouvelles apps sur le dApp Store (Rarible, Solana City, Home’s Journey, Moonstone, StonksApp, Nyraa, RHEA) et le concours de développeurs Long Tail, organisé avec CoinGecko et Superteam : 439 projets envoyés pour le Seeker, gagnants annoncés d’ici le 22 décembre. Pourquoi c’est important : la boutique grandit vite et la Seeker Season continue d’ajouter des avantages réservés au Seeker."
+      ],
+      "effets": [
+        "Dans Blight Rangers, les quatre héros gratuits restent à vous et les achats en jeu sont moins chers avec un Seeker.",
+        "Pour trouver de nouvelles apps, regardez « Apps for You » dans app Wallet ou cherchez leur nom dans le dApp Store.",
+        "Le programme de destruction du SKR continue. Cela ne garantit rien sur son prix, qui peut baisser comme monter."
+      ],
+      "conseilTitre": "Avant d’installer",
+      "conseils": [
+        "Installez les apps seulement depuis le dApp Store de votre Seeker, et ne donnez jamais vos mots de récupération pour un bonus.",
+        "Plusieurs nouvelles apps servent à échanger des jetons ou des actions « tokenisées » : elles comportent un risque de perte, ne mettez que ce que vous pouvez perdre."
+      ],
+      "sources": [
+        {
+          "nom": "Le blog de Solana Mobile (en anglais)",
+          "url": "https://solanamobile.com/blog/this-month-on-seeker-solana-mobile-joins-the-post-quantum-push-new-seeker-season-2-perks-and-everything-you-missed"
+        }
+      ]
+    },
     {
       "id": "anodos",
       "date": "2026-12-14",
@@ -374,7 +437,7 @@
       "etiquette": "Bon plan",
       "alaune": false,
       "titre": "Offre terminée : le Seeker était à moitié prix jusqu’au 17 novembre",
-      "resume": "Solana Mobile a vendu le Seeker 250 $ au lieu de 500 $, livraison offerte, jusqu’à la fin de la conférence Breakpoint. L’offre est finie : la boutique affiche de nouveau 500 $ (vérifié le 24 novembre 2026).",
+      "resume": "Solana Mobile a vendu le Seeker 250 $ au lieu de 500 $, livraison offerte, jusqu’à la fin de la conférence Breakpoint. L’offre est finie : la boutique affiche de nouveau 500 $ (vérifié le 24 novembre 2026). Une nouvelle remise de 50 % court du 17 décembre au 1er janvier : voir notre article plus haut.",
       "explication": [
         "L’annonce figure dans le point d’étape du 20 octobre publié par Solana Mobile, qui fait aussi le bilan de CLOCK IN, son concours de création d’apps pour le Seeker. La remise court jusqu’au 17 novembre, dernier jour de Breakpoint, la grande conférence annuelle de Solana, qui se tient cette année à Londres du 15 au 17 novembre.",
         "Pourquoi maintenant ? Solana Mobile compte déjà plus de 121 000 Seeker activés et un record de 793 développeurs qui créent des apps pour lui. Baisser le prix pendant Breakpoint, c’est attirer de nouveaux utilisateurs au moment où tout l’écosystème Solana regarde."
