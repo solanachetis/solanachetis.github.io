@@ -88,7 +88,7 @@
       "date": "2026-10-14",
       "dateTexte": "October 14, 2026",
       "etiquette": "Partnership",
-      "alaune": false,
+      "alaune": true,
       "titre": "Ledger becomes Solana Mobile's first hardware expansion partner",
       "resume": "The Seeker app (dApp Store and wallet) will ship pre-installed on the Ledger Atom. Nothing changes for Seeker owners.",
       "explication": [
