@@ -1,33 +1,317 @@
 {
   "version": 1,
-  "misAJour": "2026-11-30",
+  "misAJour": "2026-12-17",
   "actus": [
+    {
+      "id": "soldes-noel",
+      "date": "2026-12-17",
+      "dateTexte": "December 17, 2026",
+      "etiquette": "Deal",
+      "alaune": false,
+      "titre": "Holiday sale: the Seeker is $250 until January 1",
+      "resume": "Solana Mobile cuts the Seeker's price in half for the holidays: $250 instead of $500, with free shipping, from December 17 to January 1.",
+      "explication": [
+        "On December 17, Solana Mobile announced on X a 50% discount on the Seeker so you can give the phone as a holiday gift. The official store shows $500, a $250 discount and a total of $250, with free shipping (checked on December 18, 2026). The official visual says you can pay in SKR, USDC or by card.",
+        "This is the second time the Seeker has gone half price: the Breakpoint discount ended on November 17 (see our article below). Why it matters: it's the lowest price the store has shown, and the offer has a clear end date."
+      ],
+      "effets": [
+        "The discount is applied automatically in the store's cart, no promo code needed.",
+        "The offer runs from December 17 to January 1.",
+        "The $250 price excludes taxes and other variable fees: the final total may be higher."
+      ],
+      "conseilTitre": "Before you buy",
+      "conseils": [
+        "Only order from store.solanamobile.com: a \"Seeker deal\" received in a DM or on another website is almost always a scam.",
+        "Check the final total (taxes and any import fees for your country) before paying."
+      ],
+      "sources": [
+        {
+          "nom": "Solana Mobile's post on X",
+          "url": "https://x.com/solanamobile/status/2133637624112017644"
+        },
+        {
+          "nom": "The official store",
+          "url": "https://store.solanamobile.com"
+        }
+      ]
+    },
+    {
+      "id": "decembre",
+      "date": "2026-12-16",
+      "dateTexte": "December 16, 2026",
+      "etiquette": "New",
+      "alaune": false,
+      "titre": "December update: 1,850 apps, 3.6 million SKR burned and a new game in Seeker Season",
+      "resume": "Solana Mobile publishes its monthly update: the dApp Store passes 1,850 apps, the SKR buyback program has already destroyed about 3.6 million tokens, and the game Blight Rangers joins Seeker Season.",
+      "explication": [
+        "Every month, Solana Mobile sums up on its blog what happened on the Seeker. The December 16 update recaps announcements already explained here (the post-quantum working group, the \"Apps for You\" section of the wallet, the Showdown SKR code) and adds several new items.",
+        "The numbers: the dApp Store has more than 1,850 apps (it had more than 1,500 in October). Part of app Wallet's revenue funds the buyback and burn of SKR: about 3.6 million SKR have been destroyed so far. On the Seeker Season side, the game Blight Rangers arrives: you defend a city against zombies, with four free heroes to keep, and up to 60% off in-game purchases for Seeker owners.",
+        "The update also lists new apps on the dApp Store (Rarible, Solana City, Home's Journey, Moonstone, StonksApp, Nyraa, RHEA) and the Long Tail developer contest, run with CoinGecko and Superteam: 439 projects submitted for the Seeker, winners announced by December 22. Why it matters: the store is growing fast and Seeker Season keeps adding perks reserved for Seeker owners."
+      ],
+      "effets": [
+        "In Blight Rangers, the four free heroes are yours to keep and in-game purchases are cheaper with a Seeker.",
+        "To find new apps, check \"Apps for You\" in app Wallet or search for their name in the dApp Store.",
+        "The SKR burn program continues. It guarantees nothing about its price, which can go down as well as up."
+      ],
+      "conseilTitre": "Before you install",
+      "conseils": [
+        "Only install apps from your Seeker's dApp Store, and never give your recovery phrase for a bonus.",
+        "Several new apps are for trading tokens or \"tokenized\" stocks: they carry a risk of loss, so only put in what you can afford to lose."
+      ],
+      "sources": [
+        {
+          "nom": "The Solana Mobile blog",
+          "url": "https://solanamobile.com/blog/this-month-on-seeker-solana-mobile-joins-the-post-quantum-push-new-seeker-season-2-perks-and-everything-you-missed"
+        }
+      ]
+    },
+    {
+      "id": "anodos",
+      "date": "2026-12-14",
+      "dateTexte": "December 14, 2026",
+      "etiquette": "Rewards",
+      "alaune": false,
+      "titre": "Anodos, a banking app, joins Seeker Season with a bonus for early sign-ups",
+      "resume": "The Anodos app is available on the dApp Store and is part of Seeker Season: the first Seeker owners who sign up, deposit at least $100 and make a transaction get a bonus in PAXG.",
+      "explication": [
+        "Seeker Season is the season of apps highlighted for Seeker owners, often with a reserved perk. After Sprouts and Showdown (see our articles below), Solana Mobile announced Anodos on X on December 14. Solana Mobile presents it as a banking app designed for privacy and for staying in control of your money.",
+        "The bonus is first come, first served: $10 in PAXG for the first 100, then $5 in PAXG for the next 900. To get it, you need to sign up, deposit at least $100 and make a transaction. On top of that, all Seeker owners get 10% of referral revenue for 3 months. The post doesn't say which countries are accepted or what the sign-up requirements are.",
+        "Why it matters: after games, Seeker Season now welcomes an everyday money app. Here you have to deposit money to get the bonus, which calls for more caution than a simple game."
+      ],
+      "effets": [
+        "You can install Anodos right now from your Seeker's dApp Store.",
+        "The bonus only goes to the first 1,000 people who meet all three conditions (sign-up, $100 minimum deposit, one transaction): it may already be gone.",
+        "If you invite other people, you get 10% of referral revenue for 3 months."
+      ],
+      "conseilTitre": "Before you deposit",
+      "conseils": [
+        "Never deposit money just for a bonus: first read the app's terms, especially the accepted countries and what you'll need to provide to withdraw your money.",
+        "The bonus is paid in PAXG, a token whose value can go down as well as up.",
+        "Only install the app from your Seeker's dApp Store, and never give your recovery phrase: nobody needs it to pay you a bonus."
+      ],
+      "sources": [
+        {
+          "nom": "Solana Mobile's post on X",
+          "url": "https://x.com/solanamobile/status/2132532372545388731"
+        }
+      ]
+    },
+    {
+      "id": "premier-jour",
+      "date": "2026-12-10",
+      "dateTexte": "December 10, 2026",
+      "etiquette": "New",
+      "alaune": false,
+      "titre": "Solana Mobile publishes a guide to your first day with the Seeker",
+      "resume": "An official walkthrough to turn on your Seeker, create your wallet, pick your .skr name, open a first app and make a first transaction.",
+      "explication": [
+        "On December 10, Solana Mobile published a guide for new owners on its blog. It follows the same order you'll go through in real life: start the phone, create (or import) your app Wallet, pick your .skr name, open a first app from the dApp Store, then receive a little SOL and send a first payment.",
+        "Key points from the guide: the wallet shows 24 recovery words, to be written on the paper card included in the box. The .skr name is public and can't be changed later. To send a payment, you need to leave at least 0.005 SOL for fees, and a confirmed transaction can't be reversed. The guide also says the dApp Store has more than 1,800 apps, and that the wallet's \"Seeker Activity\" tab lets you track your usage if you turn on activity tracking in settings.",
+        "Why it matters: it's the first time Solana Mobile has put the whole setup in a single text. For a beginner, it's the safest source, since it comes from the phone's maker."
+      ],
+      "effets": [
+        "If you just received your Seeker, you have an official step-by-step guide to follow in order.",
+        "The guide reminds you that the .skr name (your identity) and the SKR token (the ecosystem token) are two different things.",
+        "It explains how to link your Seeker Genesis Token to your account, so participating apps can recognize you as a Seeker owner."
+      ],
+      "conseilTitre": "Protect your 24 words",
+      "conseils": [
+        "Keep the card away from the phone, don't photograph the words and don't store them in any online note. Support will never ask for them.",
+        "If a message promises you a reward, open the dApp Store yourself and look for the offer there: a link you receive can lead to a fake page.",
+        "For your first transfer, start with a small test amount and check the name or address before confirming."
+      ],
+      "sources": [
+        {
+          "nom": "The Solana Mobile blog",
+          "url": "https://solanamobile.com/blog/your-first-day-with-seeker"
+        }
+      ]
+    },
+    {
+      "id": "apps-for-you",
+      "date": "2026-12-01",
+      "dateTexte": "December 1, 2026",
+      "etiquette": "New",
+      "alaune": false,
+      "titre": "app Wallet now suggests apps picked for you",
+      "resume": "New in app Wallet: \"Apps for You\", a selection of dApp Store apps shown right on your wallet screen.",
+      "explication": [
+        "app Wallet is the Wallet app pre-installed on the Seeker. Until now, to discover new apps you had to open the dApp Store and search yourself. On December 1, Solana Mobile announced on X a new section called \"Apps for You\".",
+        "It sits on the wallet's main screen, the one that shows your holdings. It displays a selection of top dApp Store apps that changes regularly. If an app is already installed on your Seeker, a single tap opens it.",
+        "Why it matters: the dApp Store has more than 1,500 apps, and it isn't easy to find your way around. This showcase in the wallet helps you spot trending apps without searching."
+      ],
+      "effets": [
+        "Open the Wallet app: the \"Apps for You\" selection appears on your wallet screen.",
+        "The list changes from time to time: come back to discover other apps.",
+        "An app that's already installed opens in one tap, without going through the dApp Store."
+      ],
+      "conseilTitre": "Explore at your own pace",
+      "conseils": [
+        "A featured app is not a recommendation to invest: read its dApp Store listing before installing it or connecting your wallet.",
+        "Only install apps from your Seeker's dApp Store, never from a link received in a message."
+      ],
+      "sources": [
+        {
+          "nom": "Solana Mobile's post on X",
+          "url": "https://x.com/solanamobile/status/2127807299158933760"
+        },
+        {
+          "nom": "The Solana Mobile store",
+          "url": "https://store.solanamobile.com"
+        }
+      ]
+    },
     {
       "id": "showdown",
       "date": "2026-11-30",
       "dateTexte": "November 30, 2026",
-      "etiquette": "Feature",
+      "etiquette": "New",
       "alaune": false,
-      "titre": "Showdown card game joins Seeker Season with a bonus code for Seeker owners",
-      "resume": "The trading card game Showdown is live on the dApp Store as part of Seeker Season: enter code SKR to claim 3,000 Showpoints.",
+      "titre": "Showdown, a card game, joins Seeker Season with a code for Seeker owners",
+      "resume": "The card game Showdown is available on the dApp Store and is part of Seeker Season: with the code SKR, Seeker owners get 3,000 Showpoints.",
       "explication": [
-        "Seeker Season spotlights new apps for Seeker owners with exclusive perks. On November 30, Solana Mobile announced Showdown on X: a collectible card game where you build your deck and climb the leaderboard.",
-        "Seeker owners can enter the code SKR in-game to receive 3,000 Showpoints, plus unlock an exclusive Seeker avatar after 10 wins."
+        "Seeker Season is the season of apps highlighted for Seeker owners, often with a reserved perk. After Sprouts on November 23 (see our article below), Solana Mobile announced Showdown on X on November 30. It's a collectible card game: you build your deck, face other players and climb the leaderboard.",
+        "This time the announcement comes with a concrete perk: 3,000 Showpoints with the code SKR, then an exclusive Seeker avatar after 10 wins. The post doesn't say what Showpoints are used for in the game.",
+        "Why it matters: Seeker Season keeps growing, and it isn't limited to token apps: games have their place too."
       ],
       "effets": [
-        "You can install Showdown right now from the Solana dApp Store on your Seeker.",
-        "Enter code SKR in the game to claim your 3,000 Showpoints.",
-        "Win 10 matches to unlock the exclusive Seeker avatar."
+        "You can install Showdown right now from your Seeker's dApp Store.",
+        "Enter the code SKR in the game to get your 3,000 Showpoints.",
+        "Win 10 games to unlock the exclusive Seeker avatar."
       ],
       "conseilTitre": "Play safely",
       "conseils": [
-        "Only install apps from the Solana dApp Store, never from links sent in DMs.",
-        "No bonus code ever requires your recovery phrase."
+        "Only install the game from your Seeker's dApp Store, never from a link received in a message.",
+        "Nobody needs your recovery phrase to give you a code or a bonus: if someone asks for it, it's a scam."
       ],
       "sources": [
         {
-          "nom": "Solana Mobile on X",
+          "nom": "Solana Mobile's post on X",
           "url": "https://x.com/solanamobile/status/2127455974092878111"
+        }
+      ]
+    },
+    {
+      "id": "trois-nouveautes",
+      "date": "2026-11-23",
+      "dateTexte": "November 23, 2026",
+      "etiquette": "Rewards",
+      "alaune": false,
+      "titre": "Seeker Season: four apps offer perks to Seeker owners",
+      "resume": "In its November update, Solana Mobile lists the bonuses reserved for Seeker owners in four dApp Store apps, plus new arrivals in the store.",
+      "explication": [
+        "Solana Mobile regularly publishes a progress update on its blog. The November 23 one first recaps announcements already explained here: the Seeker app coming to the Ledger Atom, the first Guardians reviewing apps, the CLOCK IN winners, the SKR buyback and burn, and Seeker Connect. What's new are the perks of the current Seeker Season, which Solana Mobile calls \"Seeker Season 2\".",
+        "How a season works: selected apps offer a bonus to people who use them with a Seeker. This time, four apps are named, all available now in the dApp Store."
+      ],
+      "effets": [
+        "Byefun (collectible cards): 20% extra points and a weekly draw, reserved for Seekers, to win graded cards.",
+        "BlockRips: every Seeker gets one free pull, with a chance to get a graded card.",
+        "Panda Merge (a game where you grow a panda): a free gift, 10% more in-game earnings for life, and your .skr name shown on the leaderboard.",
+        "Twist (short videos where you guess the ending): an exclusive badge was given to people who signed up in launch week.",
+        "The dApp Store passed 1,500 apps on October 22. Among the newcomers, the strategy game Turnfolk gives 600 \"Crowns\" and rare items to Seeker Genesis Token holders (your Seeker's unique token)."
+      ],
+      "conseilTitre": "Play without risk",
+      "conseils": [
+        "Draws and card packs are based on chance: enjoy the free pulls, but don't spend money hoping to win.",
+        "The update also mentions trading apps (copy trading, prediction bets): they can make you lose money. This is not investment advice.",
+        "Only install these apps from your Seeker's dApp Store, never from a link received in a DM."
+      ],
+      "sources": [
+        {
+          "nom": "The Solana Mobile blog",
+          "url": "https://solanamobile.com/blog/three-firsts-for-seeker-hardware-expansion-new-guardians-and-skr-burns"
+        }
+      ]
+    },
+    {
+      "id": "sprouts",
+      "date": "2026-11-23",
+      "dateTexte": "November 23, 2026",
+      "etiquette": "New",
+      "alaune": false,
+      "titre": "Sprouts, the CLOCK IN winning app, is available on the dApp Store",
+      "resume": "Sprouts, which rounds up your swaps and sets the spare change aside, can now be installed on your Seeker. It joins Seeker Season.",
+      "explication": [
+        "On November 10, Solana Mobile revealed the winners of CLOCK IN, its app contest for the Seeker: Sprouts took first place (see our article below). At that point, not all winning apps were published. On November 23, Solana Mobile announced on X that Sprouts is available now in the dApp Store, and that it's part of Seeker Season, the season of apps highlighted for Seeker owners.",
+        "How Sprouts works: when you swap tokens on Solana, the app rounds up the amount and turns the difference, the \"spare change\", into SKR or other supported tokens. Solana Mobile says it was designed exclusively for the Seeker.",
+        "Why it matters: a winning app goes from the contest to your phone. It shows the kind of apps CLOCK IN wanted to bring to the Seeker."
+      ],
+      "effets": [
+        "You can find Sprouts in your Seeker's dApp Store and try it today.",
+        "The app acts on your swaps: each round-up is converted into tokens, so a small amount goes out with every transaction.",
+        "In this post, Solana Mobile doesn't detail any specific Seeker Season perk for Sprouts."
+      ],
+      "conseilTitre": "Stay in control",
+      "conseils": [
+        "SKR and other tokens can lose value: setting spare change aside in tokens is not risk-free saving. This is not financial advice.",
+        "Start with small amounts, read what the app asks you to sign, and only install it from your Seeker's dApp Store."
+      ],
+      "sources": [
+        {
+          "nom": "Solana Mobile's post on X",
+          "url": "https://x.com/solanamobile/status/2124911857672614323"
+        },
+        {
+          "nom": "The CLOCK IN winners",
+          "url": "https://solanamobile.com/blog/clock-in-hackathon-winners"
+        }
+      ]
+    },
+    {
+      "id": "guardians",
+      "date": "2026-11-11",
+      "dateTexte": "November 11, 2026",
+      "etiquette": "Security",
+      "alaune": false,
+      "titre": "The first Guardians now review dApp Store apps",
+      "resume": "Solana Mobile introduces the first third-party \"Guardians\": independent operators who check every new app and every update submitted to the dApp Store.",
+      "explication": [
+        "The dApp Store is the app store built into the Seeker. Before, Solana Mobile reviewed the apps. Now Guardians vote too. The first outside ones are Helius and Jito, joining Solana Mobile. Anza, DoubleZero and Triton One are set to join later.",
+        "How it works: each Guardian stakes a 250,000 SKR bond to take part, runs automated checks (scanning for malicious code, checking store rules), then votes to approve or reject. If enough Guardians approve, the release moves to the next approval step. Guardians are paid in SKR for this work.",
+        "It matters because their votes are recorded publicly on the blockchain: anyone can see when and how they voted, in a live feed on Solana Mobile's website. Review no longer depends on a single company."
+      ],
+      "effets": [
+        "Nothing changes in how you find and install an app: it all happens behind the scenes.",
+        "Every new app and every dApp Store update now goes through this review, and the voting history is public.",
+        "Apps already in the store stay there; their next updates will be reviewed by the Guardians."
+      ],
+      "conseilTitre": "Stay cautious",
+      "conseils": [
+        "This review doesn't guarantee that an app is safe or bug-free. Keep your habits: read what an app asks you to sign and don't put in more money than you can afford to lose."
+      ],
+      "sources": [
+        {
+          "nom": "The Solana Mobile blog",
+          "url": "https://solanamobile.com/blog/introducing-the-first-solana-mobile-guardians"
+        }
+      ]
+    },
+    {
+      "id": "clock-in-gagnants",
+      "date": "2026-11-10",
+      "dateTexte": "November 10, 2026",
+      "etiquette": "New",
+      "alaune": false,
+      "titre": "CLOCK IN: the ten winning apps for the Seeker are announced",
+      "resume": "Solana Mobile reveals the winners of CLOCK IN, its app contest for the Seeker: ten winning projects, $135,000 in total prizes.",
+      "explication": [
+        "CLOCK IN is a contest (a \"hackathon\") run by Solana Mobile with RadiantsDAO: developer teams had to build crypto mobile apps designed for the Seeker. In its November 10 announcement, Solana Mobile reveals the ten main winners ($125,000 in USDC) and two special prizes. On October 20, it had announced that projects had moved to the judging phase.",
+        "The podium: Sprouts in first place ($30,000), an app that rounds your swaps up to the next dollar and invests the spare change; Vanna Protocol ($25,000), for lending and trading; Glyf ($20,000), a keyboard you can pay with. Others include Battle Cities, a tank game, Gali, an open-world game, Mobiloot, which puts staking rewards toward a mobile plan, and Envelope, for private payments. Two $10,000 special prizes go to PAYtience (SKR track) and Gali (ORE track).",
+        "Why it matters: these apps show what your Seeker could be used for. Several use SKR or phone features, for example SKR as fuel in Battle Cities, or activating an eSIM from the Seeker with Mobiloot. Winning teams get featured in the dApp Store, marketing support and Seekers."
+      ],
+      "effets": [
+        "Keep an eye on the dApp Store: winners are encouraged to publish their apps there, with a feature spot.",
+        "Several apps have practical uses (payments, games, mobile plan), not just finance.",
+        "A winning app isn't necessarily available right away: the announcement talks about projects to keep improving before release."
+      ],
+      "conseilTitre": "Stay cautious",
+      "conseils": [
+        "Winning a prize doesn't mean risk-free. Before using an app that touches your money (lending, trading, payments), start with a very small amount you're willing to lose. This is not financial advice."
+      ],
+      "sources": [
+        {
+          "nom": "The Solana Mobile blog",
+          "url": "https://solanamobile.com/blog/clock-in-hackathon-winners"
         }
       ]
     },
@@ -38,23 +322,86 @@
       "etiquette": "Rewards",
       "alaune": false,
       "titre": "SKR: Solana Mobile buys back and burns tokens every day",
-      "resume": "A daily buy-and-burn program for SKR is now live and has already burned over 1.1 million SKR on-chain.",
+      "resume": "A buyback-and-burn program for SKR, the Seeker ecosystem token, now runs every day and has passed 1.1 million SKR destroyed.",
       "explication": [
-        "Solana Mobile uses part of its validator commissions and Wallet app revenue to buy SKR on the market every day and permanently burn it on-chain."
+        "SKR is the Solana Mobile ecosystem token, the one used for Seeker rewards. In its November 3 announcement, Solana Mobile explains that it uses part of its revenue to buy SKR on the market, then \"burn\" it: the tokens are permanently destroyed on the blockchain and no longer exist. Purchases started on October 15, 2026 and have happened every day since.",
+        "The money comes from two sources: the commissions earned by Solana Mobile's validator (a computer that helps run the Solana network) and the fees from operations in app Wallet, such as swaps or the USDC Earn Vault. The first monthly order was 24,573 USDC, and the first daily purchase, on October 15, burned 60,885 SKR. As of November 3, more than 1.1 million SKR had been burned.",
+        "Why it matters: fewer tokens in circulation is a way to tie SKR supply to real use of the ecosystem. Solana Mobile says more activity on the Seeker, more apps and new partners like Ledger should increase its revenue, and therefore the amounts bought back."
       ],
       "effets": [
-        "No action required: the program runs automatically.",
-        "Every buyback and burn is publicly verifiable on-chain.",
-        "Amounts depend on ecosystem revenue and may vary over time."
+        "Nothing to do: the program runs on its own, with no action on your part.",
+        "Every purchase and every burn is public: you can check them on a blockchain explorer, at the address Solana Mobile gives in its article. It also publishes a total on its SKR page.",
+        "Amounts depend on current revenue: the burn pace may change."
       ],
       "conseilTitre": "Stay cautious",
       "conseils": [
-        "Burning tokens does not guarantee that the price of SKR will rise. Not financial advice."
+        "These figures come from Solana Mobile itself. Burning tokens doesn't guarantee that the price of SKR will rise: it can also fall. This is not financial advice."
       ],
       "sources": [
         {
-          "nom": "Solana Mobile Blog",
+          "nom": "The Solana Mobile blog",
           "url": "https://solanamobile.com/blog/skr-buy-and-burns-are-live"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-01-a-fake-skr-claim-app-slipped-into-the-da",
+      "date": "2026-11-01",
+      "dateTexte": "November 1, 2026",
+      "etiquette": "Security",
+      "alaune": false,
+      "titre": "A fake \"SKR Claim\" app slipped into the dApp Store",
+      "resume": "For about an hour, a malicious app featured in the dApp Store asked users for their recovery phrase. Solana Mobile removed it.",
+      "explication": [
+        "Solana Mobile announced it on November 1 on its official X account. An app called \"SKR Claim\", sent by an outside party, was submitted to the dApp Store, the Seeker's app store. After unauthorized access to the app publishing portal, the \"App Spotlight\" area (featured apps) and the Quests screen were changed to show it. The app asked users to enter their recovery phrase, the list of secret words that gives control of a wallet.",
+        "It stayed featured for an hour, then was removed from the store. Solana Mobile says it is also removing it from phones where it had been installed. Its team found and fixed the flaw that allowed linking to an app that wasn't fully published.",
+        "Why it matters: the name \"SKR Claim\" imitated a claim of SKR, the Seeker's token, and the app appeared in the official store. Even a trusted place can, rarely, display a trap. Solana Mobile reminds users that it will never ask for your recovery phrase, for crypto, or to connect your wallet to another app or website to receive a token distribution."
+      ],
+      "effets": [
+        "If you didn't enter anything in a \"SKR Claim\" app, there's nothing to do: the app was removed and the flaw fixed.",
+        "If it's still on your Seeker, delete it: Solana Mobile is removing it from phones.",
+        "A request for your recovery phrase, for crypto, or to connect your wallet \"to receive SKR\" is always a scam, according to Solana Mobile itself."
+      ],
+      "conseilTitre": "If you entered your words",
+      "conseils": [
+        "Consider that wallet lost: create a new one and move whatever is left to it as soon as possible, from your Seeker.",
+        "Never type your secret words into an app or website, even one that appears in the official store."
+      ],
+      "sources": [
+        {
+          "nom": "Solana Mobile's post on X",
+          "url": "https://x.com/solanamobile/status/2116962140301266959"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-26-seeker-mr10-update-september-security-pa",
+      "date": "2026-10-26",
+      "dateTexte": "October 26, 2026",
+      "etiquette": "Update",
+      "alaune": false,
+      "titre": "Seeker MR10 update: September security patches and coffre-fort du Seeker ready for larger transactions",
+      "resume": "Solana Mobile published the release notes for the Seeker's MR10 update: security fixes and a coffre-fort du Seeker able to sign larger transactions.",
+      "explication": [
+        "Each Seeker system update has a number (\"MR\" followed by a number), and Solana Mobile details its contents in its official documentation. The MR10 page there is dated October 26, 2026. It follows MR9, which brought the August security patches and better color accuracy for HDR10 videos.",
+        "This time, two things change. First, security: MR10 adds the Android and component maker security patches for September 2026, along with various bug fixes. Second, coffre-fort du Seeker, the vault built into the Seeker that keeps your keys and signs your operations: it now accepts transactions up to 4,096 bytes.",
+        "Why it matters: Solana is preparing larger transactions, called \"Transaction V1\" (proposal SIMD-0296). A larger transaction can hold more information at once. With this update, your Seeker's coffre-fort du Seeker will be able to sign them fully, once apps start using them."
+      ],
+      "effets": [
+        "Your Seeker gets the September 2026 security patches: known Android flaws are fixed.",
+        "coffre-fort du Seeker is ready for Solana's larger transactions (up to 4,096 bytes).",
+        "The update is small: 191 MB for \"Global\" Seekers (serial number starting with SM02G) and 189 MB for European Seekers (number starting with SM02E).",
+        "Your serial number is in Settings > About phone > Model and hardware."
+      ],
+      "conseilTitre": "Install it from the phone",
+      "conseils": [
+        "System updates come through the phone itself. Never install an \"update\" file received by link or DM: it's a common scam.",
+        "Plug in your Seeker or make sure its battery is well charged before installing an update."
+      ],
+      "sources": [
+        {
+          "nom": "The Solana Mobile documentation",
+          "url": "https://docs.solanamobile.com/seeker/release-notes/mr10"
         }
       ]
     },
@@ -62,24 +409,58 @@
       "id": "connect",
       "date": "2026-10-21",
       "dateTexte": "October 21, 2026",
-      "etiquette": "Feature",
+      "etiquette": "New",
       "alaune": false,
-      "titre": "Seeker Connect: one-tap wallet connection for apps",
-      "resume": "A single \"Connect with Seeker\" button links your wallet to supported apps and websites in one tap.",
+      "titre": "Seeker Connect: connect to apps in one tap",
+      "resume": "A \"Connect with Seeker\" button links your wallet to the apps that adopt it, in a single tap.",
       "explication": [
-        "Seeker Connect gives developers a clean, branded one-tap wallet connection flow across Android apps and mobile browsers."
+        "Seeker Connect is a tool for app and website builders. It replaces the technical \"Mobile Wallet Adapter\" option with a Seeker-branded button."
       ],
       "effets": [
-        "No more picking a technical protocol then a wallet: just one tap.",
-        "Smoother connection in Chrome, Brave and Edge.",
-        "Other wallets keep working alongside Seeker Connect."
+        "No more picking a \"protocol\" and then a wallet: just one button.",
+        "In Chrome, Brave and Edge, no more permission prompt that blocked the connection when you declined it.",
+        "Other wallets keep working. The button only appears in apps that integrate it."
       ],
       "conseilTitre": null,
       "conseils": [],
       "sources": [
         {
-          "nom": "Solana Mobile Blog",
+          "nom": "The Solana Mobile blog",
           "url": "https://solanamobile.com/blog/seeker-connect-one-tap-solana-wallet-connection"
+        }
+      ]
+    },
+    {
+      "id": "clockin",
+      "date": "2026-10-20",
+      "dateTexte": "October 20, 2026",
+      "etiquette": "Deal",
+      "alaune": false,
+      "titre": "Offer ended: the Seeker was half price until November 17",
+      "resume": "Solana Mobile sold the Seeker for $250 instead of $500, with free shipping, until the end of the Breakpoint conference. The offer is over: the store shows $500 again (checked on November 24, 2026). A new 50% discount runs from December 17 to January 1: see our article above.",
+      "explication": [
+        "The announcement is in Solana Mobile's October 20 progress update, which also reviews CLOCK IN, its app-building contest for the Seeker. The discount ran until November 17, the last day of Breakpoint, Solana's big annual conference, held this year in London from November 15 to 17.",
+        "Why now? Solana Mobile already counts more than 121,000 activated Seekers and a record 793 developers building apps for it. Cutting the price during Breakpoint is a way to attract new users while the whole Solana ecosystem is watching."
+      ],
+      "effets": [
+        "The 50% discount was applied automatically at checkout, no promo code needed.",
+        "The offer lasted until November 17, while stocks lasted.",
+        "The store showed $250 excluding taxes and other variable fees: the final price could be higher.",
+        "Already have a Seeker? Seeker Season continues, with new apps on the dApp Store such as Xona, Mentioned and RUNUP."
+      ],
+      "conseilTitre": "Before you buy",
+      "conseils": [
+        "Only order from store.solanamobile.com: a \"Seeker deal\" received in a DM or on another website is almost always a scam.",
+        "Before paying, check the final total and that shipping to your country is offered."
+      ],
+      "sources": [
+        {
+          "nom": "The Solana Mobile blog",
+          "url": "https://solanamobile.com/blog/the-clock-in-builds-are-in-what’s-next-on-seeker"
+        },
+        {
+          "nom": "The official store",
+          "url": "https://store.solanamobile.com"
         }
       ]
     },
@@ -90,23 +471,24 @@
       "etiquette": "Partnership",
       "alaune": true,
       "titre": "Ledger becomes Solana Mobile's first hardware expansion partner",
-      "resume": "The Seeker app (dApp Store and wallet) will ship pre-installed on the Ledger Atom. Nothing changes for Seeker owners.",
+      "resume": "The Seeker app (dApp Store and wallet in one) will ship pre-installed on the Ledger Atom. If you own a Seeker, nothing changes.",
       "explication": [
-        "Announced in Paris at Ledger Op3n 2026, Ledger Atom is a new security device bringing the Solana dApp Store ecosystem to Ledger hardware."
+        "Announced in Paris during the Ledger Op3n 2026 event. Ledger is launching a security device called Ledger Atom; signatures and approvals on it go through its secure mode."
       ],
       "effets": [
         "If you own a Seeker, nothing changes: it remains fully supported.",
-        "Over 1,500 dApp Store apps will reach an even larger user base."
+        "dApp Store apps, more than 1,500 on the Seeker today, are also expected to come to the Ledger Atom.",
+        "The Ledger Atom will be sold only on Ledger's official website. Reservations are open; no price or delivery date has been announced."
       ],
       "conseilTitre": null,
       "conseils": [],
       "sources": [
         {
-          "nom": "Solana Mobile Blog",
+          "nom": "The Solana Mobile blog",
           "url": "https://solanamobile.com/blog/solana-mobile-announces-ledger-as-its-first-hardware-expansion-partner"
         },
         {
-          "nom": "Ledger reservation page",
+          "nom": "Ledger's reservation page",
           "url": "https://ledger.com/seeker"
         }
       ]

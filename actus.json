@@ -87,7 +87,7 @@
       "conseils": [
         "Ne déposez jamais d’argent juste pour un bonus : lisez d’abord les conditions de l’app, notamment les pays acceptés et ce qu’il faut fournir pour retirer votre argent.",
         "Le bonus est versé en PAXG, un jeton dont la valeur peut baisser comme monter.",
-        "Installez l’app seulement depuis le dApp Store de votre Seeker, et ne donnez jamais vos 12 mots : personne n’en a besoin pour vous verser un bonus."
+        "Installez l’app seulement depuis le dApp Store de votre Seeker, et ne donnez jamais vos 24 mots : personne n’en a besoin pour vous verser un bonus."
       ],
       "sources": [
         {
@@ -138,7 +138,7 @@
       "explication": [
         "L'app Wallet, c’est l’app Wallet installée d’origine sur le Seeker. Jusqu’ici, pour découvrir de nouvelles apps, il fallait ouvrir le dApp Store et chercher soi-même. Solana Mobile annonce sur X, le 1er décembre, une nouvelle partie appelée « Apps for You » (des apps pour vous).",
         "Elle se trouve sur l’écran principal du portefeuille, celui qui montre vos avoirs. On y voit une sélection des meilleures apps du dApp Store, qui change régulièrement. Si une app est déjà installée sur votre Seeker, un seul appui suffit pour l’ouvrir.",
-        "Pourquoi c’est important : le dApp Store compte plus de 850 apps, et il n’est pas facile de s’y retrouver. Cette vitrine dans le portefeuille aide à repérer les apps du moment sans avoir à chercher."
+        "Pourquoi c’est important : le dApp Store compte plus de 1 500 apps, et il n’est pas facile de s’y retrouver. Cette vitrine dans le portefeuille aide à repérer les apps du moment sans avoir à chercher."
       ],
       "effets": [
         "Ouvrez l’app Wallet : la sélection « Apps for You » apparaît sur l’écran de votre portefeuille.",
@@ -182,7 +182,7 @@
       "conseilTitre": "Jouez sereinement",
       "conseils": [
         "Installez le jeu seulement depuis le dApp Store de votre Seeker, jamais depuis un lien reçu en message.",
-        "Personne n’a besoin de vos 12 mots pour vous donner un code ou un bonus : si on vous les demande, c’est une arnaque."
+        "Personne n’a besoin de vos 24 mots pour vous donner un code ou un bonus : si on vous les demande, c’est une arnaque."
       ],
       "sources": [
         {
