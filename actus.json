@@ -1,7 +1,38 @@
 {
   "version": 1,
-  "misAJour": "2026-12-17",
+  "misAJour": "2026-12-21",
   "actus": [
+    {
+      "id": "morfi",
+      "date": "2026-12-21",
+      "dateTexte": "21 décembre 2026",
+      "etiquette": "Récompenses",
+      "alaune": false,
+      "titre": "Morfi, une app où l’on mise sur des opinions, rejoint la Seeker Season",
+      "resume": "L’app Morfi Markets est disponible sur le dApp Store. Pendant trois semaines, un classement réservé aux possesseurs de Seeker met en jeu 1 000 $ en USDC par semaine.",
+      "explication": [
+        "La Seeker Season, c’est la saison d’apps mises en avant pour les possesseurs de Seeker, souvent avec un avantage réservé. Après l’app bancaire Anodos et le jeu Blight Rangers (voir nos articles plus bas), Solana Mobile annonce sur X, le 21 décembre, l’arrivée de Morfi Markets. L’app propose des « marchés d’opinion » : on y prend position, avec de l’argent, sur des sujets de sport, de crypto et d’autres thèmes.",
+        "Deux avantages sont annoncés pour les possesseurs de Seeker : des classements à part, avec 1 000 $ en USDC (un jeton qui suit le dollar) à se partager chaque semaine pendant trois semaines, et un badge exclusif dès la première opération. Le post ne donne ni les règles du classement, ni le nombre de gagnants, ni les pays acceptés.",
+        "Pourquoi c’est important : la Seeker Season ne met pas seulement en avant des jeux gratuits. Ici, il faut miser son propre argent pour participer, et on peut le perdre."
+      ],
+      "effets": [
+        "Morfi Markets s’installe depuis le dApp Store de votre Seeker.",
+        "Les classements réservés aux Seeker durent trois semaines à partir de l’annonce, soit jusque vers le 11 janvier 2027.",
+        "Le badge demande de faire une première opération, donc d’engager de l’argent."
+      ],
+      "conseilTitre": "Avant de miser",
+      "conseils": [
+        "Un classement ou un badge n’est pas une raison de miser : vous pouvez perdre toute votre mise. Si vous n’êtes pas à l’aise avec cette idée, passez votre chemin.",
+        "Lisez d’abord les conditions de l’app et vérifiez que ce type de service est autorisé là où vous vivez. Ne laissez pas un mineur s’en servir.",
+        "Installez l’app seulement depuis le dApp Store de votre Seeker, et ne donnez jamais vos 24 mots."
+      ],
+      "sources": [
+        {
+          "nom": "Le post de Solana Mobile sur X (en anglais)",
+          "url": "https://x.com/solanamobile/status/2135062952000512489"
+        }
+      ]
+    },
     {
       "id": "soldes-noel",
       "date": "2026-12-17",
@@ -478,7 +509,7 @@
       "effets": [
         "Si vous avez un Seeker, rien ne change : il reste entièrement pris en charge.",
         "Les apps du dApp Store, plus de 1 500 aujourd’hui sur le Seeker, doivent aussi arriver sur le Ledger Atom.",
-        "Le Ledger Atom sera vendu uniquement sur le site officiel de Ledger. Les réservations sont ouvertes ; ni prix ni date de livraison n’ont été annoncés."
+        "Le Ledger Atom sera vendu uniquement sur le site officiel de Ledger. Les réservations sont ouvertes : 849 € pour l’édition Founders, dont 100 € à la réservation et 749 € à l’expédition. Ledger vise la mi-2027, une date qui peut encore changer (vérifié le 24 décembre 2026)."
       ],
       "conseilTitre": null,
       "conseils": [],
