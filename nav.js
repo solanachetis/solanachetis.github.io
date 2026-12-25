@@ -1,9 +1,19 @@
-// Sur téléphone, fait défiler la barre d'onglets jusqu'à la page en cours
-const nav = document.querySelector(".nav");
-const actif = nav?.querySelector('[aria-current="page"]');
-if (nav && actif && nav.scrollWidth > nav.clientWidth) {
-  nav.scrollLeft = actif.offsetLeft - nav.offsetLeft - (nav.clientWidth - actif.offsetWidth) / 2;
+// Menu plein écran du téléphone
+const menu = document.querySelector("dialog.menu");
+document.querySelector("[data-menu]")?.addEventListener("click", () => menu.showModal());
+menu?.addEventListener("click", (e) => {
+  if (e.target === menu || e.target.closest("[data-fermer], a")) menu.close();
+});
+
+// Une adresse comme securite.html#perdu ou actualites.html#ledger ouvre le bon volet
+function ouvrir() {
+  const cible = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (!cible) return;
+  const volet = cible.matches("details") ? cible : cible.querySelector(":scope > details");
+  if (volet && !volet.open) {
+    volet.open = true;
+    cible.scrollIntoView();
+  }
 }
-const bord = () => nav?.classList.toggle("nav-fin", nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4);
-nav?.addEventListener("scroll", bord, { passive: true });
-bord();
+addEventListener("hashchange", ouvrir);
+ouvrir();

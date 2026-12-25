@@ -279,7 +279,7 @@ if (root) {
 
   function lancer() {
     const v = input.value.trim();
-    if (!v) { input.focus(); return; }
+    if (!v) { out.hidden = true; input.focus(); return; }
     const r = analyser(v);
     if (r.niveau === "seed") input.value = "";
     afficher(r);
@@ -291,6 +291,7 @@ if (root) {
     "Seeker neuf à -50 % chez un revendeur, livraison rapide ! Écrivez-moi en MP sur Telegram, paiement d'abord en USDC. Offre limitée, dernière chance.",
   ];
 
+  input.addEventListener("input", () => { out.hidden = true; });
   root.querySelector("[data-detect-go]").addEventListener("click", lancer);
   root.querySelector("[data-detect-clear]").addEventListener("click", () => {
     input.value = ""; out.hidden = true; input.focus();

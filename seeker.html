@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://solana-rpc.publicnode.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Le Solana Seeker expliqué en français — Seeker de France</title>
 <meta name="description" content="Le Solana Seeker expliqué en français : Seed Vault, Genesis Token, .skr, fiche technique officielle et où l'acheter.">
 <meta property="og:type" content="website">
@@ -15,280 +15,204 @@
 <meta property="og:image" content="https://seekerdefrance.com/img/apercu.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Seeker de France : tout pour votre Seeker, en français. Communauté non officielle.">
+<meta property="og:image:alt" content="Votre Seeker, en français : le téléphone vu de dos et de face. Seeker de France, communauté non officielle.">
 <meta property="og:url" content="https://seekerdefrance.com/seeker.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@SeekerFranceQG">
 <link rel="canonical" href="https://seekerdefrance.com/seeker.html">
-<meta name="theme-color" content="#f6f5f1">
+<meta name="theme-color" content="#0f0f0f">
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=170c5827">
+<link rel="stylesheet" href="style.css?v=4ae179b3">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="img/logo-180.png">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="tri-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+<!-- Icônes : trait de 1,75, bouts arrondis -->
+<svg class="sprite" aria-hidden="true"><defs>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z"/></symbol>
+  <symbol id="i-guide" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.7-3.200 8-7.500 9.5-4.3-1.5-7.5-4.8-7.5-9.500V6z"/><path d="M9 12l2.200 2.200L15.200 10"/></symbol>
+  <symbol id="i-apps" viewBox="0 0 24 24"><rect x="4" y="4" width="6.500" height="6.500" rx="1.800"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="1.800"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="1.800"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="1.800"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2h-1"/><path d="M7.500 9h6M7.500 12.500h6M7.500 16h3.500"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.500 20h19z"/><path d="M12 10v4.500M12 17.200v.01"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M10.700 18.500h2.600"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.300-4.300"/></symbol>
+</defs></svg>
 
-<!-- Icônes dessinées : trait de 2px, bouts arrondis -->
-<svg class="visually-hidden" aria-hidden="true">
-  <defs>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></symbol>
-    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M15 4l5 5L9 20H4v-5z"/><path d="M12.5 6.5l5 5M4 22h16"/></symbol>
-    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v9h14v-9M12 8c-1.5-3-5.5-3.5-5.5-1.2S10 8 12 8zm0 0c1.5-3 5.5-3.5 5.5-1.2S14 8 12 8z"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.8-3.4 8-8 9-4.6-1-8-4.2-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></symbol>
-    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 13H6.2z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></symbol>
-    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
-    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1.1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5V8m0 8v1.5"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7.5h8"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
-    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 3v4M17 5h4M5 17v4M3 19h4"/></symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
-    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M8 5l2 4M14 5l2 4"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12h13M13 7l5 5-5 5M4 6h6M4 18h6"/></symbol>
-    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 14l18-7-6 13-3-6-9 0z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></symbol>
-    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 8H6.2"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></symbol>
-    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8 20 3m-4 4 3 3m-5.5-.5 2 2"/></symbol>
-    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4.5M12 17.5v.01"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
-  </defs>
-</svg>
+<header class="top"><div class="w top-in">
+  <a class="brand" href="index.html"><img src="img/logo.png" width="44" height="44" alt=""><span>Seeker de France<small>Communauté non officielle</small></span></a>
+  <nav class="nav" aria-label="Navigation principale"><a href="seeker.html" aria-current="page">Le Seeker</a><a href="demarrer.html">Guide</a><a href="securite.html">Sécurité</a><a href="dapp-store.html">Apps</a><a href="actualites.html">Actualités</a><a href="glossaire.html">Lexique</a></nav>
+  <a class="lang" href="en/seeker.html" lang="en" hreflang="en" title="English version">EN</a>
+  <a class="tg" href="https://t.me/seekerdefrance">Telegram</a>
+  <button class="menu-b" type="button" data-menu aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg><span>Menu</span></button>
+</div></header>
 
-<header class="top">
-  <div class="top-in">
-    <a class="brand" href="index.html">
-      <img class="brand-logo" src="img/logo.png" width="40" height="40" alt="">
-      <span class="brand-text">Seeker de France<span class="brand-tag">Communauté non officielle</span></span>
-    </a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="seeker.html" aria-current="page">Le Seeker</a>
-      <a href="demarrer.html">Démarrer</a>
-      <a href="securite.html">Sécurité</a>
-      <a href="dapp-store.html">Apps</a>
-      <a href="actualites.html">Actualités</a>
-      <a href="glossaire.html">Lexique</a>
-    </nav>
-    <div class="top-actions">
-      <a class="pill pill-quiet" href="en/seeker.html" lang="en" hreflang="en" title="English version">EN</a>
-      <a class="pill pill-quiet pill-x" href="https://x.com/SeekerFranceQG" aria-label="Suivre @SeekerFranceQG sur X (Twitter)" title="@SeekerFranceQG sur X"><svg class="ico-x" aria-hidden="true"><use href="#i-x"/></svg><span class="hide-sm">@SeekerFranceQG</span></a>
-      <a class="pill pill-main" href="https://t.me/seekerdefrance">Telegram</a>
-    </div>
+<dialog class="menu" aria-label="Menu"><div class="menu-in">
+  <button type="button" class="menu-x" data-fermer><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg><span>Fermer</span></button>
+  <div class="menu-g">
+    <div><h2>Apprendre</h2><ul><li><a href="seeker.html">Le Seeker</a></li><li><a href="demarrer.html">Démarrer, pas à pas</a></li><li><a href="securite.html">Sécurité et urgence</a></li><li><a href="recompenses.html">Récompenses et SKR</a></li><li><a href="glossaire.html">Lexique</a></li></ul></div>
+    <div><h2>Utiliser</h2><ul><li><a href="dapp-store.html">90 apps expliquées</a></li><li><a href="detecteur.html">Détecteur d’arnaque</a></li><li><a href="actualites.html">Actualités</a></li><li><a href="app.html">L’application Android</a></li></ul></div>
+    <div><h2>Échanger</h2><ul><li><a href="https://t.me/seekerdefrance">Telegram</a></li><li><a href="https://discord.gg/HqWZEvDUhQ">Discord</a></li><li><a href="https://x.com/SeekerFranceQG">X</a></li><li><a href="verifier.html">Badge « Seeker vérifié »</a></li><li><a href="aide.html">Demander de l’aide</a></li><li><a href="pros.html">Développeurs</a></li></ul></div>
   </div>
-</header>
+  <a class="menu-en" href="en/seeker.html" lang="en" hreflang="en">English version</a>
+</div></dialog>
 
 <main id="contenu">
-  <section class="block page-top page-top-media">
-    <div>
-      <h1>Le Solana Seeker</h1>
-      <p class="intro">Le Seeker est le téléphone Android de Solana Mobile, conçu dès le départ pour la crypto. C’est le successeur du Saga.</p>
-    <aside class="bref" aria-label="En bref"><p class="bref-title">En bref</p><ul><li>Le Seeker est un téléphone Android pensé pour la crypto, par Solana Mobile.</li><li>Ses clés sont protégées dans le Seed Vault, et un Genesis Token prouve que c’est un vrai Seeker.</li><li>Achetez-le uniquement sur la boutique officielle de Solana Mobile.</li></ul><p class="bref-step"><span class="bars" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span>Parcours débutant&nbsp;: étape 1 sur 5</p></aside>
-    </div>
-    <figure class="hero-media">
-      <img src="img/seeker/seeker-duo.webp" width="800" height="800" alt="Deux Solana Seeker, l’un de dos, l’autre écran allumé" fetchpriority="high">
-    </figure>
-  </section>
-
-  <section class="block">
-    <h2>Ce qui le rend spécial</h2>
-    <ul class="facts facts-grid">
-      <li><svg class="ico"><use href="#i-key"/></svg><div><h3>Seed Vault</h3><p>Un coffre-fort intégré au téléphone qui garde vos clés privées dans une zone protégée par le matériel. Vous validez une transaction avec l’empreinte digitale et un double appui.</p></div></li>
-      <li><svg class="ico"><use href="#i-star"/></svg><div><h3>Genesis Token</h3><p>Un jeton unique créé une seule fois pour chaque Seeker. Il ne peut pas être transféré&nbsp;: il prouve que vous possédez vraiment l’appareil et débloque des récompenses.</p></div></li>
-      <li><svg class="ico"><use href="#i-globe"/></svg><div><h3>Seeker ID (.skr)</h3><p>Un nom lisible, du type <em>votrenom.skr</em>, relié à votre portefeuille. Plus simple à partager qu’une longue adresse.</p></div></li>
-      <li><svg class="ico"><use href="#i-bag"/></svg><div><h3>dApp Store</h3><p>La boutique d’apps de Solana (plus de 1&nbsp;850 apps, vérifiées par les Guardians depuis novembre 2026), installée d’origine. <a class="link" href="dapp-store.html">Voir les 90 apps en français</a></p></div></li>
-    </ul>
-    <ul class="gallery">
-      <li><figure><img src="img/seeker/seed-vault-bouton.webp" width="640" height="640" alt="La plaque Seed Vault au dos du Seeker" loading="lazy"><figcaption><strong>Le Seed Vault</strong>Gravé au dos&nbsp;: la sécurité est dans le matériel.</figcaption></figure></li>
-      <li><figure><img src="img/seeker/seeker-debout.webp" width="800" height="800" alt="Le Seeker debout, écran allumé" loading="lazy"><figcaption><strong>Écran AMOLED 6,36″</strong>120 Hz, verrouillage par empreinte.</figcaption></figure></li>
-      <li><figure><img src="img/seeker/seeker-dessous.webp" width="640" height="640" alt="Le dessous du Seeker, port USB-C et logo Solana" loading="lazy"><figcaption><strong>USB-C et charge sans fil</strong>Batterie de 4&nbsp;500&nbsp;mAh.</figcaption></figure></li>
-    </ul>
-    <p class="note">Photos&nbsp;: <a class="link" href="https://drive.google.com/drive/folders/1nBAP8JjbqvqDgIhzdESU_GjmuG3QWQDZ">kit presse officiel de Solana Mobile</a>.</p>
-  </section>
-
-  <section class="block">
-    <h2>Seeker vs un Android classique <span class="tag tag-advice">Notre conseil</span></h2>
-    <p class="intro">Concrètement, ce qui change par rapport à un smartphone Android habituel avec une app de portefeuille installée dessus.</p>
-    <div class="panel">
-      <ul class="checks">
-        <li><strong>Clés isolées par le matériel&nbsp;:</strong> sur un téléphone ordinaire, vos clés privées vivent dans la mémoire d’une application. Sur le Seeker, le <strong>Seed Vault</strong> les isole dans une zone séparée du système Android.</li>
-        <li><strong>Validation physique au double appui&nbsp;:</strong> chaque signature se confirme directement par empreinte digitale et double appui sur le téléphone, sans exposer votre phrase de récupération aux apps.</li>
-        <li><strong>Connexion en un geste&nbsp;:</strong> avec <strong>Seeker Connect</strong> et le dApp Store natif (0&nbsp;% de commission), vos apps Solana se connectent en un tap, en plus de toutes vos apps habituelles du Google Play Store.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="block">
-    <h2>Pour qui est fait le Seeker&nbsp;? <span class="tag tag-advice">Notre conseil</span></h2>
-    <p class="intro">Un avis honnête avant de sortir la carte bancaire&nbsp;: le Seeker n’est pas indispensable pour tout le monde.</p>
-    <div class="terms">
-      <div>
-        <h3>Intéressant si…</h3>
-        <ul class="checks">
-          <li>Vous utilisez déjà (ou voulez découvrir) Solana sur mobile&nbsp;: paiements, DeFi, jeux, DePIN.</li>
-          <li>Vous voulez une protection matérielle de vos clés sans devoir transporter un portefeuille matériel séparé.</li>
-          <li>Vous souhaitez profiter du dApp Store Solana et participer aux saisons et bonus réservés aux possesseurs.</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Pas indispensable si…</h3>
-        <ul class="checks">
-          <li>Vous n’utilisez jamais la crypto sur téléphone et cherchez simplement un smartphone classique.</li>
-          <li>Votre priorité absolue est la photo haut de gamme ou le jeu 3D très exigeant&nbsp;: le Seeker est un bon Android milieu de gamme, pensé d’abord pour le Web3.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <h2>Fiche technique</h2>
-    <table class="specs">
-      <tbody>
-        <tr><th scope="row">Système &amp; boutiques</th><td>Android avec Google Play Store + Solana dApp Store (1&nbsp;850+ apps)</td></tr>
-        <tr><th scope="row">Processeur</th><td>MediaTek Dimensity 7300 (8 cœurs), 5G</td></tr>
-        <tr><th scope="row">Mémoire</th><td>8 Go de RAM, 128 Go de stockage</td></tr>
-        <tr><th scope="row">Écran</th><td>AMOLED 6,36 pouces, 120 Hz</td></tr>
-        <tr><th scope="row">Appareils photo</th><td>108 MP à l’arrière, 32 MP à l’avant</td></tr>
-        <tr><th scope="row">Sécurité</th><td>Seed Vault matériel, capteur d’empreinte sur le bouton d’allumage</td></tr>
-        <tr><th scope="row">Batterie</th><td>4&nbsp;500 mAh, recharge sans fil</td></tr>
-        <tr><th scope="row">Connexions</th><td>Wi-Fi 6, Bluetooth 5.4, une nano-SIM et une eSIM</td></tr>
-        <tr><th scope="row">Dimensions</th><td>73,5 × 154,8 × 9,3 mm</td></tr>
-        <tr><th scope="row">Dans la boîte</th><td>Seeker, câble USB-C et carte papier pour vos 24 mots (adaptateur secteur et coque non fournis)</td></tr>
-      </tbody>
-    </table>
-    <p class="note">Sources&nbsp;: <a class="link" href="https://solanamobile.com/seeker">la page officielle du Seeker</a> et <a class="link" href="https://docs.solanamobile.com/solana-mobile-stack/seeker">la documentation de Solana Mobile</a>.</p>
-  </section>
-
-  <section id="acheter" class="block">
-    <h2>Acheter un Seeker</h2>
-    <p class="intro">Le Seeker se commande uniquement sur la boutique officielle de Solana Mobile&nbsp;: <a class="link" href="https://store.solanamobile.com">store.solanamobile.com</a>.</p>
-    <ul class="checks">
-      <li>Prix habituel&nbsp;: <strong>500&nbsp;$</strong>. Soldes de fin d’année&nbsp;: <strong>250&nbsp;$</strong> (−50&nbsp;%) du 17 décembre au 1er janvier, remise appliquée automatiquement au paiement, livraison gratuite, hors taxes et autres frais variables (vérifié le 18 décembre 2026).</li>
-      <li>Pour la France, vérifiez toujours le total final (TVA et éventuels frais d’importation) affiché au moment du paiement.</li>
-    </ul>
-    <div class="actions">
-      <a class="pill pill-main" href="https://store.solanamobile.com">Voir la boutique officielle</a>
-      <a class="pill pill-quiet" href="demarrer.html">Voir comment le configurer</a>
-    </div>
-    <h3 class="advice-head">Avant d’acheter <span class="tag tag-advice">Notre conseil</span></h3>
-    <ul class="checks">
-      <li>Méfiez-vous des revendeurs sur les réseaux sociaux&nbsp;: un Seeker «&nbsp;moins cher&nbsp;» vendu en message privé est souvent une arnaque.</li>
-      <li>Un Seeker d’occasion peut avoir déjà servi&nbsp;: le Genesis Token est lié à l’appareil, demandez au vendeur ce qui a été fait avec.</li>
-    </ul>
-  </section>
-
-  <section id="garantie" class="block">
-    <h2>Garantie et retours</h2>
-    <p class="intro">Ce que prévoient les conditions officielles de Solana Mobile, pour un Seeker acheté directement sur sa boutique. Elles ne retirent rien à vos droits de consommateur.</p>
-    <div class="terms">
-      <div>
-        <h3>La garantie&nbsp;: 1 an</h3>
-        <ul class="checks">
-          <li>Un an à partir de la livraison, contre les défauts de fabrication.</li>
-          <li>Pas couverts&nbsp;: la casse, la mauvaise utilisation, l’usure normale, les réparations non autorisées, ni un téléphone dont le logiciel n’est pas à jour.</li>
-          <li>Pour la demander&nbsp;: passez par le <a class="link" href="https://support.solanamobile.com/en/">support officiel</a>, avec la preuve d’achat et de livraison. Solana Mobile fournit une étiquette d’envoi prépayée.</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Les retours&nbsp;: 14 jours</h3>
-        <ul class="checks">
-          <li>Demande dans les 14 jours après la livraison, sur le <a class="link" href="https://store.solanamobile.com/return">centre de retours</a>.</li>
-          <li>Seeker en bon état, complet, dans sa boîte d’origine, avec son câble.</li>
-          <li>Frais retenus&nbsp;: 25&nbsp;% si la boîte a été ouverte, 15&nbsp;% sinon, plus le coût du renvoi (sauf si la loi l’interdit).</li>
-          <li>Le retour peut être refusé si vous avez réclamé des contenus numériques ou des NFT liés au téléphone, ou si ses fonctions de sécurité ne sont pas désactivées.</li>
-          <li>Un achat payé en crypto est remboursé en USDC sur le portefeuille d’origine.</li>
-        </ul>
-      </div>
-    </div>
-    <h3 class="advice-head">Si vous hésitez à le garder <span class="tag tag-advice">Notre conseil</span></h3>
-    <ul class="checks">
-      <li>Ne réclamez aucune récompense ni aucun NFT avant d’être sûr de garder le Seeker&nbsp;: sinon, le retour peut vous être refusé.</li>
-    </ul>
-    <p class="note">Sources officielles&nbsp;: <a class="link" href="https://legal.solanamobile.com/seeker-warranty">la garantie</a> et <a class="link" href="https://legal.solanamobile.com/return-policy-web">la politique de retour</a> de Solana Mobile (en anglais).</p>
-  </section>
-
-  <section id="solana" class="block">
-    <div class="why">
-      <div>
-        <h2>Le réseau derrière le Seeker</h2>
-        <p class="intro">Solana est un réseau de blockchain, comme Bitcoin ou Ethereum, pensé pour aller très vite et coûter très peu.</p>
-        <ul class="facts">
-          <li><svg class="ico"><use href="#i-bolt"/></svg><div><h3>Rapide</h3><p>Solana avance par blocs (des «&nbsp;slots&nbsp;») d’environ 200 millisecondes depuis le 9 octobre 2026 (400 auparavant)&nbsp;: une transaction est confirmée presque aussitôt.</p></div></li>
-          <li><svg class="ico"><use href="#i-coin"/></svg><div><h3>Presque gratuit</h3><p>Les frais de base sont de 5&nbsp;000 lamports par signature, soit 0,000005&nbsp;SOL (1&nbsp;SOL = 1 milliard de lamports).</p></div></li>
-        </ul>
-        <p class="note">Sources&nbsp;: <a class="link" href="https://solana.com">solana.com</a>, <a class="link" href="https://solana.com/docs/core/fees">la documentation des frais</a> et <a class="link" href="https://solana.com/upgrades/reduced-slot-times">la page sur les temps de slot réduits</a>.</p>
-      </div>
-      <aside class="live" aria-labelledby="live-titre">
-        <p class="live-head" id="live-titre"><span class="live-dot" aria-hidden="true"></span>Solana en direct</p>
-        <p class="live-num" data-tps>—</p>
-        <p class="live-label">transactions par seconde (moyenne de la dernière minute)</p>
-        <p class="live-num live-num-sm" data-slot>—</p>
-        <p class="live-label">numéro du dernier bloc</p>
-        <p class="live-note" data-live-note>Chiffres publics du réseau, via PublicNode.</p>
-      </aside>
-    </div>
-  </section>
-
-  <section class="block">
-    <nav class="suite" aria-label="Parcours débutant">
-      <div><p class="suite-label">Étape suivante</p><p class="suite-title">Démarrer</p><p class="suite-desc">Configurer son Seeker et sauvegarder ses 24 mots.</p></div>
-      <div class="suite-actions"><a class="pill pill-main" href="demarrer.html">Continuer</a><a class="link" href="index.html">Revenir à l’accueil</a></div>
-    </nav>
-  </section>
+<section class="tetep"><div class="w tetep-in"><div>
+<h1>Le Solana Seeker</h1>
+<p class="intro">Le Seeker est le téléphone Android de Solana Mobile, conçu dès le départ pour la crypto. C’est le successeur du Saga.</p>
+<div class="btns"><a class="b b-clair" href="#acheter">Où l’acheter</a><a class="b b-trait" href="#fiche">Fiche technique</a></div>
+</div>
+<figure><img src="img/seeker/decor-duo.webp" width="780" height="780" alt="Deux Solana Seeker, l’un de dos, l’autre écran allumé" fetchpriority="high"></figure></div></section>
+<section class="bloc bloc-1" id="special"><div class="w">
+<h2>Ce qui le rend spécial</h2>
+<ul class="points">
+<li><h3>Seed Vault</h3><p>Un coffre-fort intégré au téléphone qui garde vos clés privées dans une zone protégée par le matériel. Vous validez une transaction avec l’empreinte digitale et un double appui.</p></li>
+<li><h3>Genesis Token</h3><p>Un jeton unique créé une seule fois pour chaque Seeker. Il ne peut pas être transféré&nbsp;: il prouve que vous possédez vraiment l’appareil et débloque des récompenses.</p></li>
+<li><h3>Seeker ID (.skr)</h3><p>Un nom lisible, du type <em>votrenom.skr</em>, relié à votre portefeuille. Plus simple à partager qu’une longue adresse.</p></li>
+<li><h3>dApp Store</h3><p>La boutique d’apps de Solana (plus de 1&nbsp;850 apps, vérifiées par les Guardians depuis novembre 2026), installée d’origine. <a class="link" href="dapp-store.html">Voir les 90 apps en français</a></p></li>
+</ul>
+</div></section>
+<section class="bloc" aria-label="Photos du Seeker"><div class="w">
+<ul class="photos" tabindex="0" aria-label="Trois photos du Seeker">
+<li><figure><img src="img/seeker/decor-seed-vault-bouton.webp" width="780" height="780" alt="La plaque Seed Vault au dos du Seeker" loading="lazy"><figcaption><strong>Le Seed Vault</strong>Gravé au dos&nbsp;: la sécurité est dans le matériel.</figcaption></figure></li>
+<li><figure><img src="img/seeker/decor-debout.webp" width="780" height="780" alt="Le Seeker debout, écran allumé" loading="lazy"><figcaption><strong>Écran AMOLED 6,36″</strong>120 Hz, verrouillage par empreinte.</figcaption></figure></li>
+<li><figure><img src="img/seeker/decor-dessous.webp" width="780" height="780" alt="Le dessous du Seeker, port USB-C et logo Solana" loading="lazy"><figcaption><strong>USB-C et charge sans fil</strong>Batterie de 4&nbsp;500&nbsp;mAh.</figcaption></figure></li>
+</ul>
+<p class="note">Photos&nbsp;: <a class="link" href="https://drive.google.com/drive/folders/1nBAP8JjbqvqDgIhzdESU_GjmuG3QWQDZ">kit presse officiel de Solana Mobile</a>.</p>
+</div></section>
+<section class="bloc" id="android"><div class="w lect">
+<h2>Seeker vs un Android classique</h2>
+<p class="conseil">Notre conseil</p>
+<p class="intro">Concrètement, ce qui change par rapport à un smartphone Android habituel avec une app de portefeuille installée dessus.</p>
+<ul class="checks">
+<li><strong>Clés isolées par le matériel&nbsp;:</strong> sur un téléphone ordinaire, vos clés privées vivent dans la mémoire d’une application. Sur le Seeker, le <strong>Seed Vault</strong> les isole dans une zone séparée du système Android.</li>
+<li><strong>Validation physique au double appui&nbsp;:</strong> chaque signature se confirme directement par empreinte digitale et double appui sur le téléphone, sans exposer votre phrase de récupération aux apps.</li>
+<li><strong>Connexion en un geste&nbsp;:</strong> avec <strong>Seeker Connect</strong> et le dApp Store natif (0&nbsp;% de commission), vos apps Solana se connectent en un tap, en plus de toutes vos apps habituelles du Google Play Store.</li>
+</ul>
+</div></section>
+<section class="bloc" id="pour-qui"><div class="w">
+<h2>Pour qui est fait le Seeker&nbsp;?</h2>
+<p class="conseil">Notre conseil</p>
+<p class="intro">Un avis honnête avant de sortir la carte bancaire&nbsp;: le Seeker n’est pas indispensable pour tout le monde.</p>
+<div class="deux prose">
+<div>
+<h3>Intéressant si…</h3>
+<ul class="checks">
+<li>Vous utilisez déjà (ou voulez découvrir) Solana sur mobile&nbsp;: paiements, DeFi, jeux, DePIN.</li>
+<li>Vous voulez une protection matérielle de vos clés sans devoir transporter un portefeuille matériel séparé.</li>
+<li>Vous souhaitez profiter du dApp Store Solana et participer aux saisons et bonus réservés aux possesseurs.</li>
+</ul>
+</div>
+<div>
+<h3>Pas indispensable si…</h3>
+<ul class="checks">
+<li>Vous n’utilisez jamais la crypto sur téléphone et cherchez simplement un smartphone classique.</li>
+<li>Votre priorité absolue est la photo haut de gamme ou le jeu 3D très exigeant&nbsp;: le Seeker est un bon Android milieu de gamme, pensé d’abord pour le Web3.</li>
+</ul>
+</div>
+</div>
+</div></section>
+<section class="bloc" id="fiche"><div class="w lect">
+<h2>Fiche technique</h2>
+<table>
+<tbody>
+<tr><th scope="row">Système &amp; boutiques</th><td>Android avec Google Play Store + Solana dApp Store (1&nbsp;850+ apps)</td></tr>
+<tr><th scope="row">Processeur</th><td>MediaTek Dimensity 7300 (8 cœurs), 5G</td></tr>
+<tr><th scope="row">Mémoire</th><td>8 Go de RAM, 128 Go de stockage</td></tr>
+<tr><th scope="row">Écran</th><td>AMOLED 6,36 pouces, 120 Hz</td></tr>
+<tr><th scope="row">Appareils photo</th><td>108 MP à l’arrière, 32 MP à l’avant</td></tr>
+<tr><th scope="row">Sécurité</th><td>Seed Vault matériel, capteur d’empreinte sur le bouton d’allumage</td></tr>
+<tr><th scope="row">Batterie</th><td>4&nbsp;500 mAh, recharge sans fil</td></tr>
+<tr><th scope="row">Connexions</th><td>Wi-Fi 6, Bluetooth 5.4, une nano-SIM et une eSIM</td></tr>
+<tr><th scope="row">Dimensions</th><td>73,5 × 154,8 × 9,3 mm</td></tr>
+<tr><th scope="row">Dans la boîte</th><td>Seeker, câble USB-C et carte papier pour vos 24 mots (adaptateur secteur et coque non fournis)</td></tr>
+</tbody>
+</table>
+<p class="note">Sources&nbsp;: <a class="link" href="https://solanamobile.com/seeker">la page officielle du Seeker</a> et <a class="link" href="https://docs.solanamobile.com/solana-mobile-stack/seeker">la documentation de Solana Mobile</a>.</p>
+</div></section>
+<section class="bloc" id="acheter"><div class="w lect">
+<h2>Acheter un Seeker</h2>
+<p class="intro">Le Seeker se commande uniquement sur la boutique officielle de Solana Mobile&nbsp;: <a class="link" href="https://store.solanamobile.com">store.solanamobile.com</a>.</p>
+<ul class="checks">
+<li>Prix habituel&nbsp;: <strong>500&nbsp;$</strong>. Soldes de fin d’année&nbsp;: <strong>250&nbsp;$</strong> (−50&nbsp;%) du 17 décembre au 1er janvier, remise appliquée automatiquement au paiement, livraison gratuite, hors taxes et autres frais variables (vérifié le 18 décembre 2026).</li>
+<li>Pour la France, vérifiez toujours le total final (TVA et éventuels frais d’importation) affiché au moment du paiement.</li>
+</ul>
+<div class="btns">
+<a class="b b-plein" href="https://store.solanamobile.com">Voir la boutique officielle</a>
+<a class="b b-bord" href="demarrer.html">Voir comment le configurer</a>
+</div>
+<h3 class="advice-head">Avant d’acheter <span class="tag tag-advice">Notre conseil</span></h3>
+<ul class="checks">
+<li>Méfiez-vous des revendeurs sur les réseaux sociaux&nbsp;: un Seeker «&nbsp;moins cher&nbsp;» vendu en message privé est souvent une arnaque.</li>
+<li>Un Seeker d’occasion peut avoir déjà servi&nbsp;: le Genesis Token est lié à l’appareil, demandez au vendeur ce qui a été fait avec.</li>
+</ul>
+</div></section>
+<section class="bloc" id="garantie"><div class="w">
+<h2>Garantie et retours</h2>
+<p class="intro">Ce que prévoient les conditions officielles de Solana Mobile, pour un Seeker acheté directement sur sa boutique. Elles ne retirent rien à vos droits de consommateur.</p>
+<div class="deux prose">
+<div>
+<h3>La garantie&nbsp;: 1 an</h3>
+<ul class="checks">
+<li>Un an à partir de la livraison, contre les défauts de fabrication.</li>
+<li>Pas couverts&nbsp;: la casse, la mauvaise utilisation, l’usure normale, les réparations non autorisées, ni un téléphone dont le logiciel n’est pas à jour.</li>
+<li>Pour la demander&nbsp;: passez par le <a class="link" href="https://support.solanamobile.com/en/">support officiel</a>, avec la preuve d’achat et de livraison. Solana Mobile fournit une étiquette d’envoi prépayée.</li>
+</ul>
+</div>
+<div>
+<h3>Les retours&nbsp;: 14 jours</h3>
+<ul class="checks">
+<li>Demande dans les 14 jours après la livraison, sur le <a class="link" href="https://store.solanamobile.com/return">centre de retours</a>.</li>
+<li>Seeker en bon état, complet, dans sa boîte d’origine, avec son câble.</li>
+<li>Frais retenus&nbsp;: 25&nbsp;% si la boîte a été ouverte, 15&nbsp;% sinon, plus le coût du renvoi (sauf si la loi l’interdit).</li>
+<li>Le retour peut être refusé si vous avez réclamé des contenus numériques ou des NFT liés au téléphone, ou si ses fonctions de sécurité ne sont pas désactivées.</li>
+<li>Un achat payé en crypto est remboursé en USDC sur le portefeuille d’origine.</li>
+</ul>
+</div>
+</div>
+<h3 class="advice-head">Si vous hésitez à le garder <span class="tag tag-advice">Notre conseil</span></h3>
+<ul class="checks">
+<li>Ne réclamez aucune récompense ni aucun NFT avant d’être sûr de garder le Seeker&nbsp;: sinon, le retour peut vous être refusé.</li>
+</ul>
+<p class="note">Sources officielles&nbsp;: <a class="link" href="https://legal.solanamobile.com/seeker-warranty">la garantie</a> et <a class="link" href="https://legal.solanamobile.com/return-policy-web">la politique de retour</a> de Solana Mobile (en anglais).</p>
+</div></section>
+<section class="bloc" id="solana"><div class="w reseau">
+<div>
+<h2>Le réseau derrière le Seeker</h2>
+<p class="intro">Solana est un réseau de blockchain, comme Bitcoin ou Ethereum, pensé pour aller très vite et coûter très peu.</p>
+<ul class="points">
+<li><h3>Rapide</h3><p>Solana avance par blocs (des «&nbsp;slots&nbsp;») d’environ 200 millisecondes depuis le 9 octobre 2026 (400 auparavant)&nbsp;: une transaction est confirmée presque aussitôt.</p></li>
+<li><h3>Presque gratuit</h3><p>Les frais de base sont de 5&nbsp;000 lamports par signature, soit 0,000005&nbsp;SOL (1&nbsp;SOL = 1 milliard de lamports).</p></li>
+</ul>
+<p class="note">Sources&nbsp;: <a class="link" href="https://solana.com">solana.com</a>, <a class="link" href="https://solana.com/docs/core/fees">la documentation des frais</a> et <a class="link" href="https://solana.com/upgrades/reduced-slot-times">la page sur les temps de slot réduits</a>.</p>
+</div>
+<aside class="live" aria-labelledby="live-titre">
+<p class="live-head" id="live-titre"><span class="live-dot" aria-hidden="true"></span>Solana en direct</p>
+<p class="live-num" data-tps>—</p>
+<p class="live-label">transactions par seconde (moyenne de la dernière minute)</p>
+<p class="live-num live-num-sm" data-slot>—</p>
+<p class="live-label">numéro du dernier bloc</p>
+<p class="live-note" data-live-note>Chiffres publics du réseau, via PublicNode.</p>
+</aside>
+</div></section>
+<a class="suivant" href="demarrer.html"><span class="w"><span>Étape suivante</span><strong>Démarrer votre Seeker <svg class="ico fl" aria-hidden="true"><use href="#i-arrow"/></svg></strong></span></a>
 </main>
 
-<footer class="foot">
-  <div class="foot-in">
-    <div class="foot-grid">
-      <div class="foot-col">
-        <strong>Seeker de France</strong>
-        <p>Le guide francophone indépendant autour du Solana Seeker. Sources officielles uniquement, sans publicité ni suivi.</p>
-      </div>
-      <div class="foot-col">
-        <strong>Guides</strong>
-        <ul>
-          <li><a href="seeker.html">Le Seeker</a></li>
-          <li><a href="demarrer.html">Démarrer &amp; 24 mots</a></li>
-          <li><a href="securite.html">Sécurité &amp; urgence</a></li>
-          <li><a href="recompenses.html">Récompenses SKR</a></li>
-          <li><a href="glossaire.html">Lexique</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <strong>Outils &amp; Communauté</strong>
-        <ul>
-          <li><a href="detecteur.html">Détecteur d’arnaque</a></li>
-          <li><a href="dapp-store.html">90 apps du dApp Store</a></li>
-          <li><a href="actualites.html">Actualités expliquées</a></li>
-          <li><a href="verifier.html">Badge « Seeker vérifié »</a></li>
-          <li><a href="app.html">L’application Android</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <strong>Liens &amp; Infos</strong>
-        <ul>
-          <li><a href="https://t.me/seekerdefrance">Groupe Telegram</a></li>
-          <li><a href="https://discord.gg/HqWZEvDUhQ">Serveur Discord</a></li>
-          <li><a href="https://x.com/SeekerFranceQG">X (@SeekerFranceQG)</a></li>
-          <li><a href="aide.html">Demander de l’aide</a></li>
-          <li><a href="pros.html">Développeurs</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-legal">
-      <p><a class="link" href="mentions-legales.html">Mentions légales</a> · <a class="link" href="confidentialite.html">Confidentialité</a> · <a class="link" href="conditions.html">Conditions d’utilisation</a></p>
-      <p>Communauté non officielle, sans lien avec la Solana Foundation ni Solana Mobile. Rien ici n’est un conseil financier.</p>
-      <p>Les informations viennent de Solana Mobile et de solana.com (sources sur chaque page)&nbsp;; les étiquettes «&nbsp;Notre conseil&nbsp;» signalent nos recommandations. Solana est une marque de la Solana Foundation&nbsp;; Seeker et Solana Mobile sont des marques de Solana Mobile.</p>
-    </div>
-  </div>
-</footer>
+<footer class="foot"><div class="w foot-in">
+<p>Communauté non officielle, sans lien avec Solana Mobile ni la Solana Foundation. Rien ici n’est un conseil financier.</p>
+<ul><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="conditions.html">Conditions</a></li><li><a href="aide.html">Aide</a></li><li><a href="pros.html">Développeurs</a></li><li><a href="en/seeker.html" lang="en" hreflang="en">English</a></li></ul>
+<p class="credit">Les informations viennent de Solana Mobile et de solana.com (sources en lien dans les guides et les actualités). Les passages «&nbsp;Notre conseil&nbsp;» sont notre avis. Photos du téléphone&nbsp;: Solana Mobile. Solana est une marque de la Solana Foundation&nbsp;; Seeker et Solana Mobile sont des marques de Solana Mobile.</p>
+</div></footer>
 
-<script src="nav.js" defer></script>
+<nav class="bas" aria-label="Navigation rapide"><a href="index.html"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span>Accueil</span></a><a href="demarrer.html"><svg class="ico" aria-hidden="true"><use href="#i-guide"/></svg><span>Guide</span></a><a href="securite.html"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><span>Sécurité</span></a><a href="dapp-store.html"><svg class="ico" aria-hidden="true"><use href="#i-apps"/></svg><span>Apps</span></a><a href="actualites.html"><svg class="ico" aria-hidden="true"><use href="#i-news"/></svg><span>Actus</span></a></nav>
+
+<script src="nav.js?v=e09016d6" defer></script>
 <script src="app.js?v=395976e4" defer></script>
 </body>
 </html>

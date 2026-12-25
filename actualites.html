@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Actualités du Solana Seeker, expliquées en français — Seeker de France</title>
 <meta name="description" content="Les annonces officielles de Solana Mobile sur le Seeker, expliquées en français : ce qui se passe et ce que ça change pour vous.">
 <meta property="og:type" content="website">
@@ -15,112 +15,77 @@
 <meta property="og:image" content="https://seekerdefrance.com/img/apercu.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Seeker de France : tout pour votre Seeker, en français. Communauté non officielle.">
+<meta property="og:image:alt" content="Votre Seeker, en français : le téléphone vu de dos et de face. Seeker de France, communauté non officielle.">
 <meta property="og:url" content="https://seekerdefrance.com/actualites.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@SeekerFranceQG">
 <link rel="canonical" href="https://seekerdefrance.com/actualites.html">
-<meta name="theme-color" content="#f6f5f1">
+<meta name="theme-color" content="#0f0f0f">
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=170c5827">
+<link rel="stylesheet" href="style.css?v=4ae179b3">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="img/logo-180.png">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="tri-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+<!-- Icônes : trait de 1,75, bouts arrondis -->
+<svg class="sprite" aria-hidden="true"><defs>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z"/></symbol>
+  <symbol id="i-guide" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.7-3.200 8-7.500 9.5-4.3-1.5-7.5-4.8-7.5-9.500V6z"/><path d="M9 12l2.200 2.200L15.200 10"/></symbol>
+  <symbol id="i-apps" viewBox="0 0 24 24"><rect x="4" y="4" width="6.500" height="6.500" rx="1.800"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="1.800"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="1.800"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="1.800"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2h-1"/><path d="M7.500 9h6M7.500 12.500h6M7.500 16h3.500"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.500 20h19z"/><path d="M12 10v4.500M12 17.200v.01"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M10.700 18.500h2.600"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.300-4.300"/></symbol>
+</defs></svg>
 
-<!-- Icônes dessinées : trait de 2px, bouts arrondis -->
-<svg class="visually-hidden" aria-hidden="true">
-  <defs>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></symbol>
-    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M15 4l5 5L9 20H4v-5z"/><path d="M12.5 6.5l5 5M4 22h16"/></symbol>
-    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v9h14v-9M12 8c-1.5-3-5.5-3.5-5.5-1.2S10 8 12 8zm0 0c1.5-3 5.5-3.5 5.5-1.2S14 8 12 8z"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.8-3.4 8-8 9-4.6-1-8-4.2-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></symbol>
-    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 13H6.2z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></symbol>
-    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
-    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1.1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5V8m0 8v1.5"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7.5h8"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
-    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 3v4M17 5h4M5 17v4M3 19h4"/></symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
-    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M8 5l2 4M14 5l2 4"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12h13M13 7l5 5-5 5M4 6h6M4 18h6"/></symbol>
-    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 14l18-7-6 13-3-6-9 0z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></symbol>
-    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 8H6.2"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></symbol>
-    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8 20 3m-4 4 3 3m-5.5-.5 2 2"/></symbol>
-    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4.5M12 17.5v.01"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
-  </defs>
-</svg>
+<header class="top"><div class="w top-in">
+  <a class="brand" href="index.html"><img src="img/logo.png" width="44" height="44" alt=""><span>Seeker de France<small>Communauté non officielle</small></span></a>
+  <nav class="nav" aria-label="Navigation principale"><a href="seeker.html">Le Seeker</a><a href="demarrer.html">Guide</a><a href="securite.html">Sécurité</a><a href="dapp-store.html">Apps</a><a href="actualites.html" aria-current="page">Actualités</a><a href="glossaire.html">Lexique</a></nav>
+  <a class="lang" href="en/actualites.html" lang="en" hreflang="en" title="English version">EN</a>
+  <a class="tg" href="https://t.me/seekerdefrance">Telegram</a>
+  <button class="menu-b" type="button" data-menu aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg><span>Menu</span></button>
+</div></header>
 
-<header class="top">
-  <div class="top-in">
-    <a class="brand" href="index.html">
-      <img class="brand-logo" src="img/logo.png" width="40" height="40" alt="">
-      <span class="brand-text">Seeker de France<span class="brand-tag">Communauté non officielle</span></span>
-    </a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="seeker.html">Le Seeker</a>
-      <a href="demarrer.html">Démarrer</a>
-      <a href="securite.html">Sécurité</a>
-      <a href="dapp-store.html">Apps</a>
-      <a href="actualites.html" aria-current="page">Actualités</a>
-      <a href="glossaire.html">Lexique</a>
-    </nav>
-    <div class="top-actions">
-      <a class="pill pill-quiet" href="en/actualites.html" lang="en" hreflang="en" title="English version">EN</a>
-      <a class="pill pill-quiet pill-x" href="https://x.com/SeekerFranceQG" aria-label="Suivre @SeekerFranceQG sur X (Twitter)" title="@SeekerFranceQG sur X"><svg class="ico-x" aria-hidden="true"><use href="#i-x"/></svg><span class="hide-sm">@SeekerFranceQG</span></a>
-      <a class="pill pill-main" href="https://t.me/seekerdefrance">Telegram</a>
-    </div>
+<dialog class="menu" aria-label="Menu"><div class="menu-in">
+  <button type="button" class="menu-x" data-fermer><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg><span>Fermer</span></button>
+  <div class="menu-g">
+    <div><h2>Apprendre</h2><ul><li><a href="seeker.html">Le Seeker</a></li><li><a href="demarrer.html">Démarrer, pas à pas</a></li><li><a href="securite.html">Sécurité et urgence</a></li><li><a href="recompenses.html">Récompenses et SKR</a></li><li><a href="glossaire.html">Lexique</a></li></ul></div>
+    <div><h2>Utiliser</h2><ul><li><a href="dapp-store.html">90 apps expliquées</a></li><li><a href="detecteur.html">Détecteur d’arnaque</a></li><li><a href="actualites.html">Actualités</a></li><li><a href="app.html">L’application Android</a></li></ul></div>
+    <div><h2>Échanger</h2><ul><li><a href="https://t.me/seekerdefrance">Telegram</a></li><li><a href="https://discord.gg/HqWZEvDUhQ">Discord</a></li><li><a href="https://x.com/SeekerFranceQG">X</a></li><li><a href="verifier.html">Badge « Seeker vérifié »</a></li><li><a href="aide.html">Demander de l’aide</a></li><li><a href="pros.html">Développeurs</a></li></ul></div>
   </div>
-</header>
+  <a class="menu-en" href="en/actualites.html" lang="en" hreflang="en">English version</a>
+</div></dialog>
 
 <main id="contenu">
-  <section class="block page-top">
-    <h1>Actualités du Seeker</h1>
+<section class="tetea"><div class="w"><h1>Actualités du Seeker</h1>
     <p class="intro">Les annonces officielles de Solana Mobile, expliquées en français&nbsp;: ce qui a été annoncé, et ce que ça change pour vous.</p>
-  </section>
-
-  <section class="block block-tight">
-    <article class="une">
-      <figure class="une-visu"><img src="img/actus/ledger.webp" width="1200" height="960" alt="Visuel officiel de l’annonce Seeker × Ledger" fetchpriority="high"></figure>
-      <div class="une-txt">
-        <p class="news-meta"><time datetime="2026-10-14">14 octobre 2026</time><span class="tag tag-green">À la une</span><span class="tag">Partenariat</span></p>
-        <h2>Ledger devient le premier partenaire matériel de Solana Mobile</h2>
-        <p>L’app Seeker (dApp Store et portefeuille réunis) sera installée d’origine sur le Ledger Atom. Si vous avez un Seeker, rien ne change.</p>
-        <details class="explain">
-          <summary class="pill pill-main"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
-          <p>Annoncé à Paris, pendant l’événement Ledger Op3n 2026. Ledger lance un appareil de sécurité appelé Ledger Atom&nbsp;; les signatures et validations y passent par son mode sécurisé.</p>
+<article class="unea" id="soldes-noel"><img src="img/actus/soldes-noel.webp" width="800" height="640" alt="Visuel officiel de Solana Mobile : Seeker à moitié prix du 17 décembre au 1er janvier" fetchpriority="high"><div><p class="art-d"><time datetime="2026-12-17">17 décembre 2026 · Bon plan</time></p><h2>Soldes de fin d’année&nbsp;: le Seeker est à 250&nbsp;$ jusqu’au 1er janvier</h2><p>Solana Mobile baisse le Seeker de moitié pour les fêtes&nbsp;: 250&nbsp;$ au lieu de 500&nbsp;$, livraison gratuite, du 17 décembre au 1er janvier.</p>
+<details class="expl"><summary class="b b-clair"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary><div class="prose">
+          <p>Le 17 décembre, Solana Mobile a annoncé sur X une remise de 50&nbsp;% sur le Seeker pour offrir le téléphone pendant les fêtes. La boutique officielle affiche bien 500&nbsp;$, une remise de 250&nbsp;$ et un total de 250&nbsp;$, avec la livraison gratuite (vérifié le 18 décembre 2026). Le visuel officiel indique qu’on peut payer en SKR, en USDC ou par carte bancaire.</p>
+          <p>C’est la deuxième fois que le Seeker passe à moitié prix&nbsp;: la remise de Breakpoint s’était arrêtée le 17 novembre (voir notre article plus bas). Pourquoi c’est important&nbsp;: c’est le prix le plus bas affiché par la boutique, et l’offre a une date de fin claire.</p>
           <h3>Ce que ça change pour vous</h3>
           <ul class="checks">
-            <li>Si vous avez un Seeker, rien ne change&nbsp;: il reste entièrement pris en charge.</li>
-            <li>Les apps du dApp Store, plus de 1&nbsp;500 aujourd’hui sur le Seeker, doivent aussi arriver sur le Ledger Atom.</li>
-            <li>Le Ledger Atom sera vendu uniquement sur le site officiel de Ledger. Les réservations sont ouvertes&nbsp;: 849&nbsp;€ pour l’édition Founders, dont 100&nbsp;€ à la réservation et 749&nbsp;€ à l’expédition. Ledger vise la mi-2027, une date qui peut encore changer (vérifié le 24 décembre 2026).</li>
+            <li>La remise apparaît toute seule dans le panier de la boutique, sans code promo.</li>
+            <li>L’offre court du 17 décembre au 1er janvier.</li>
+            <li>Le prix de 250&nbsp;$ est hors taxes et autres frais variables&nbsp;: le total final peut être plus élevé.</li>
           </ul>
-          <p class="note">Sources officielles&nbsp;: <a class="link" href="https://solanamobile.com/blog/solana-mobile-announces-ledger-as-its-first-hardware-expansion-partner">le blog de Solana Mobile</a> (en anglais) et <a class="link" href="https://ledger.com/seeker">la page de réservation de Ledger</a>. Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </div>
-    </article>
-  </section>
-
-  <section class="block">
-    <h2 class="fil-titre">Toutes les annonces</h2>
-    <div class="petites">
-      <article class="petite">
-        <img class="petite-img" src="img/actus/morfi.webp" width="800" height="640" alt="Visuel officiel de Solana Mobile : Morfi rejoint la Seeker Season 2" loading="lazy">
-        <p class="news-meta"><time datetime="2026-12-21">21 décembre 2026</time><span class="tag">Récompenses</span></p>
-        <h2>Morfi, une app où l’on mise sur des opinions, rejoint la Seeker Season</h2>
-        <p>L’app Morfi Markets est disponible sur le dApp Store. Pendant trois semaines, un classement réservé aux possesseurs de Seeker met en jeu 1&nbsp;000&nbsp;$ en USDC par semaine.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+          <h3 class="advice-head">Avant d’acheter <span class="tag tag-advice">Notre conseil</span></h3>
+          <ul class="checks">
+            <li>Commandez uniquement sur <a class="link" href="https://store.solanamobile.com">store.solanamobile.com</a>&nbsp;: une «&nbsp;promo Seeker&nbsp;» reçue en message privé ou sur un autre site est presque toujours une arnaque.</li>
+            <li>Pour la France, vérifiez le total final (TVA et éventuels frais d’importation) avant de payer.</li>
+          </ul>
+          <p class="note">Sources officielles&nbsp;: <a class="link" href="https://x.com/solanamobile/status/2133637624112017644">le post de Solana Mobile sur X</a> (en anglais) et <a class="link" href="https://store.solanamobile.com">la boutique officielle</a>. Image&nbsp;: Solana Mobile.</p>
+        </div></details></div></article></div></section>
+<div class="w fil-m">
+<section class="mois"><h2>Décembre 2026</h2><div>
+<details class="art" id="morfi"><summary><img src="img/actus/morfi.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-12-21">21 décembre</time> · Récompenses</span><h3>Morfi, une app où l’on mise sur des opinions, rejoint la Seeker Season</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">L’app Morfi Markets est disponible sur le dApp Store. Pendant trois semaines, un classement réservé aux possesseurs de Seeker met en jeu 1&nbsp;000&nbsp;$ en USDC par semaine.</p>
           <p>La Seeker Season, c’est la saison d’apps mises en avant pour les possesseurs de Seeker, souvent avec un avantage réservé. Après l’app bancaire Anodos et le jeu Blight Rangers (voir nos articles plus bas), Solana Mobile annonce sur X, le 21 décembre, l’arrivée de Morfi Markets. L’app propose des «&nbsp;marchés d’opinion&nbsp;»&nbsp;: on y prend position, avec de l’argent, sur des sujets de sport, de crypto et d’autres thèmes.</p>
           <p>Deux avantages sont annoncés pour les possesseurs de Seeker&nbsp;: des classements à part, avec 1&nbsp;000&nbsp;$ en USDC (un jeton qui suit le dollar) à se partager chaque semaine pendant trois semaines, et un badge exclusif dès la première opération. Le post ne donne ni les règles du classement, ni le nombre de gagnants, ni les pays acceptés.</p>
           <p>Pourquoi c’est important&nbsp;: la Seeker Season ne met pas seulement en avant des jeux gratuits. Ici, il faut miser son propre argent pour participer, et on peut le perdre.</p>
@@ -137,40 +102,9 @@
             <li>Installez l’app seulement depuis le dApp Store de votre Seeker, et ne donnez jamais vos 24 mots.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://x.com/solanamobile/status/2135062952000512489">le post de Solana Mobile sur X</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/soldes-noel.webp" width="800" height="640" alt="Visuel officiel de Solana Mobile : Seeker à moitié prix du 17 décembre au 1er janvier" loading="lazy">
-        <p class="news-meta"><time datetime="2026-12-17">17 décembre 2026</time><span class="tag">Bon plan</span></p>
-        <h2>Soldes de fin d’année&nbsp;: le Seeker est à 250&nbsp;$ jusqu’au 1er janvier</h2>
-        <p>Solana Mobile baisse le Seeker de moitié pour les fêtes&nbsp;: 250&nbsp;$ au lieu de 500&nbsp;$, livraison gratuite, du 17 décembre au 1er janvier.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
-          <p>Le 17 décembre, Solana Mobile a annoncé sur X une remise de 50&nbsp;% sur le Seeker pour offrir le téléphone pendant les fêtes. La boutique officielle affiche bien 500&nbsp;$, une remise de 250&nbsp;$ et un total de 250&nbsp;$, avec la livraison gratuite (vérifié le 18 décembre 2026). Le visuel officiel indique qu’on peut payer en SKR, en USDC ou par carte bancaire.</p>
-          <p>C’est la deuxième fois que le Seeker passe à moitié prix&nbsp;: la remise de Breakpoint s’était arrêtée le 17 novembre (voir notre article plus bas). Pourquoi c’est important&nbsp;: c’est le prix le plus bas affiché par la boutique, et l’offre a une date de fin claire.</p>
-          <h3>Ce que ça change pour vous</h3>
-          <ul class="checks">
-            <li>La remise apparaît toute seule dans le panier de la boutique, sans code promo.</li>
-            <li>L’offre court du 17 décembre au 1er janvier.</li>
-            <li>Le prix de 250&nbsp;$ est hors taxes et autres frais variables&nbsp;: le total final peut être plus élevé.</li>
-          </ul>
-          <h3 class="advice-head">Avant d’acheter <span class="tag tag-advice">Notre conseil</span></h3>
-          <ul class="checks">
-            <li>Commandez uniquement sur <a class="link" href="https://store.solanamobile.com">store.solanamobile.com</a>&nbsp;: une «&nbsp;promo Seeker&nbsp;» reçue en message privé ou sur un autre site est presque toujours une arnaque.</li>
-            <li>Pour la France, vérifiez le total final (TVA et éventuels frais d’importation) avant de payer.</li>
-          </ul>
-          <p class="note">Sources officielles&nbsp;: <a class="link" href="https://x.com/solanamobile/status/2133637624112017644">le post de Solana Mobile sur X</a> (en anglais) et <a class="link" href="https://store.solanamobile.com">la boutique officielle</a>. Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/decembre.webp" width="800" height="640" alt="Visuel officiel de la lettre de décembre de Solana Mobile" loading="lazy">
-        <p class="news-meta"><time datetime="2026-12-16">16 décembre 2026</time><span class="tag">Nouveauté</span></p>
-        <h2>Lettre de décembre&nbsp;: 1&nbsp;850 apps, 3,6 millions de SKR brûlés et un nouveau jeu dans la Seeker Season</h2>
-        <p>Solana Mobile publie son point du mois&nbsp;: le dApp Store dépasse les 1&nbsp;850 apps, le programme de rachat du SKR a déjà détruit environ 3,6 millions de jetons, et le jeu Blight Rangers rejoint la Seeker Season.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="decembre"><summary><img src="img/actus/decembre.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-12-16">16 décembre</time> · Nouveauté</span><h3>Lettre de décembre&nbsp;: 1&nbsp;850 apps, 3,6 millions de SKR brûlés et un nouveau jeu dans la Seeker Season</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Solana Mobile publie son point du mois&nbsp;: le dApp Store dépasse les 1&nbsp;850 apps, le programme de rachat du SKR a déjà détruit environ 3,6 millions de jetons, et le jeu Blight Rangers rejoint la Seeker Season.</p>
           <p>Chaque mois, Solana Mobile résume sur son blog ce qui s’est passé sur le Seeker. La lettre du 16 décembre rappelle des annonces déjà expliquées ici (le groupe de travail post-quantique, la section «&nbsp;Apps for You&nbsp;» du portefeuille, le code SKR de Showdown) et ajoute plusieurs nouvelles.</p>
           <p>Les chiffres&nbsp;: le dApp Store compte plus de 1&nbsp;850 apps (il en comptait plus de 1&nbsp;500 en octobre). Une partie des revenus de Seed Vault Wallet finance le rachat et la destruction («&nbsp;burn&nbsp;») de SKR&nbsp;: environ 3,6 millions de SKR ont été détruits jusqu’ici. Côté Seeker Season, le jeu Blight Rangers arrive&nbsp;: on défend une ville contre des zombies, avec quatre héros gratuits à garder, et jusqu’à 60&nbsp;% de réduction sur les achats dans le jeu pour les possesseurs de Seeker.</p>
           <p>La lettre cite aussi de nouvelles apps sur le dApp Store (Rarible, Solana City, Home’s Journey, Moonstone, StonksApp, Nyraa, RHEA) et le concours de développeurs Long Tail, organisé avec CoinGecko et Superteam&nbsp;: 439 projets envoyés pour le Seeker, gagnants annoncés d’ici le 22 décembre. Pourquoi c’est important&nbsp;: la boutique grandit vite et la Seeker Season continue d’ajouter des avantages réservés au Seeker.</p>
@@ -186,16 +120,9 @@
             <li>Plusieurs nouvelles apps servent à échanger des jetons ou des actions «&nbsp;tokenisées&nbsp;»&nbsp;: elles comportent un risque de perte, ne mettez que ce que vous pouvez perdre.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://solanamobile.com/blog/this-month-on-seeker-solana-mobile-joins-the-post-quantum-push-new-seeker-season-2-perks-and-everything-you-missed">le blog de Solana Mobile</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/anodos.webp" width="800" height="640" alt="Visuel officiel de Solana Mobile : Seeker Season" loading="lazy">
-        <p class="news-meta"><time datetime="2026-12-14">14 décembre 2026</time><span class="tag">Récompenses</span></p>
-        <h2>Anodos, une app bancaire, rejoint la Seeker Season avec un bonus pour les premiers inscrits</h2>
-        <p>L’app Anodos est disponible sur le dApp Store et fait partie de la Seeker Season&nbsp;: les premiers possesseurs de Seeker qui s’inscrivent, déposent au moins 100&nbsp;$ et font une transaction reçoivent un bonus en PAXG.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="anodos"><summary><img src="img/actus/anodos.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-12-14">14 décembre</time> · Récompenses</span><h3>Anodos, une app bancaire, rejoint la Seeker Season avec un bonus pour les premiers inscrits</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">L’app Anodos est disponible sur le dApp Store et fait partie de la Seeker Season&nbsp;: les premiers possesseurs de Seeker qui s’inscrivent, déposent au moins 100&nbsp;$ et font une transaction reçoivent un bonus en PAXG.</p>
           <p>La Seeker Season, c’est la saison d’apps mises en avant pour les possesseurs de Seeker, souvent avec un avantage réservé. Après Sprouts et Showdown (voir nos articles plus bas), Solana Mobile annonce sur X, le 14 décembre, l’arrivée d’Anodos. Solana Mobile la présente comme une app bancaire pensée pour la vie privée et pour garder la maîtrise de son argent.</p>
           <p>Le bonus est limité aux premiers arrivés&nbsp;: 10&nbsp;$ en PAXG pour les 100 premiers, puis 5&nbsp;$ en PAXG pour les 900 suivants. Pour l’obtenir, il faut s’inscrire, déposer au moins 100&nbsp;$ et faire une transaction. En plus, tous les possesseurs de Seeker touchent 10&nbsp;% des revenus de parrainage pendant 3 mois. Le post ne précise pas les pays acceptés ni les conditions d’inscription.</p>
           <p>Pourquoi c’est important&nbsp;: après les jeux, la Seeker Season accueille une app d’argent du quotidien. Ici, il faut déposer de l’argent pour profiter du bonus, ce qui demande plus de prudence qu’un simple jeu.</p>
@@ -212,16 +139,9 @@
             <li>Installez l’app seulement depuis le dApp Store de votre Seeker, et ne donnez jamais vos 24 mots&nbsp;: personne n’en a besoin pour vous verser un bonus.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://x.com/solanamobile/status/2132532372545388731">le post de Solana Mobile sur X</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/premier-jour.webp" width="800" height="640" alt="Visuel officiel de l’annonce « Your first day with Seeker »" loading="lazy">
-        <p class="news-meta"><time datetime="2026-12-10">10 décembre 2026</time><span class="tag">Nouveauté</span></p>
-        <h2>Solana Mobile publie un guide pour votre premier jour avec le Seeker</h2>
-        <p>Un mode d’emploi officiel pour allumer votre Seeker, créer votre portefeuille, choisir votre nom en .skr, ouvrir une première app et faire une première transaction.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="premier-jour"><summary><img src="img/actus/premier-jour.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-12-10">10 décembre</time> · Nouveauté</span><h3>Solana Mobile publie un guide pour votre premier jour avec le Seeker</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Un mode d’emploi officiel pour allumer votre Seeker, créer votre portefeuille, choisir votre nom en .skr, ouvrir une première app et faire une première transaction.</p>
           <p>Le 10 décembre, Solana Mobile a publié sur son blog un guide pour les nouveaux propriétaires. Il suit le même ordre que ce que vous ferez en vrai&nbsp;: démarrer le téléphone, créer (ou importer) votre portefeuille Seed Vault Wallet, choisir votre nom .skr, ouvrir une première app du dApp Store, puis recevoir un peu de SOL et envoyer un premier paiement.</p>
           <p>Points à retenir du guide&nbsp;: le portefeuille affiche 24 mots de récupération, à noter sur la carte papier fournie dans la boîte. Le nom .skr est public et ne peut pas être changé plus tard. Pour envoyer un paiement, il faut laisser au moins 0,005&nbsp;SOL pour les frais, et une transaction confirmée ne peut pas être annulée. Le guide indique aussi que le dApp Store compte plus de 1&nbsp;800 apps, et que l’onglet «&nbsp;Seeker Activity&nbsp;» du portefeuille permet de suivre votre usage si vous activez le suivi d’activité dans les réglages.</p>
           <p>Pourquoi c’est important&nbsp;: c’est la première fois que Solana Mobile regroupe tout le départ en un seul texte. Pour un débutant, c’est la source la plus sûre, car elle vient de l’éditeur du téléphone.</p>
@@ -238,16 +158,9 @@
             <li>Pour votre premier envoi, commencez par un petit montant test et vérifiez le nom ou l’adresse avant de valider.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://solanamobile.com/blog/your-first-day-with-seeker">le blog de Solana Mobile</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/apps-for-you.webp" width="800" height="640" alt="Visuel officiel de Solana Mobile : Apps, picked for you" loading="lazy">
-        <p class="news-meta"><time datetime="2026-12-01">1er décembre 2026</time><span class="tag">Nouveauté</span></p>
-        <h2>Le Seed Vault Wallet vous propose maintenant des apps choisies pour vous</h2>
-        <p>Nouveauté dans le Seed Vault Wallet&nbsp;: «&nbsp;Apps for You&nbsp;», une sélection d’apps du dApp Store affichée directement sur l’écran de votre portefeuille.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="apps-for-you"><summary><img src="img/actus/apps-for-you.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-12-01">1er décembre</time> · Nouveauté</span><h3>Le Seed Vault Wallet vous propose maintenant des apps choisies pour vous</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Nouveauté dans le Seed Vault Wallet&nbsp;: «&nbsp;Apps for You&nbsp;», une sélection d’apps du dApp Store affichée directement sur l’écran de votre portefeuille.</p>
           <p>Le Seed Vault Wallet, c’est l’app <strong>Wallet</strong> installée d’origine sur le Seeker. Jusqu’ici, pour découvrir de nouvelles apps, il fallait ouvrir le dApp Store et chercher soi-même. Solana Mobile annonce sur X, le 1er décembre, une nouvelle partie appelée «&nbsp;Apps for You&nbsp;» (des apps pour vous).</p>
           <p>Elle se trouve sur l’écran principal du portefeuille, celui qui montre vos avoirs. On y voit une sélection des meilleures apps du dApp Store, qui change régulièrement. Si une app est déjà installée sur votre Seeker, un seul appui suffit pour l’ouvrir.</p>
           <p>Pourquoi c’est important&nbsp;: le dApp Store compte plus de 1&nbsp;500 apps, et il n’est pas facile de s’y retrouver. Cette vitrine dans le portefeuille aide à repérer les apps du moment sans avoir à chercher.</p>
@@ -263,16 +176,11 @@
             <li>Installez les apps seulement depuis le dApp Store de votre Seeker, jamais depuis un lien reçu en message.</li>
           </ul>
           <p class="note">Sources officielles&nbsp;: <a class="link" href="https://x.com/solanamobile/status/2127807299158933760">le post de Solana Mobile sur X</a>, <a class="link" href="https://store.solanamobile.com">la boutique Solana Mobile</a> pour le nombre d’apps (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/showdown.webp" width="800" height="640" alt="Visuel officiel de Solana Mobile : Seeker Season 2, Showdown disponible sur le dApp Store" loading="lazy">
-        <p class="news-meta"><time datetime="2026-11-30">30 novembre 2026</time><span class="tag">Nouveauté</span></p>
-        <h2>Showdown, un jeu de cartes, rejoint la Seeker Season avec un code pour les possesseurs de Seeker</h2>
-        <p>Le jeu de cartes Showdown est disponible sur le dApp Store et fait partie de la Seeker Season&nbsp;: avec le code SKR, les possesseurs de Seeker reçoivent 3&nbsp;000 Showpoints.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+</div></section>
+<section class="mois"><h2>Novembre 2026</h2><div>
+<details class="art" id="showdown"><summary><img src="img/actus/showdown.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-11-30">30 novembre</time> · Nouveauté</span><h3>Showdown, un jeu de cartes, rejoint la Seeker Season avec un code pour les possesseurs de Seeker</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Le jeu de cartes Showdown est disponible sur le dApp Store et fait partie de la Seeker Season&nbsp;: avec le code SKR, les possesseurs de Seeker reçoivent 3&nbsp;000 Showpoints.</p>
           <p>La Seeker Season, c’est la saison d’apps mises en avant pour les possesseurs de Seeker, souvent avec un avantage réservé. Après Sprouts le 23 novembre (voir notre article plus bas), Solana Mobile annonce sur X, le 30 novembre, l’arrivée de Showdown. C’est un jeu de cartes à collectionner&nbsp;: vous construisez votre paquet de cartes, vous affrontez d’autres joueurs et vous montez dans le classement.</p>
           <p>Cette fois, l’annonce s’accompagne d’un avantage concret&nbsp;: 3&nbsp;000 Showpoints avec le code SKR, puis un avatar Seeker exclusif après 10 victoires. Le post ne précise pas à quoi servent les Showpoints dans le jeu.</p>
           <p>Pourquoi c’est important&nbsp;: la Seeker Season continue de s’agrandir, et elle ne se limite pas aux apps de jetons&nbsp;: un jeu y trouve aussi sa place.</p>
@@ -288,16 +196,9 @@
             <li>Personne n’a besoin de vos 24 mots pour vous donner un code ou un bonus&nbsp;: si on vous les demande, c’est une arnaque.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://x.com/solanamobile/status/2127455974092878111">le post de Solana Mobile sur X</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/trois-nouveautes.webp" width="800" height="640" alt="Visuel officiel de la lettre de novembre de Solana Mobile, stand Seeker à Breakpoint" loading="lazy">
-        <p class="news-meta"><time datetime="2026-11-23">23 novembre 2026</time><span class="tag">Récompenses</span></p>
-        <h2>Seeker Season&nbsp;: quatre apps offrent des avantages aux possesseurs de Seeker</h2>
-        <p>Dans sa lettre de novembre, Solana Mobile liste les bonus réservés aux possesseurs de Seeker dans quatre apps du dApp Store, et de nouvelles arrivées dans la boutique.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="trois-nouveautes"><summary><img src="img/actus/trois-nouveautes.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-11-23">23 novembre</time> · Récompenses</span><h3>Seeker Season&nbsp;: quatre apps offrent des avantages aux possesseurs de Seeker</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Dans sa lettre de novembre, Solana Mobile liste les bonus réservés aux possesseurs de Seeker dans quatre apps du dApp Store, et de nouvelles arrivées dans la boutique.</p>
           <p>Solana Mobile publie régulièrement un point d’étape sur son blog. Celui du 23 novembre reprend d’abord des annonces déjà expliquées ici&nbsp;: l’arrivée de l’app Seeker sur le Ledger Atom, les premiers Guardians qui vérifient les apps, les gagnants de CLOCK&nbsp;IN, le rachat-destruction du SKR et Seeker Connect. La nouveauté, ce sont les avantages de la Seeker Season en cours, que Solana Mobile appelle «&nbsp;Seeker Season&nbsp;2&nbsp;».</p>
           <p>Le principe d’une saison&nbsp;: des apps choisies offrent un bonus à celles et ceux qui les utilisent avec un Seeker. Cette fois, quatre apps sont citées, toutes disponibles dès maintenant dans le dApp Store.</p>
           <h3>Ce que ça change pour vous</h3>
@@ -315,16 +216,9 @@
             <li>Installez ces apps uniquement depuis le dApp Store de votre Seeker, jamais depuis un lien reçu en message privé.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://solanamobile.com/blog/three-firsts-for-seeker-hardware-expansion-new-guardians-and-skr-burns">le blog de Solana Mobile</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/sprouts.webp" width="800" height="640" alt="Visuel officiel de Solana Mobile : Seeker Season 2, Sprouts disponible sur le dApp Store" loading="lazy">
-        <p class="news-meta"><time datetime="2026-11-23">23 novembre 2026</time><span class="tag">Nouveauté</span></p>
-        <h2>Sprouts, l’app gagnante de CLOCK&nbsp;IN, est disponible sur le dApp Store</h2>
-        <p>Sprouts, qui arrondit vos échanges et met la petite monnaie de côté, peut désormais être installée sur votre Seeker. Elle rejoint la Seeker Season.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="sprouts"><summary><img src="img/actus/sprouts.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-11-23">23 novembre</time> · Nouveauté</span><h3>Sprouts, l’app gagnante de CLOCK&nbsp;IN, est disponible sur le dApp Store</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Sprouts, qui arrondit vos échanges et met la petite monnaie de côté, peut désormais être installée sur votre Seeker. Elle rejoint la Seeker Season.</p>
           <p>Le 10 novembre, Solana Mobile a dévoilé les gagnants de CLOCK&nbsp;IN, son concours d’apps pour le Seeker&nbsp;: Sprouts avait remporté la première place (voir notre article plus bas). À ce moment-là, les apps primées n’étaient pas toutes publiées. Le 23 novembre, Solana Mobile annonce sur X que Sprouts est disponible dès maintenant dans le dApp Store, et qu’elle fait partie de la Seeker Season, la saison d’apps mises en avant pour les possesseurs de Seeker.</p>
           <p>Le principe de Sprouts&nbsp;: quand vous faites un échange de jetons sur Solana, l’app arrondit le montant et transforme la différence, la «&nbsp;petite monnaie&nbsp;», en SKR ou en d’autres jetons pris en charge. Solana Mobile précise qu’elle a été conçue uniquement pour le Seeker.</p>
           <p>Pourquoi c’est important&nbsp;: une app primée passe du concours à votre téléphone. Elle montre le genre d’apps que CLOCK&nbsp;IN voulait faire naître sur le Seeker.</p>
@@ -340,16 +234,9 @@
             <li>Commencez par de petits montants, lisez ce que l’app vous demande de signer, et installez-la seulement depuis le dApp Store de votre Seeker.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://x.com/solanamobile/status/2124911857672614323">le post de Solana Mobile sur X</a> (en anglais). Contexte&nbsp;: <a class="link" href="https://solanamobile.com/blog/clock-in-hackathon-winners">les gagnants de CLOCK&nbsp;IN</a>. Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/guardians.webp" width="800" height="640" alt="Visuel officiel de l’annonce des premiers Guardians de Solana Mobile" loading="lazy">
-        <p class="news-meta"><time datetime="2026-11-11">11 novembre 2026</time><span class="tag">Sécurité</span></p>
-        <h2>Les premiers Guardians vérifient désormais les apps du dApp Store</h2>
-        <p>Solana Mobile présente les premiers « Guardians » tiers&nbsp;: des opérateurs indépendants qui contrôlent chaque nouvelle app et chaque mise à jour envoyée au dApp Store.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="guardians"><summary><img src="img/actus/guardians.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-11-11">11 novembre</time> · Sécurité</span><h3>Les premiers Guardians vérifient désormais les apps du dApp Store</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Solana Mobile présente les premiers « Guardians » tiers&nbsp;: des opérateurs indépendants qui contrôlent chaque nouvelle app et chaque mise à jour envoyée au dApp Store.</p>
           <p>Le dApp Store est la boutique d’apps intégrée au Seeker. Avant, c’était Solana Mobile qui examinait les apps. Désormais, des Guardians votent aussi. Les premiers venus de l’extérieur sont Helius et Jito, qui rejoignent Solana Mobile. Anza, DoubleZero et Triton One doivent les rejoindre plus tard.</p>
           <p>Le principe&nbsp;: chaque Guardian dépose une caution de 250&nbsp;000 SKR pour participer, lance des contrôles automatiques (recherche de code malveillant, respect des règles de la boutique), puis vote pour approuver ou rejeter. Si assez de Guardians approuvent, la version passe à l’étape suivante de l’approbation. Les Guardians sont payés en SKR pour ce travail.</p>
           <p>C’est important, car leurs votes sont enregistrés publiquement sur la blockchain&nbsp;: chacun peut voir quand et comment ils ont voté, dans un flux en direct sur le site de Solana Mobile. La vérification ne dépend plus d’une seule entreprise.</p>
@@ -364,16 +251,9 @@
             <li>Cette vérification ne garantit pas qu’une app soit sûre ou sans défaut. Gardez vos réflexes&nbsp;: lisez ce qu’une app vous demande de signer et ne mettez pas plus d’argent que vous ne pouvez perdre.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://solanamobile.com/blog/introducing-the-first-solana-mobile-guardians">le blog de Solana Mobile</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/clock-in-gagnants.webp" width="800" height="640" alt="Visuel officiel de l’annonce des gagnants de CLOCK IN" loading="lazy">
-        <p class="news-meta"><time datetime="2026-11-10">10 novembre 2026</time><span class="tag">Nouveauté</span></p>
-        <h2>CLOCK IN&nbsp;: les dix apps gagnantes pour le Seeker sont connues</h2>
-        <p>Solana Mobile dévoile les gagnants de CLOCK IN, son concours d’apps pour le Seeker&nbsp;: dix projets primés, 135&nbsp;000&nbsp;$ de prix au total.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="clock-in-gagnants"><summary><img src="img/actus/clock-in-gagnants.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-11-10">10 novembre</time> · Nouveauté</span><h3>CLOCK IN&nbsp;: les dix apps gagnantes pour le Seeker sont connues</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Solana Mobile dévoile les gagnants de CLOCK IN, son concours d’apps pour le Seeker&nbsp;: dix projets primés, 135&nbsp;000&nbsp;$ de prix au total.</p>
           <p>CLOCK IN est un concours (un «&nbsp;hackathon&nbsp;») organisé par Solana Mobile avec RadiantsDAO&nbsp;: des équipes de développeurs devaient créer des apps mobiles crypto pensées pour le Seeker. Dans son annonce du 10 novembre, Solana Mobile révèle les dix gagnants principaux (125&nbsp;000&nbsp;$ en USDC) et deux prix spéciaux. Le 20 octobre, elle avait annoncé que les projets étaient passés en phase de jugement.</p>
           <p>Le podium&nbsp;: Sprouts en première place (30&nbsp;000&nbsp;$), une app qui arrondit vos échanges au dollar supérieur et place la monnaie récupérée&nbsp;; Vanna Protocol (25&nbsp;000&nbsp;$), pour le prêt et le trading&nbsp;; Glyf (20&nbsp;000&nbsp;$), un clavier qui permet de payer. Suivent notamment Battle Cities, un jeu de chars, Gali, un jeu en monde ouvert, Mobiloot, qui met les récompenses de staking au service d’un forfait mobile, ou Envelope, pour des paiements privés. Deux prix spéciaux de 10&nbsp;000&nbsp;$ récompensent PAYtience (piste SKR) et Gali (piste ORE).</p>
           <p>Pourquoi c’est important&nbsp;: ces apps montrent à quoi pourra servir votre Seeker. Plusieurs utilisent le SKR ou des fonctions du téléphone, par exemple le SKR pour le carburant de Battle Cities ou l’activation d’une eSIM depuis le Seeker avec Mobiloot. Les équipes gagnantes reçoivent une mise en avant dans le dApp Store, un soutien marketing et des Seeker.</p>
@@ -388,16 +268,9 @@
             <li>Être primé ne veut pas dire sans risque. Avant d’utiliser une app qui touche à votre argent (prêt, trading, paiements), commencez par une toute petite somme que vous acceptez de perdre. Ce n’est pas un conseil financier.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://solanamobile.com/blog/clock-in-hackathon-winners">le blog de Solana Mobile</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/skr.webp" width="800" height="640" alt="Visuel officiel « Buy &amp; Burn » du SKR" loading="lazy">
-        <p class="news-meta"><time datetime="2026-11-03">3 novembre 2026</time><span class="tag">Récompenses</span></p>
-        <h2>SKR&nbsp;: Solana Mobile rachète et détruit des jetons chaque jour</h2>
-        <p>Un programme de rachat suivi de destruction du SKR, le jeton de l’écosystème Seeker, tourne désormais tous les jours et dépasse 1,1&nbsp;million de SKR détruits.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="skr"><summary><img src="img/actus/skr.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-11-03">3 novembre</time> · Récompenses</span><h3>SKR&nbsp;: Solana Mobile rachète et détruit des jetons chaque jour</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Un programme de rachat suivi de destruction du SKR, le jeton de l’écosystème Seeker, tourne désormais tous les jours et dépasse 1,1&nbsp;million de SKR détruits.</p>
           <p>Le SKR est le jeton de l’écosystème Solana Mobile, celui des récompenses du Seeker. Dans son annonce du 3 novembre, Solana Mobile explique qu’elle utilise une partie de ses revenus pour acheter du SKR sur le marché, puis le «&nbsp;brûler&nbsp;»&nbsp;: les jetons sont définitivement détruits sur la blockchain et n’existent plus. Les achats ont commencé le 15 octobre 2026 et ont lieu chaque jour depuis.</p>
           <p>L’argent vient de deux sources&nbsp;: les commissions gagnées par le validateur de Solana Mobile (un ordinateur qui aide à faire fonctionner le réseau Solana) et les frais des opérations faites dans le Seed Vault Wallet, comme les échanges ou le coffre USDC Earn Vault. La première commande mensuelle était de 24&nbsp;573&nbsp;USDC, et le premier achat quotidien, le 15 octobre, a détruit 60&nbsp;885 SKR. Au 3 novembre, plus de 1,1&nbsp;million de SKR avaient été détruits.</p>
           <p>Pourquoi c’est important&nbsp;: moins de jetons en circulation, c’est un moyen de relier l’offre de SKR à l’usage réel de l’écosystème. Solana Mobile affirme que plus d’activité sur le Seeker, plus d’apps et de nouveaux partenaires comme Ledger devraient augmenter ses revenus, donc les montants rachetés.</p>
@@ -412,15 +285,9 @@
             <li>Ces chiffres viennent de Solana Mobile elle-même. Détruire des jetons ne garantit pas que le prix du SKR monte&nbsp;: il peut aussi baisser. Ce n’est pas un conseil financier.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://solanamobile.com/blog/skr-buy-and-burns-are-live">le blog de Solana Mobile</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <p class="news-meta"><time datetime="2026-11-01">1er novembre 2026</time><span class="tag">Sécurité</span></p>
-        <h2>Une fausse app « SKR Claim » est passée par le dApp Store</h2>
-        <p>Pendant environ une heure, une app malveillante mise en avant dans le dApp Store demandait aux utilisateurs leur phrase de récupération. Solana Mobile l’a retirée.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="actu-2026-11-01"><summary><span class="sans"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="art-t"><span class="art-d"><time datetime="2026-11-01">1er novembre</time> · Sécurité</span><h3>Une fausse app « SKR Claim » est passée par le dApp Store</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Pendant environ une heure, une app malveillante mise en avant dans le dApp Store demandait aux utilisateurs leur phrase de récupération. Solana Mobile l’a retirée.</p>
           <p>Solana Mobile l’a annoncé le 1er novembre sur son compte X officiel. Une app appelée «&nbsp;SKR Claim&nbsp;», envoyée par une personne extérieure, a été soumise au dApp Store, la boutique d’apps du Seeker. Après un accès non autorisé au portail de publication des apps, la zone «&nbsp;App Spotlight&nbsp;» (les apps mises en avant) et l’écran des Quêtes ont été modifiés pour la montrer. L’app demandait de saisir sa phrase de récupération, c’est-à-dire la liste de mots secrets qui permet de prendre le contrôle d’un portefeuille.</p>
           <p>Elle est restée en avant pendant une heure, puis a été retirée de la boutique. Solana Mobile indique la supprimer aussi des téléphones où elle avait été installée. Son équipe a trouvé et corrigé le défaut qui permettait de faire un lien vers une app qui n’était pas entièrement publiée.</p>
           <p>Pourquoi c’est important&nbsp;: le nom «&nbsp;SKR Claim&nbsp;» imitait une récupération de SKR, le jeton du Seeker, et l’app apparaissait dans la boutique officielle. Même un endroit de confiance peut, rarement, afficher un piège. Solana Mobile rappelle qu’elle ne vous demandera jamais votre phrase de récupération, ni des cryptos, ni de connecter votre portefeuille à une autre app ou à un site pour recevoir une distribution de jetons.</p>
@@ -436,15 +303,11 @@
             <li>Ne tapez jamais vos mots secrets dans une app ou un site, même si elle apparaît dans la boutique officielle.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://x.com/solanamobile/status/2116962140301266959">le post de Solana Mobile sur X</a> (en anglais).</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <p class="news-meta"><time datetime="2026-10-26">26 octobre 2026</time><span class="tag">Mise à jour</span></p>
-        <h2>Mise à jour MR10 du Seeker&nbsp;: sécurité de septembre et Seed Vault prêt pour les grandes transactions</h2>
-        <p>Solana Mobile a publié les notes de la mise à jour MR10 du Seeker&nbsp;: des correctifs de sécurité et un Seed Vault capable de signer des transactions plus grandes.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+</div></section>
+<section class="mois"><h2>Octobre 2026</h2><div>
+<details class="art" id="actu-2026-10-26"><summary><span class="sans"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="art-t"><span class="art-d"><time datetime="2026-10-26">26 octobre</time> · Mise à jour</span><h3>Mise à jour MR10 du Seeker&nbsp;: sécurité de septembre et Seed Vault prêt pour les grandes transactions</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Solana Mobile a publié les notes de la mise à jour MR10 du Seeker&nbsp;: des correctifs de sécurité et un Seed Vault capable de signer des transactions plus grandes.</p>
           <p>Chaque mise à jour du système du Seeker porte un numéro («&nbsp;MR&nbsp;» suivi d’un chiffre), et Solana Mobile en détaille le contenu dans sa documentation officielle. La page de la MR10 y est datée du 26 octobre 2026. Elle suit la MR9, qui apportait les correctifs de sécurité d’août et une meilleure fidélité des couleurs des vidéos HDR10.</p>
           <p>Cette fois, deux choses changent. D’abord la sécurité&nbsp;: la MR10 ajoute les correctifs de sécurité Android et ceux du fabricant des composants pour septembre 2026, ainsi que diverses corrections de bugs. Ensuite le Seed Vault, le coffre intégré au Seeker qui garde vos clés et signe vos opérations&nbsp;: il accepte maintenant des transactions jusqu’à 4&nbsp;096 octets.</p>
           <p>Pourquoi c’est important&nbsp;: Solana prépare des transactions plus grandes, appelées «&nbsp;Transaction V1&nbsp;» (proposition SIMD-0296). Une transaction plus grande peut contenir plus d’informations en une seule fois. Avec cette mise à jour, le Seed Vault de votre Seeker pourra les signer entièrement, quand les apps commenceront à les utiliser.</p>
@@ -461,16 +324,9 @@
             <li>Branchez votre Seeker ou vérifiez que sa batterie est bien chargée avant d’installer une mise à jour.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://docs.solanamobile.com/seeker/release-notes/mr10">la documentation de Solana Mobile</a> (en anglais).</p>
-        </details>
-      </article>
-
-      <article class="petite">
-        <img class="petite-img" src="img/actus/connect.webp" width="800" height="640" alt="Visuel officiel de Seeker Connect" loading="lazy">
-        <p class="news-meta"><time datetime="2026-10-21">21 octobre 2026</time><span class="tag">Nouveauté</span></p>
-        <h2>Seeker Connect&nbsp;: se connecter aux apps en un geste</h2>
-        <p>Un bouton «&nbsp;Connect with Seeker&nbsp;» relie votre portefeuille aux apps qui l’adoptent, en un seul appui.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="connect"><summary><img src="img/actus/connect.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-10-21">21 octobre</time> · Nouveauté</span><h3>Seeker Connect&nbsp;: se connecter aux apps en un geste</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Un bouton «&nbsp;Connect with Seeker&nbsp;» relie votre portefeuille aux apps qui l’adoptent, en un seul appui.</p>
           <p>Seeker Connect est un outil pour les créateurs d’apps et de sites. Il remplace l’option technique «&nbsp;Mobile Wallet Adapter&nbsp;» par un bouton au nom du Seeker.</p>
           <h3>Ce que ça change pour vous</h3>
           <ul class="checks">
@@ -479,16 +335,9 @@
             <li>Les autres portefeuilles continuent de fonctionner. Le bouton n’apparaît que dans les apps qui l’intègrent.</li>
           </ul>
           <p class="note">Source officielle&nbsp;: <a class="link" href="https://solanamobile.com/blog/seeker-connect-one-tap-solana-wallet-connection">le blog de Solana Mobile</a> (en anglais). Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-
-      <article class="petite" id="offre">
-        <img class="petite-img" src="img/actus/clockin.webp" width="800" height="640" alt="Visuel officiel de la lettre d’octobre de Solana Mobile" loading="lazy">
-        <p class="news-meta"><time datetime="2026-10-20">20 octobre 2026</time><span class="tag">Bon plan</span></p>
-        <h2>Offre terminée&nbsp;: le Seeker était à moitié prix jusqu’au 17 novembre</h2>
-        <p>Solana Mobile a vendu le Seeker 250&nbsp;$ au lieu de 500&nbsp;$, livraison offerte, jusqu’à la fin de la conférence Breakpoint. L’offre est finie&nbsp;: la boutique affiche de nouveau 500&nbsp;$ (vérifié le 24 novembre 2026). Une nouvelle remise de 50&nbsp;% court du 17 décembre au 1er janvier&nbsp;: voir notre article plus haut.</p>
-        <details class="explain">
-          <summary class="link"><span class="ouvrir">Lire l’explication</span><span class="fermer">Fermer l’explication</span></summary>
+        </div></details>
+<details class="art" id="offre"><summary><img src="img/actus/clockin.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-10-20">20 octobre</time> · Bon plan</span><h3>Offre terminée&nbsp;: le Seeker était à moitié prix jusqu’au 17 novembre</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">Solana Mobile a vendu le Seeker 250&nbsp;$ au lieu de 500&nbsp;$, livraison offerte, jusqu’à la fin de la conférence Breakpoint. L’offre est finie&nbsp;: la boutique affiche de nouveau 500&nbsp;$ (vérifié le 24 novembre 2026). Une nouvelle remise de 50&nbsp;% court du 17 décembre au 1er janvier&nbsp;: voir notre article plus haut.</p>
           <p>L’annonce figure dans le point d’étape du 20 octobre publié par Solana Mobile, qui fait aussi le bilan de CLOCK&nbsp;IN, son concours de création d’apps pour le Seeker. La remise court jusqu’au 17 novembre, dernier jour de Breakpoint, la grande conférence annuelle de Solana, qui se tient cette année à Londres du 15 au 17 novembre.</p>
           <p>Pourquoi maintenant&nbsp;? Solana Mobile compte déjà plus de 121&nbsp;000 Seeker activés et un record de 793 développeurs qui créent des apps pour lui. Baisser le prix pendant Breakpoint, c’est attirer de nouveaux utilisateurs au moment où tout l’écosystème Solana regarde.</p>
           <h3>Ce que ça change pour vous</h3>
@@ -504,61 +353,31 @@
             <li>Avant de payer, vérifiez le total final et que la livraison vers la France est bien proposée.</li>
           </ul>
           <p class="note">Sources officielles&nbsp;: <a class="link" href="https://solanamobile.com/blog/the-clock-in-builds-are-in-what’s-next-on-seeker">le blog de Solana Mobile</a> (en anglais) et <a class="link" href="https://store.solanamobile.com">la boutique officielle</a>. Image&nbsp;: Solana Mobile.</p>
-        </details>
-      </article>
-    </div>
-
-    <p class="note follow">Pour être prévenu de chaque annonce&nbsp;: suivez <a class="link" href="https://x.com/SeekerFranceQG">@SeekerFranceQG</a> et <a class="link" href="https://x.com/solanamobile">@solanamobile</a> sur X, ou rejoignez <a class="link" href="https://t.me/seekerdefrance">notre groupe Telegram</a>.</p>
-  </section>
+        </div></details>
+<details class="art" id="ledger"><summary><img src="img/actus/ledger.webp" width="800" height="640" alt="" loading="lazy"><span class="art-t"><span class="art-d"><time datetime="2026-10-14">14 octobre</time> · Partenariat</span><h3>Ledger devient le premier partenaire matériel de Solana Mobile</h3></span><svg class="ico pl" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+<div class="art-c prose"><p class="chapo">L’app Seeker (dApp Store et portefeuille réunis) sera installée d’origine sur le Ledger Atom. Si vous avez un Seeker, rien ne change.</p>
+          <p>Annoncé à Paris, pendant l’événement Ledger Op3n 2026. Ledger lance un appareil de sécurité appelé Ledger Atom&nbsp;; les signatures et validations y passent par son mode sécurisé.</p>
+          <h3>Ce que ça change pour vous</h3>
+          <ul class="checks">
+            <li>Si vous avez un Seeker, rien ne change&nbsp;: il reste entièrement pris en charge.</li>
+            <li>Les apps du dApp Store, plus de 1&nbsp;500 aujourd’hui sur le Seeker, doivent aussi arriver sur le Ledger Atom.</li>
+            <li>Le Ledger Atom sera vendu uniquement sur le site officiel de Ledger. Les réservations sont ouvertes&nbsp;: 849&nbsp;€ pour l’édition Founders, dont 100&nbsp;€ à la réservation et 749&nbsp;€ à l’expédition. Ledger vise la mi-2027, une date qui peut encore changer (vérifié le 24 décembre 2026).</li>
+          </ul>
+          <p class="note">Sources officielles&nbsp;: <a class="link" href="https://solanamobile.com/blog/solana-mobile-announces-ledger-as-its-first-hardware-expansion-partner">le blog de Solana Mobile</a> (en anglais) et <a class="link" href="https://ledger.com/seeker">la page de réservation de Ledger</a>. Image&nbsp;: Solana Mobile.</p>
+        </div></details>
+</div></section>
+<p class="note follow">Pour être prévenu de chaque annonce&nbsp;: suivez <a class="link" href="https://x.com/SeekerFranceQG">@SeekerFranceQG</a> et <a class="link" href="https://x.com/solanamobile">@solanamobile</a> sur X, ou rejoignez <a class="link" href="https://t.me/seekerdefrance">notre groupe Telegram</a>.</p></div>
 </main>
 
-<footer class="foot">
-  <div class="foot-in">
-    <div class="foot-grid">
-      <div class="foot-col">
-        <strong>Seeker de France</strong>
-        <p>Le guide francophone indépendant autour du Solana Seeker. Sources officielles uniquement, sans publicité ni suivi.</p>
-      </div>
-      <div class="foot-col">
-        <strong>Guides</strong>
-        <ul>
-          <li><a href="seeker.html">Le Seeker</a></li>
-          <li><a href="demarrer.html">Démarrer &amp; 24 mots</a></li>
-          <li><a href="securite.html">Sécurité &amp; urgence</a></li>
-          <li><a href="recompenses.html">Récompenses SKR</a></li>
-          <li><a href="glossaire.html">Lexique</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <strong>Outils &amp; Communauté</strong>
-        <ul>
-          <li><a href="detecteur.html">Détecteur d’arnaque</a></li>
-          <li><a href="dapp-store.html">90 apps du dApp Store</a></li>
-          <li><a href="actualites.html">Actualités expliquées</a></li>
-          <li><a href="verifier.html">Badge « Seeker vérifié »</a></li>
-          <li><a href="app.html">L’application Android</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <strong>Liens &amp; Infos</strong>
-        <ul>
-          <li><a href="https://t.me/seekerdefrance">Groupe Telegram</a></li>
-          <li><a href="https://discord.gg/HqWZEvDUhQ">Serveur Discord</a></li>
-          <li><a href="https://x.com/SeekerFranceQG">X (@SeekerFranceQG)</a></li>
-          <li><a href="aide.html">Demander de l’aide</a></li>
-          <li><a href="pros.html">Développeurs</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-legal">
-      <p><a class="link" href="mentions-legales.html">Mentions légales</a> · <a class="link" href="confidentialite.html">Confidentialité</a> · <a class="link" href="conditions.html">Conditions d’utilisation</a></p>
-      <p>Communauté non officielle, sans lien avec la Solana Foundation ni Solana Mobile. Rien ici n’est un conseil financier.</p>
-      <p>Les informations viennent de Solana Mobile et de solana.com (sources sur chaque page)&nbsp;; les étiquettes «&nbsp;Notre conseil&nbsp;» signalent nos recommandations. Solana est une marque de la Solana Foundation&nbsp;; Seeker et Solana Mobile sont des marques de Solana Mobile.</p>
-    </div>
-  </div>
-</footer>
+<footer class="foot"><div class="w foot-in">
+<p>Communauté non officielle, sans lien avec Solana Mobile ni la Solana Foundation. Rien ici n’est un conseil financier.</p>
+<ul><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="conditions.html">Conditions</a></li><li><a href="aide.html">Aide</a></li><li><a href="pros.html">Développeurs</a></li><li><a href="en/actualites.html" lang="en" hreflang="en">English</a></li></ul>
+<p class="credit">Les informations viennent de Solana Mobile et de solana.com (sources en lien dans les guides et les actualités). Les passages «&nbsp;Notre conseil&nbsp;» sont notre avis. Photos du téléphone&nbsp;: Solana Mobile. Solana est une marque de la Solana Foundation&nbsp;; Seeker et Solana Mobile sont des marques de Solana Mobile.</p>
+</div></footer>
 
-<script src="nav.js" defer></script>
+<nav class="bas" aria-label="Navigation rapide"><a href="index.html"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span>Accueil</span></a><a href="demarrer.html"><svg class="ico" aria-hidden="true"><use href="#i-guide"/></svg><span>Guide</span></a><a href="securite.html"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><span>Sécurité</span></a><a href="dapp-store.html"><svg class="ico" aria-hidden="true"><use href="#i-apps"/></svg><span>Apps</span></a><a href="actualites.html" aria-current="page"><svg class="ico" aria-hidden="true"><use href="#i-news"/></svg><span>Actus</span></a></nav>
+
+<script src="nav.js?v=e09016d6" defer></script>
 
 </body>
 </html>
