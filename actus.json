@@ -1,7 +1,38 @@
 {
   "version": 1,
-  "misAJour": "2026-12-21",
+  "misAJour": "2026-12-28",
   "actus": [
+    {
+      "id": "ownit",
+      "date": "2026-12-28",
+      "dateTexte": "28 décembre 2026",
+      "etiquette": "Récompenses",
+      "alaune": false,
+      "titre": "OWNIT, une app d’épreuves de trading, rejoint la Seeker Season",
+      "resume": "L’app OWNIT est disponible sur le dApp Store. Les possesseurs de Seeker ont 50 % de remise sur leur première évaluation, une épreuve payante.",
+      "explication": [
+        "La Seeker Season, c’est la saison d’apps mises en avant pour les possesseurs de Seeker, souvent avec un avantage réservé. Une semaine après Morfi (voir notre article plus bas), Solana Mobile annonce sur X, le 28 décembre, l’arrivée d’OWNIT. L’app propose des « évaluations de trading » : des épreuves où l’on teste sa façon d’acheter et de vendre sur les marchés.",
+        "L’avantage annoncé est une remise de 50 % sur la première évaluation. Solana Mobile laisse aussi entendre qu’une autre surprise attend quelques possesseurs de Seeker, sans dire laquelle ni comment ils seront choisis. Le post ne donne ni le prix d’une évaluation, ni la date de fin de la remise, ni les pays acceptés.",
+        "Pourquoi c’est important : la remise ne rend pas l’épreuve gratuite. C’est un service payant, et rien dans l’annonce ne garantit de réussir ni de gagner de l’argent."
+      ],
+      "effets": [
+        "OWNIT s’installe depuis le dApp Store de votre Seeker.",
+        "La remise de 50 % porte sur votre première évaluation seulement : les suivantes ne sont pas concernées par l’annonce.",
+        "Si le trading ne vous intéresse pas, vous n’avez rien à faire."
+      ],
+      "conseilTitre": "Avant de payer",
+      "conseils": [
+        "Une remise n’est pas une raison de payer : considérez le prix de l’épreuve comme de l’argent que vous pouvez perdre.",
+        "Lisez d’abord les règles de l’app : prix, conditions de réussite, remboursement et pays acceptés. Ne laissez pas un mineur s’en servir.",
+        "Installez l’app seulement depuis le dApp Store de votre Seeker, et ne donnez jamais vos 24 mots."
+      ],
+      "sources": [
+        {
+          "nom": "Le post de Solana Mobile sur X (en anglais)",
+          "url": "https://x.com/solanamobile/status/2137614340970971248"
+        }
+      ]
+    },
     {
       "id": "morfi",
       "date": "2026-12-21",
